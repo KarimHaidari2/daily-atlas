@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Daily Atlas</title>
+<meta name="description" content="Your daily news, live markets and the world's top podcasts in one place.">
+<meta name="theme-color" content="#f5f6f8">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Atlas">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f5f6f8;--card:#fff;--ink:#111318;--mute:#5d6370;--soft:#eef0f3;--line:#e6e8ec;--blue:#2f6bff;--blue2:#eef2ff;--red:#c62828;--green:#1b7f45;--r:20px}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 Inter,system-ui,-apple-system,sans-serif}
+a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+img{display:block}
+.app{max-width:640px;margin:0 auto;padding:0 16px calc(170px + env(safe-area-inset-bottom))}
+.scroll{overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}.scroll::-webkit-scrollbar{display:none}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+section[data-tab]{display:none}section[data-tab].on{display:block}
+.top{padding:calc(18px + env(safe-area-inset-top)) 4px 10px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.top small{font-size:13px;color:var(--mute);font-weight:500}
+.top h1{margin:2px 0 0;font-size:28px;font-weight:700;letter-spacing:-.5px;line-height:1.15}
+.av{width:40px;height:40px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font-weight:600;flex:none}
+.card{background:var(--card);border-radius:var(--r);box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.h2{font-size:19px;font-weight:700;margin:26px 4px 10px;display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.h2 small{font-size:13px;color:var(--mute);font-weight:500}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;padding:5px 10px;border-radius:999px;background:var(--soft);color:var(--mute)}
+.pill.b{background:var(--blue2);color:#2f4fc7}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 18px;border-radius:14px;background:var(--ink);color:#fff;font-weight:600;font-size:15px}
+.btn.lt{background:var(--soft);color:var(--ink)}
+.chips{display:flex;gap:8px;padding:2px 4px 6px}
+.chip{flex:none;padding:8px 14px;border-radius:999px;background:var(--card);font-size:14px;font-weight:500;min-height:40px;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.chip[aria-pressed=true]{background:var(--ink);color:#fff}
+.muted{color:var(--mute)}
+.empty{color:var(--mute);padding:18px 4px;font-size:15px}
+</style>
+</head>
+<body>
+<div class="app">
+
+<!-- ================= TODAY ================= -->
+<style>
+.report{padding:16px}
+.report .k{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:600;color:var(--blue)}
+.report .k i{width:8px;height:8px;border-radius:50%;background:var(--blue)}
+.report h3{font-size:18px;font-weight:600;margin:6px 0 4px;line-height:1.3}
+.report p{margin:0;font-size:15px;color:#4a505c}
+.report .btn{width:100%;margin-top:14px}
+.tape{margin-top:12px;border-radius:16px;overflow:hidden;background:var(--card);min-height:46px}
+.lead{overflow:hidden;display:block;width:100%;text-align:left}
+.lead .img{width:100%;aspect-ratio:16/8.5;object-fit:cover;background:#dfe3ea}
+.lead .bd{padding:14px 16px 16px}
+.meta{font-size:12.5px;color:var(--mute);font-weight:500;display:flex;gap:6px;flex-wrap:wrap}
+.lead h3{font-size:19px;font-weight:600;margin:4px 0 6px;line-height:1.3}
+.lead p{margin:0;font-size:15px;color:#4a505c}
+.stack{display:grid;gap:10px}
+.row{display:flex;gap:12px;align-items:center;padding:14px 16px;width:100%;text-align:left}
+.row .tx{flex:1}
+.row .tt{font-size:15.5px;font-weight:600;line-height:1.32;margin-top:2px}
+.row img,.row .ph{width:68px;height:68px;border-radius:12px;object-fit:cover;flex:none;background:#dfe3ea}
+.upd{font-size:12.5px;color:var(--mute);text-align:center;margin:14px 0 0}
+</style>
+<section data-tab="today" class="on" id="today">
+  <header class="top"><div><small id="dateTxt"></small><h1 id="greet">Good morning</h1></div><button class="av" id="avBtn" aria-label="Your settings">A</button></header>
+  <div class="card report" id="reportCard" hidden></div>
+  <div class="tape" id="tapeToday"></div>
+  <h2 class="h2">Top stories <small id="hotNote"></small></h2>
+  <div class="stack" id="hot"><p class="empty">Loading the news…</p></div>
+  <h2 class="h2">Latest by topic</h2>
+  <div class="chips scroll" id="catChips"></div>
+  <div class="card" id="catList"></div>
+  <p class="upd" id="upd"></p>
+</section>
+
+<!-- ================= MARKETS ================= -->
+<style>
+.tv{background:var(--card);border-radius:var(--r);overflow:hidden;margin-top:12px}
+.tv.p{padding:6px}
+</style>
+<section data-tab="markets" id="markets">
+  <header class="top"><div><small>Live prices · updated every second</small><h1>Markets</h1></div></header>
+  <div class="tape" id="tapeMk"></div>
+  <div class="tv" id="mkOverview" style="height:480px"></div>
+  <h2 class="h2">Biggest movers today</h2>
+  <div class="tv" id="mkHot" style="height:520px"></div>
+  <h2 class="h2">Crypto</h2>
+  <div class="tv" id="mkCrypto" style="height:420px"></div>
+  <h2 class="h2">Economic calendar <small>what moves markets next</small></h2>
+  <div class="tv" id="mkCal" style="height:480px"></div>
+  <h2 class="h2">Markets news</h2>
+  <div class="card" id="mkNews"></div>
+  <p class="upd">Market data by TradingView. Not financial advice.</p>
+</section>
+
+<!-- ================= PODCASTS ================= -->
+<style>
+.search{width:100%;font-size:16px;padding:13px 16px;border-radius:14px;border:0;background:var(--card);color:var(--ink);min-height:48px;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.covers{display:flex;gap:12px;padding:2px 4px 6px}
+.cv{flex:none;width:128px;text-align:left}
+.cv img,.cv .ph{width:128px;height:128px;border-radius:16px;object-fit:cover;background:#dfe3ea}
+.cv b{display:block;font-size:13.5px;font-weight:600;margin-top:7px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.cv span{font-size:12px;color:var(--mute);display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rank{display:grid;grid-template-columns:28px 56px minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 14px;width:100%;text-align:left;border-bottom:1px solid var(--line)}
+.rank:last-child{border-bottom:0}
+.rank .n{font-weight:700;color:var(--mute);text-align:center}
+.rank img,.rank .ph{width:56px;height:56px;border-radius:12px;object-fit:cover;background:#dfe3ea}
+.rank b{display:block;font-size:15px;font-weight:600;line-height:1.3}
+.rank span{font-size:13px;color:var(--mute);display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.play,.rank span.play{width:42px;height:42px;border-radius:50%;background:var(--blue2);color:var(--blue);display:grid;place-items:center;flex:none}
+.play svg{width:16px;height:16px}
+.grp{font-size:14px;color:var(--mute);margin:0 4px 10px}
+</style>
+<section data-tab="podcasts" id="podcasts">
+  <header class="top"><div><small>Original audio · free · no account</small><h1>Podcasts</h1></div></header>
+  <input class="search" id="pq" type="search" placeholder="Search any podcast in the world" aria-label="Search podcasts">
+  <div id="psearch"></div>
+  <div id="cont"></div>
+  <h2 class="h2">What smart money &amp; big minds listen to</h2>
+  <div class="chips scroll" id="curChips"></div>
+  <div class="covers scroll" id="curRow"></div>
+  <h2 class="h2">Most listened right now <small id="ccNote"></small></h2>
+  <div class="chips scroll" id="ccChips"></div>
+  <div class="card" id="ccList"></div>
+  <h2 class="h2">Top by category <small>United States</small></h2>
+  <div class="chips scroll" id="gChips"></div>
+  <div class="card" id="gList"></div>
+  <p class="upd" id="pupd"></p>
+</section>
+
+<!-- ================= PLAN ================= -->
+<style>
+.plan{padding:6px 0}
+.pi{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
+.pi:last-child{border-bottom:0}
+.pi .tm{font-size:13px;font-weight:700;color:var(--blue)}
+.pi b{display:block;font-size:15px;font-weight:600;line-height:1.3}
+.pi span{display:block;font-size:13.5px;color:var(--mute);line-height:1.35;margin-top:2px}
+.pi.done b{text-decoration:line-through;color:var(--mute)}
+.ck{width:28px;height:28px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;flex:none}
+.pi.done .ck{background:var(--green);border-color:var(--green);color:#fff}
+.three{padding:4px 0}
+.three div{padding:12px 16px;border-bottom:1px solid var(--line)}
+.three div:last-child{border-bottom:0}
+.three b{display:block;font-size:15px;font-weight:600}
+.three span{font-size:14px;color:var(--mute)}
+.box{padding:16px}
+.box p{margin:6px 0 0;font-size:15px;color:#4a505c}
+label.f{display:block;font-size:13px;color:var(--mute);font-weight:500;margin-bottom:6px}
+.inp{width:100%;font-size:16px;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);min-height:46px}
+ol.steps{margin:8px 0 0;padding-left:20px;font-size:15px;color:#4a505c}
+</style>
+<section data-tab="plan" id="plan">
+  <header class="top"><div><small id="planDate"></small><h1>My plan</h1></div></header>
+  <div id="planBody"><p class="empty">Your plan for today is on its way.</p></div>
+  <h2 class="h2">Settings</h2>
+  <div class="card box">
+    <label class="f" for="nm">Your name (shown only on this phone)</label>
+    <input class="inp" id="nm" autocomplete="given-name" placeholder="Your first name">
+  </div>
+  <h2 class="h2">Put Atlas on your home screen</h2>
+  <div class="card box">
+    <b>iPhone (Safari)</b>
+    <ol class="steps"><li>Tap the Share button.</li><li>Tap <b>Add to Home Screen</b>, then <b>Add</b>.</li><li>Open Atlas from its icon. It opens full screen, like an app.</li></ol>
+    <b style="display:block;margin-top:14px">Android (Chrome)</b>
+    <ol class="steps"><li>Tap the ⋮ menu.</li><li>Tap <b>Add to Home screen</b> or <b>Install app</b>.</li></ol>
+  </div>
+</section>
+</div>
+
+<!-- ================= TAB BAR ================= -->
+<style>
+.nav{position:fixed;left:0;right:0;bottom:0;z-index:30;background:rgba(255,255,255,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+.nav .in{max-width:640px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr)}
+.nav button{display:grid;justify-items:center;gap:3px;padding:9px 0 7px;font-size:11px;font-weight:600;color:#7a808c;min-height:58px}
+.nav button svg{width:23px;height:23px}
+.nav button[aria-current=page]{color:var(--blue)}
+</style>
+<nav class="nav" aria-label="Sections"><div class="in">
+  <button data-go="today" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8v10H3z"/></svg>Today</button>
+  <button data-go="markets"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg>Markets</button>
+  <button data-go="podcasts"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 18v-6a9 9 0 0118 0v6"/><path d="M21 19a2 2 0 01-2 2h-1v-6h3zM3 19a2 2 0 002 2h1v-6H3z"/></svg>Podcasts</button>
+  <button data-go="plan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 10h8M8 14h5"/></svg>My plan</button>
+</div></nav>
+
+<!-- ================= MINI PLAYER + FULL PLAYER ================= -->
+<style>
+.mini{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(66px + env(safe-area-inset-bottom));width:min(620px,calc(100% - 20px));z-index:35;background:#fff;border-radius:18px;box-shadow:0 6px 24px rgba(20,30,60,.16);display:none;align-items:center;gap:10px;padding:8px 10px}
+.mini.on{display:flex}
+.mini img{width:44px;height:44px;border-radius:10px;object-fit:cover;background:#dfe3ea}
+.mini .tx{flex:1;text-align:left;font-size:13px;line-height:1.3;overflow:hidden}
+.mini .tx b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mini .tx span{color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}
+.mini .bar{position:absolute;left:12px;right:12px;bottom:3px;height:3px;border-radius:2px;background:var(--soft);overflow:hidden}
+.mini .bar i{display:block;height:100%;background:var(--blue);width:0}
+.pp{width:44px;height:44px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;flex:none}
+.pp svg{width:18px;height:18px}
+</style>
+<div class="mini" id="mini">
+  <img id="mImg" alt=""><button class="tx" id="mOpen"><b id="mT"></b><span id="mS"></span></button>
+  <button class="pp" id="mPP" aria-label="Play or pause"></button>
+  <div class="bar"><i id="mBar"></i></div>
+</div>
+<audio id="au" preload="none"></audio>
+
+<style>
+.sh{position:fixed;inset:0;z-index:60;background:rgba(10,14,25,.45);display:none;align-items:flex-end;justify-content:center}
+.sh.on{display:flex}
+.shp{background:var(--bg);width:min(640px,100%);max-height:92vh;overflow:auto;border-radius:24px 24px 0 0;padding:10px 16px calc(24px + env(safe-area-inset-bottom))}
+.grab{width:42px;height:5px;border-radius:3px;background:#cfd3da;margin:4px auto 12px}
+.x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius:50%;background:var(--card);display:grid;place-items:center;font-size:18px;box-shadow:0 1px 3px rgba(0,0,0,.1)}
+.showhd{display:flex;gap:14px;align-items:center;margin:6px 0 14px}
+.showhd img{width:96px;height:96px;border-radius:18px;object-fit:cover;background:#dfe3ea;flex:none}
+.showhd h3{margin:0;font-size:20px;line-height:1.2}
+.ep{display:flex;gap:12px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
+.ep:last-child{border-bottom:0}
+.ep .tx{flex:1}
+.ep b{display:block;font-size:15px;font-weight:600;line-height:1.3}
+.ep span{display:block;font-size:13px;color:var(--mute);margin-top:2px}
+.ep p{margin:4px 0 0;font-size:13.5px;color:#4a505c;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.src{display:block;padding:12px 16px;border-bottom:1px solid var(--line)}
+.src:last-child{border-bottom:0}
+.src b{display:block;font-size:15px;font-weight:600;line-height:1.3;margin-top:2px}
+.big{text-align:center;padding-top:6px}
+.big img{width:min(280px,70vw);aspect-ratio:1;border-radius:24px;object-fit:cover;margin:6px auto 16px;background:#dfe3ea;box-shadow:0 10px 30px rgba(0,0,0,.15)}
+.big h3{margin:0;font-size:19px;line-height:1.3}
+.seek{width:100%;margin:18px 0 4px;accent-color:var(--blue)}
+.times{display:flex;justify-content:space-between;font-size:12px;color:var(--mute);font-variant-numeric:tabular-nums}
+.ctr{display:flex;align-items:center;justify-content:center;gap:22px;margin-top:10px}
+.ctr .sk{width:56px;height:56px;border-radius:50%;background:var(--card);display:grid;place-items:center;font-weight:700;font-size:14px}
+.ctr .pp{width:74px;height:74px}.ctr .pp svg{width:26px;height:26px}
+.spd{margin-top:16px}
+</style>
+<div class="sh" id="sh" role="dialog" aria-modal="true"><div class="shp" id="shp"></div></div>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const url=u=>/^https?:\/\//.test(u||'')?u:'#';
+const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const ago=ts=>{const m=Math.max(1,Math.round((Date.now()/1000-ts)/60));return m<60?m+' min ago':m<1440?Math.round(m/60)+' h ago':Math.round(m/1440)+' d ago'};
+const mmss=s=>{s=Math.max(0,Math.floor(s||0));const h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=s%60;return (h?h+':'+String(m).padStart(2,'0'):m)+':'+String(x).padStart(2,'0')};
+const art=(u,n=300)=>(u||'').replace(/\d+x\d+bb/,n+'x'+n+'bb');
+const ICON={play:'<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4l14 8-14 8z"/></svg>',pause:'<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>',check:'<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>'};
+let N=null,P=null,R=null;
+const bust=()=>'?t='+Math.floor(Date.now()/60000);
+const load=f=>fetch('data/'+f+bust()).then(r=>r.ok?r.json():null).catch(()=>null);
+
+/* ---------- header ---------- */
+function header(){
+  const d=new Date(),h=d.getHours(),name=store.get('atlas-name','');
+  $('#dateTxt').textContent=d.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'});
+  $('#greet').textContent=(h<12?'Good morning':h<18?'Good afternoon':'Good evening')+(name?', '+name:'');
+  $('#avBtn').textContent=(name||'A')[0].toUpperCase();
+  $('#planDate').textContent=d.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'});
+}
+$('#avBtn').onclick=()=>{go('plan');setTimeout(()=>$('#nm').focus(),300)};
+$('#nm').value=store.get('atlas-name','');
+$('#nm').oninput=e=>{store.set('atlas-name',e.target.value.trim());header()};
+
+/* ---------- news ---------- */
+let cat=store.get('atlas-cat','world');
+function storyRow(it,thumb=true){return '<a class="row" href="'+esc(url(it.link))+'" target="_blank" rel="noopener"><span class="tx"><span class="meta"><span>'+esc(it.src)+'</span><span>· '+ago(it.ts)+'</span></span><span class="tt">'+esc(it.title)+'</span></span>'+(thumb&&it.image?'<img loading="lazy" src="'+esc(it.image)+'" alt="" onerror="this.remove()">':'')+'</a>'}
+function news(){
+  if(!N){$('#hot').innerHTML='<p class="empty">News is loading. Pull to refresh in a minute.</p>';return}
+  const catName=id=>(N.cats.find(c=>c.id===id)||{}).name||'';
+  const H=N.hot||[];
+  $('#hotNote').textContent=H.length?'stories covered by the most outlets':'';
+  $('#hot').innerHTML=H.slice(0,8).map((h,i)=>i===0?
+    '<button class="card lead" data-hot="'+i+'">'+(h.image?'<img class="img" src="'+esc(h.image)+'" alt="" onerror="this.remove()">':'')+'<div class="bd"><div class="meta"><span>'+esc(catName(h.cat))+'</span><span>· '+h.sources+' sources</span><span>· '+ago(h.ts)+'</span></div><h3>'+esc(h.title)+'</h3>'+(h.summary?'<p>'+esc(h.summary)+'</p>':'')+'<div style="margin-top:10px;display:flex;gap:6px"><span class="pill b">Compare '+h.sources+' sources</span></div></div></button>':
+    '<button class="card row" data-hot="'+i+'"><span class="tx"><span class="meta"><span>'+esc(catName(h.cat))+'</span><span>· '+h.sources+' sources</span></span><span class="tt">'+esc(h.title)+'</span></span>'+(h.image?'<img loading="lazy" src="'+esc(h.image)+'" alt="" onerror="this.remove()">':'')+'</button>').join('')||'<p class="empty">No big shared stories yet.</p>';
+  if(!N.items[cat])cat=N.cats[0].id;
+  $('#catChips').innerHTML=N.cats.map(c=>'<button class="chip" data-cat="'+c.id+'" aria-pressed="'+(c.id===cat)+'">'+esc(c.name)+'</button>').join('');
+  $('#catList').innerHTML=(N.items[cat]||[]).slice(0,15).map(it=>storyRow(it)).join('').replace(/class="row"/g,'class="row" style="border-bottom:1px solid var(--line)"');
+  const mk=[].concat(N.items.business||[],N.items.crypto||[]).sort((a,b)=>b.ts-a.ts).slice(0,12);
+  $('#mkNews').innerHTML=mk.map(it=>storyRow(it,false)).join('').replace(/class="row"/g,'class="row" style="border-bottom:1px solid var(--line)"')||'<p class="empty" style="padding:16px">No markets news right now.</p>';
+  $('#upd').textContent='News updated '+ago(N.updated)+' · refreshes on its own';
+}
+function hotSheet(h){
+  sheet('<div class="meta">'+h.sources+' outlets covering this story</div><h3 style="font-size:21px;margin:6px 0 10px;line-height:1.25">'+esc(h.title)+'</h3>'+(h.summary?'<p style="margin:0 0 14px;color:#4a505c">'+esc(h.summary)+'</p>':'')+'<div class="card">'+h.items.map(x=>'<a class="src" href="'+esc(url(x.link))+'" target="_blank" rel="noopener"><span class="meta"><span>'+esc(x.src)+'</span><span>· '+ago(x.ts)+'</span></span><b>'+esc(x.title)+'</b></a>').join('')+'</div><p class="upd">Tap a source to read the full article.</p>');
+}
+
+/* ---------- report & plan ---------- */
+const done=()=>store.get('atlas-done-'+(R&&R.date),[]);
+function report(){
+  if(!R){$('#reportCard').hidden=true;return}
+  const f=R.focus||{};
+  $('#reportCard').hidden=false;
+  $('#reportCard').innerHTML='<div class="k"><i></i>Your daily report · '+esc(R.dateLabel||'')+'</div><h3>'+esc(f.title)+'</h3><p>'+esc(f.text)+'</p><button class="btn" data-go="plan">See today\'s plan</button>';
+  const D=done();
+  let h='';
+  if(R.three&&R.three.length)h+='<h2 class="h2" style="margin-top:4px">3 things to know today</h2><div class="card three">'+R.three.map(t=>'<div>'+(t.link?'<a href="'+esc(url(t.link))+'" target="_blank" rel="noopener">':'')+'<b>'+esc(t.t)+'</b>'+(t.link?'</a>':'')+'<span>'+esc(t.why)+'</span></div>').join('')+'</div>';
+  if(R.plan&&R.plan.length)h+='<h2 class="h2">Your schedule</h2><div class="card plan">'+R.plan.map((p,i)=>{const on=D.includes(i);const act=p.audio?'<button class="play" data-pa="'+i+'" aria-label="Play">'+ICON.play+'</button>':p.link?'<a class="play" href="'+esc(url(p.link))+'" target="_blank" rel="noopener" aria-label="Open">›</a>':'';return '<div class="pi '+(on?'done':'')+'"><span class="tm">'+esc(p.time)+'</span><span><b>'+esc(p.title)+'</b><span>'+esc(p.detail||'')+'</span></span><span style="display:flex;gap:8px;align-items:center">'+act+'<button class="ck" data-ck="'+i+'" aria-label="Mark done">'+(on?ICON.check:'')+'</button></span></div>'}).join('')+'</div>';
+  if(R.skill)h+='<h2 class="h2">Skill of the day</h2><div class="card box"><b>'+esc(R.skill.title)+'</b><p>'+esc(R.skill.text)+'</p>'+(R.skill.link?'<p><a style="color:var(--blue);font-weight:600" href="'+esc(url(R.skill.link))+'" target="_blank" rel="noopener">Start here ›</a></p>':'')+'</div>';
+  if(R.market)h+='<h2 class="h2">Markets in one line</h2><div class="card box"><p style="margin:0">'+esc(R.market)+'</p></div>';
+  $('#planBody').innerHTML=h;
+}
+$('#planBody').addEventListener('click',e=>{
+  const c=e.target.closest('[data-ck]');if(c){const i=+c.dataset.ck,D=done(),k=D.indexOf(i);k<0?D.push(i):D.splice(k,1);store.set('atlas-done-'+R.date,D);report();return}
+  const a=e.target.closest('[data-pa]');if(a){const p=R.plan[+a.dataset.pa];playEp({a:p.audio,t:p.epTitle||p.title,show:p.show||'',art:p.art||''})}
+});
+
+/* ---------- podcasts ---------- */
+let cc=store.get('atlas-cc','us'),gi=0,ci=0;
+const S=id=>P&&P.shows[id];
+function cover(s){return '<button class="cv" data-show="'+esc(s.id)+'">'+(s.art?'<img loading="lazy" src="'+esc(art(s.art))+'" alt="">':'<span class="ph"></span>')+'<b>'+esc(s.name)+'</b><span>'+esc(s.author)+'</span></button>'}
+function rank(s,i){return '<button class="rank" data-show="'+esc(s.id)+'"><span class="n">'+(i+1)+'</span>'+(s.art?'<img loading="lazy" src="'+esc(art(s.art,160))+'" alt="">':'<span class="ph"></span>')+'<span><b>'+esc(s.name)+'</b><span>'+esc(s.author)+(s.genre?' · '+esc(s.genre):'')+'</span></span>'+(s.eps&&s.eps.length?'<span class="play" data-quick="'+esc(s.id)+'" aria-label="Play latest episode">'+ICON.play+'</span>':'')+'</button>'}
+function pods(){
+  if(!P){$('#ccList').innerHTML='<p class="empty" style="padding:16px">Loading podcasts…</p>';return}
+  $('#curChips').innerHTML=P.curated.map((g,i)=>'<button class="chip" data-ci="'+i+'" aria-pressed="'+(i===ci)+'">'+esc(g.name)+'</button>').join('');
+  $('#curRow').innerHTML=(P.curated[ci]||{ids:[]}).ids.map(S).filter(Boolean).map(cover).join('');
+  if(!P.countries.find(c=>c.cc===cc))cc=P.countries[0].cc;
+  $('#ccChips').innerHTML=P.countries.map(c=>'<button class="chip" data-cc="'+c.cc+'" aria-pressed="'+(c.cc===cc)+'">'+esc(c.name)+'</button>').join('');
+  const C=P.countries.find(c=>c.cc===cc);$('#ccNote').textContent='Apple Podcasts chart';
+  $('#ccList').innerHTML=C.ids.map(S).filter(Boolean).map(rank).join('');
+  $('#gChips').innerHTML=P.genres.map((g,i)=>'<button class="chip" data-gi="'+i+'" aria-pressed="'+(i===gi)+'">'+esc(g.name)+'</button>').join('');
+  $('#gList').innerHTML=(P.genres[gi]||{ids:[]}).ids.map(S).filter(Boolean).map(rank).join('');
+  $('#pupd').textContent=Object.keys(P.shows).length+' shows from '+P.countries.length+' countries · charts updated '+ago(P.updated);
+  cont();
+}
+function cont(){
+  const L=store.get('atlas-recent',[]).slice(0,10);
+  $('#cont').innerHTML=L.length?'<h2 class="h2">Continue listening</h2><div class="covers scroll">'+L.map((e,i)=>'<button class="cv" data-recent="'+i+'">'+(e.art?'<img src="'+esc(art(e.art))+'" alt="">':'<span class="ph"></span>')+'<b>'+esc(e.t)+'</b><span>'+esc(e.show)+(e.pos&&e.dur?' · '+Math.round(e.pos/e.dur*100)+'%':'')+'</span></button>').join('')+'</div>':'';
+}
+function epRow(e,s,i){return '<div class="ep"><span class="tx"><b>'+esc(e.t)+'</b><span>'+(e.ts?new Date(e.ts*1000).toLocaleDateString('en-US',{month:'short',day:'numeric'}):'')+(e.d?' · '+Math.round(e.d/60)+' min':'')+'</span>'+(e.s?'<p>'+esc(e.s)+'</p>':'')+'</span><button class="play" data-ep="'+i+'" aria-label="Play episode">'+ICON.play+'</button></div>'}
+let curShow=null;
+function showSheet(s){
+  curShow=s;
+  sheet('<div class="showhd">'+(s.art?'<img src="'+esc(art(s.art,400))+'" alt="">':'')+'<div><h3>'+esc(s.name)+'</h3><div class="muted" style="font-size:14px;margin-top:4px">'+esc(s.author)+'</div>'+(s.genre?'<span class="pill" style="margin-top:8px">'+esc(s.genre)+'</span>':'')+'</div></div><div class="card" id="eps">'+((s.eps&&s.eps.length)?s.eps.map((e,i)=>epRow(e,s,i)).join(''):'<p class="empty" style="padding:16px">Loading episodes…</p>')+'</div><div style="display:flex;gap:8px;margin-top:12px"><button class="btn lt" id="moreEps" style="flex:1">More episodes</button>'+(s.apple?'<a class="btn lt" href="'+esc(url(s.apple))+'" target="_blank" rel="noopener">Apple Podcasts</a>':'')+'</div>');
+  $('#moreEps').onclick=()=>moreEps(s);
+  if(!s.eps||!s.eps.length)moreEps(s);
+}
+function jsonp(u){return new Promise((res,rej)=>{const cb='cb'+Math.random().toString(36).slice(2);const sc=document.createElement('script');const t=setTimeout(()=>{cleanup();rej()},12000);function cleanup(){clearTimeout(t);delete window[cb];sc.remove()}window[cb]=d=>{cleanup();res(d)};sc.src=u+(u.includes('?')?'&':'?')+'callback='+cb;sc.onerror=()=>{cleanup();rej()};document.body.appendChild(sc)})}
+async function moreEps(s){
+  $('#moreEps').textContent='Loading…';
+  try{
+    const d=await jsonp('https://itunes.apple.com/lookup?id='+encodeURIComponent(s.id)+'&entity=podcastEpisode&limit=30');
+    const eps=d.results.filter(r=>r.wrapperType==='podcastEpisode'&&r.episodeUrl).map(r=>({t:r.trackName,ts:Date.parse(r.releaseDate)/1000,a:r.episodeUrl,d:Math.round((r.trackTimeMillis||0)/1000),s:(r.shortDescription||r.description||'').slice(0,200)}));
+    if(eps.length){s.eps=eps;if(curShow===s){$('#eps').innerHTML=eps.map((e,i)=>epRow(e,s,i)).join('');}}
+    $('#moreEps').textContent='Showing '+eps.length+' episodes';
+  }catch(e){$('#moreEps').textContent='Try again'}
+}
+let qt;$('#pq').oninput=e=>{clearTimeout(qt);const q=e.target.value.trim();if(!q){$('#psearch').innerHTML='';return}qt=setTimeout(async()=>{
+  $('#psearch').innerHTML='<p class="empty">Searching…</p>';
+  try{const d=await jsonp('https://itunes.apple.com/search?media=podcast&entity=podcast&limit=20&term='+encodeURIComponent(q));
+    const L=d.results.map(r=>({id:String(r.collectionId),name:r.collectionName,author:r.artistName,art:r.artworkUrl600||r.artworkUrl100,genre:r.primaryGenreName,apple:(r.collectionViewUrl||'').split('?')[0],eps:(P&&P.shows[r.collectionId]&&P.shows[r.collectionId].eps)||[]}));
+    L.forEach(s=>{window.__found=window.__found||{};window.__found[s.id]=s});
+    $('#psearch').innerHTML=L.length?'<div class="card" style="margin-top:10px">'+L.map(rank).join('')+'</div>':'<p class="empty">No podcasts found.</p>';
+  }catch(err){$('#psearch').innerHTML='<p class="empty">Search did not respond. Try again.</p>'}
+},350)};
+const findShow=id=>S(id)||(window.__found||{})[id];
+
+/* ---------- player ---------- */
+const au=$('#au');let cur=null;
+function playEp(e){
+  if(!e||!e.a)return;
+  cur=e;au.src=e.a;
+  const saved=store.get('atlas-pos',{})[e.a];
+  au.currentTime=0;au.playbackRate=store.get('atlas-rate',1);
+  au.play().then(()=>{if(saved&&saved>20)au.currentTime=saved-5}).catch(()=>{});
+  $('#mini').classList.add('on');$('#mImg').src=art(e.art,160)||'';$('#mT').textContent=e.t;$('#mS').textContent=e.show;
+  const R2=store.get('atlas-recent',[]).filter(x=>x.a!==e.a);R2.unshift({a:e.a,t:e.t,show:e.show,art:e.art,pos:saved||0,dur:e.d||0});store.set('atlas-recent',R2.slice(0,15));cont();
+  if('mediaSession' in navigator){try{navigator.mediaSession.metadata=new MediaMetadata({title:e.t,artist:e.show,artwork:e.art?[{src:art(e.art,512),sizes:'512x512'}]:[]});navigator.mediaSession.setActionHandler('seekbackward',()=>au.currentTime-=15);navigator.mediaSession.setActionHandler('seekforward',()=>au.currentTime+=30)}catch(err){}}
+  ppIcons();
+}
+function ppIcons(){const i=au.paused?ICON.play:ICON.pause;$('#mPP').innerHTML=i;const b=$('#bigPP');if(b)b.innerHTML=i}
+au.onplay=au.onpause=ppIcons;
+let lastSave=0;
+au.ontimeupdate=()=>{
+  const p=au.duration?au.currentTime/au.duration*100:0;$('#mBar').style.width=p+'%';
+  const sk=$('#seek');if(sk&&!sk.dataset.drag){sk.max=au.duration||0;sk.value=au.currentTime;$('#tNow').textContent=mmss(au.currentTime);$('#tDur').textContent=mmss(au.duration)}
+  if(cur&&Date.now()-lastSave>5000){lastSave=Date.now();const pos=store.get('atlas-pos',{});pos[cur.a]=au.currentTime;const ks=Object.keys(pos);if(ks.length>80)delete pos[ks[0]];store.set('atlas-pos',pos);const R2=store.get('atlas-recent',[]);const r=R2.find(x=>x.a===cur.a);if(r){r.pos=au.currentTime;r.dur=au.duration||r.dur;store.set('atlas-recent',R2)}}
+};
+$('#mPP').onclick=()=>au.paused?au.play():au.pause();
+$('#mOpen').onclick=bigPlayer;
+function bigPlayer(){
+  if(!cur)return;
+  sheet('<div class="big">'+(cur.art?'<img src="'+esc(art(cur.art,600))+'" alt="">':'')+'<h3>'+esc(cur.t)+'</h3><div class="muted" style="margin-top:4px">'+esc(cur.show)+'</div><input class="seek" id="seek" type="range" min="0" step="1" aria-label="Seek"><div class="times"><span id="tNow">0:00</span><span id="tDur">0:00</span></div><div class="ctr"><button class="sk" id="b15" aria-label="Back 15 seconds">−15</button><button class="pp" id="bigPP" aria-label="Play or pause"></button><button class="sk" id="f30" aria-label="Forward 30 seconds">+30</button></div><button class="btn lt spd" id="spd">Speed '+au.playbackRate+'×</button></div>');
+  ppIcons();au.ontimeupdate();
+  $('#bigPP').onclick=()=>au.paused?au.play():au.pause();
+  $('#b15').onclick=()=>au.currentTime=Math.max(0,au.currentTime-15);$('#f30').onclick=()=>au.currentTime+=30;
+  const sk=$('#seek');sk.oninput=()=>{sk.dataset.drag=1;$('#tNow').textContent=mmss(sk.value)};sk.onchange=()=>{au.currentTime=+sk.value;delete sk.dataset.drag};
+  $('#spd').onclick=()=>{const L=[1,1.25,1.5,1.75,2,0.8];const n=L[(L.indexOf(au.playbackRate)+1)%L.length]||1;au.playbackRate=n;store.set('atlas-rate',n);$('#spd').textContent='Speed '+n+'×'};
+}
+
+/* ---------- sheet ---------- */
+function sheet(h){$('#shp').innerHTML='<button class="x" id="shx" aria-label="Close">✕</button><div class="grab"></div>'+h;$('#sh').classList.add('on');document.body.style.overflow='hidden';$('#shx').onclick=closeSheet}
+function closeSheet(){$('#sh').classList.remove('on');document.body.style.overflow='';curShow=null}
+$('#sh').onclick=e=>{if(e.target.id==='sh')closeSheet()};
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeSheet()});
+
+/* ---------- markets (TradingView) ---------- */
+function tv(el,name,cfg){const box=document.createElement('div');box.className='tradingview-widget-container';box.style.height='100%';box.innerHTML='<div class="tradingview-widget-container__widget" style="height:100%"></div>';const s=document.createElement('script');s.src='https://s3.tradingview.com/external-embedding/embed-widget-'+name+'.js';s.async=true;s.textContent=JSON.stringify(cfg);box.appendChild(s);el.innerHTML='';el.appendChild(box)}
+const TAPE={symbols:[{proName:'FOREXCOM:SPXUSD',title:'S&P 500'},{proName:'FOREXCOM:NSXUSD',title:'Nasdaq 100'},{proName:'FOREXCOM:DJI',title:'Dow 30'},{proName:'BITSTAMP:BTCUSD',title:'Bitcoin'},{proName:'BITSTAMP:ETHUSD',title:'Ethereum'},{proName:'TVC:USOIL',title:'Oil'},{proName:'TVC:GOLD',title:'Gold'},{proName:'NASDAQ:NVDA',title:'Nvidia'},{proName:'NASDAQ:TSLA',title:'Tesla'},{proName:'NASDAQ:AAPL',title:'Apple'}],showSymbolLogo:true,isTransparent:true,displayMode:'compact',colorTheme:'light',locale:'en'};
+tv($('#tapeToday'),'ticker-tape',TAPE);
+let mkDone=false;
+function markets(){
+  if(mkDone)return;mkDone=true;
+  tv($('#tapeMk'),'ticker-tape',TAPE);
+  tv($('#mkOverview'),'market-overview',{colorTheme:'light',dateRange:'1D',showChart:true,locale:'en',width:'100%',height:'100%',isTransparent:true,showSymbolLogo:true,showFloatingTooltip:true,tabs:[{title:'US indices',symbols:[{s:'FOREXCOM:SPXUSD',d:'S&P 500'},{s:'FOREXCOM:NSXUSD',d:'Nasdaq 100'},{s:'FOREXCOM:DJI',d:'Dow 30'},{s:'CAPITALCOM:RTY',d:'Russell 2000'}]},{title:'World',symbols:[{s:'INDEX:NKY',d:'Nikkei 225'},{s:'INDEX:DEU40',d:'DAX'},{s:'FOREXCOM:UKXGBP',d:'FTSE 100'},{s:'INDEX:HSI',d:'Hang Seng'}]},{title:'Commodities',symbols:[{s:'TVC:USOIL',d:'Crude oil'},{s:'TVC:GOLD',d:'Gold'},{s:'TVC:SILVER',d:'Silver'},{s:'TVC:NATGAS',d:'Natural gas'}]},{title:'Forex',symbols:[{s:'FX:EURUSD',d:'EUR/USD'},{s:'FX:USDJPY',d:'USD/JPY'},{s:'FX:GBPUSD',d:'GBP/USD'},{s:'TVC:DXY',d:'US dollar index'}]},{title:'Big tech',symbols:[{s:'NASDAQ:NVDA',d:'Nvidia'},{s:'NASDAQ:AAPL',d:'Apple'},{s:'NASDAQ:MSFT',d:'Microsoft'},{s:'NASDAQ:GOOGL',d:'Alphabet'},{s:'NASDAQ:AMZN',d:'Amazon'},{s:'NASDAQ:META',d:'Meta'},{s:'NASDAQ:TSLA',d:'Tesla'}]}]});
+  tv($('#mkHot'),'hotlists',{colorTheme:'light',dateRange:'1D',exchange:'US',showChart:true,locale:'en',width:'100%',height:'100%',isTransparent:true,showSymbolLogo:true,showFloatingTooltip:true});
+  tv($('#mkCrypto'),'screener',{width:'100%',height:'100%',defaultColumn:'overview',screener_type:'crypto_mkt',displayCurrency:'USD',colorTheme:'light',locale:'en',isTransparent:true});
+  tv($('#mkCal'),'events',{colorTheme:'light',isTransparent:true,width:'100%',height:'100%',locale:'en',importanceFilter:'0,1',countryFilter:'us,eu,gb,cn,jp'});
+}
+
+/* ---------- tabs ---------- */
+const TABS=['today','markets','podcasts','plan'];
+function go(t){if(!TABS.includes(t))t='today';$$('section[data-tab]').forEach(s=>s.classList.toggle('on',s.dataset.tab===t));$$('.nav button').forEach(b=>b.dataset.go===t?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));if(location.hash!=='#'+t)history.replaceState(null,'','#'+t);window.scrollTo(0,0);if(t==='markets')markets()}
+addEventListener('hashchange',()=>go(location.hash.slice(1)));
+
+/* ---------- clicks ---------- */
+document.addEventListener('click',e=>{
+  const g=e.target.closest('[data-go]');if(g){closeSheet();go(g.dataset.go);return}
+  const hb=e.target.closest('[data-hot]');if(hb){hotSheet(N.hot[+hb.dataset.hot]);return}
+  const c=e.target.closest('[data-cat]');if(c){cat=c.dataset.cat;store.set('atlas-cat',cat);news();return}
+  const q=e.target.closest('[data-quick]');if(q){e.stopPropagation();const s=findShow(q.dataset.quick);if(s&&s.eps[0])playEp(Object.assign({},s.eps[0],{show:s.name,art:s.art}));return}
+  const ep=e.target.closest('[data-ep]');if(ep&&curShow){const x=curShow.eps[+ep.dataset.ep];playEp(Object.assign({},x,{show:curShow.name,art:curShow.art}));return}
+  const sh=e.target.closest('[data-show]');if(sh){const s=findShow(sh.dataset.show);if(s)showSheet(s);return}
+  const rc=e.target.closest('[data-recent]');if(rc){const x=store.get('atlas-recent',[])[+rc.dataset.recent];if(x)playEp({a:x.a,t:x.t,show:x.show,art:x.art,d:x.dur});return}
+  const ci2=e.target.closest('[data-ci]');if(ci2){ci=+ci2.dataset.ci;pods();return}
+  const cc2=e.target.closest('[data-cc]');if(cc2){cc=cc2.dataset.cc;store.set('atlas-cc',cc);pods();return}
+  const g2=e.target.closest('[data-gi]');if(g2){gi=+g2.dataset.gi;pods();return}
+});
+
+/* ---------- boot + live refresh ---------- */
+header();go(location.hash.slice(1)||'today');
+async function refresh(first){
+  const [n,p,r]=await Promise.all([load('news.json'),first?load('podcasts.json'):Promise.resolve(P),load('report.json')]);
+  if(n)N=n;if(p)P=p;if(r)R=r;
+  header();news();report();if(first)pods();
+}
+refresh(true);
+setInterval(()=>{if(!document.hidden)refresh(false)},5*60*1000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden){header();refresh(false)}});
+setInterval(()=>{if(N)$('#upd').textContent='News updated '+ago(N.updated)+' · refreshes on its own'},60000);
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+}
+</script>
+</body>
+</html>
