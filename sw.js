@@ -1,5 +1,5 @@
 // Network first, so news is always fresh; falls back to the last saved copy when offline.
-const CACHE = 'atlas-v1';
+const CACHE = 'atlas-v2';
 const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icons/icon-192.png'];
 self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL))); });
 self.addEventListener('activate', e => e.waitUntil(self.clients.claim()));
