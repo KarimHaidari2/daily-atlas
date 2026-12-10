@@ -389,6 +389,23 @@ def build_podcasts():
             "curated": [dict(c, ids=keep(c["ids"])) for c in curated],
             "shows": shows}
 
+SPORT_FEEDS = {
+    "boxing": [("BBC Sport", "https://feeds.bbci.co.uk/sport/boxing/rss.xml")],
+    "cricket": [("BBC Sport", "https://feeds.bbci.co.uk/sport/cricket/rss.xml")],
+    "rugby": [("BBC Sport", "https://feeds.bbci.co.uk/sport/rugby-union/rss.xml")],
+}
+
+def build_sports():
+    out = {}
+    for k, lst in SPORT_FEEDS.items():
+        items = []
+        for src, u in lst:
+            items += fetch_feed(k, src, u)
+        items.sort(key=lambda x: -x["ts"])
+        out[k] = [{kk: it[kk] for kk in ("src", "title", "link", "ts", "summary", "image")} for it in items[:15]]
+    out["updated"] = int(time.time())
+    return out
+
 def write(name, obj):
     p = os.path.join(OUT, name)
     tmp = p + ".tmp"
@@ -406,6 +423,9 @@ if __name__ == "__main__":
             write("news.json", n)
         else:
             print("too few news items; keeping old file", file=sys.stderr)
+        sp = build_sports()
+        if any(sp.get(k) for k in SPORT_FEEDS):
+            write("sports.json", sp)
     if "podcasts" in what:
         p = build_podcasts()
         if len(p["shows"]) > 50:

@@ -1,0 +1,353 @@
+{
+ "date": "2026-12-09",
+ "dateLabel": "Wed, Dec 9",
+ "version": 2,
+ "intro": "Good evening. Today the Fed raised interest rates again, Congress is still stuck two days before a shutdown deadline, the Saudi–Houthi war escalated, and Australia is fighting off a wave of cyberattacks. Plus: Nvidia's CEO now earns $1, a Microsoft web-server flaw is being exploited, and Real Madrid beat Arsenal 4–2.",
+ "top": [
+  {
+   "cat": "business",
+   "t": "The Fed raised interest rates again",
+   "sources": 5,
+   "what": "The Federal Reserve lifted its key rate by another quarter point on Wednesday, while President Trump keeps calling for cuts.",
+   "why": "Credit cards, car loans and mortgages get more expensive. The Fed is fighting inflation pushed up by energy prices from the Iran war.",
+   "next": "Fed chair Kevin Warsh kept a tough tone but pointed to falling commodity prices as a hopeful sign. Watch the next inflation numbers.",
+   "link": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "cat": "us",
+   "t": "Shutdown deadline Friday — Senate vote fails",
+   "sources": 3,
+   "what": "Senate Democrats blocked the Republican funding bill 45 to 50. Government money runs out at the end of Friday.",
+   "why": "If there is no deal, many federal workers would be furloughed right before the holidays.",
+   "next": "Talks continue. The main fight is whether the deal limits money for the Iran war.",
+   "sides": {
+    "aLabel": "Democrats",
+    "a": "Want the funding deal to cut money for offensive military operations against Iran.",
+    "bLabel": "Republicans",
+    "b": "Majority Leader Thune wants to pass a broad funding package now; President Trump rejected calls to pull troops out."
+   },
+   "link": "https://thehill.com/homenews/senate/6270332-senate-democrats-block-thune-funding-bill/"
+  },
+  {
+   "cat": "world",
+   "t": "Saudi Arabia and the Houthis trade heavier strikes",
+   "sources": 5,
+   "what": "After a Houthi strike hit one of Riyadh's tallest towers and wounded 13 people, Saudi-backed forces said they carried out 133 air strikes on Sanaa in 24 hours.",
+   "why": "The war around Yemen is getting bigger, close to key oil and shipping routes, which can push energy prices up again.",
+   "next": "Watch for attacks on Red Sea shipping and Saudi oil sites.",
+   "link": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows?traffic_source=rss"
+  },
+  {
+   "cat": "business",
+   "t": "Nvidia cuts Jensen Huang's pay to $1",
+   "sources": 8,
+   "what": "Nvidia filed its delayed quarterly report, cut its CEO's pay to $1, and warned it could face big penalties after a spying scandal involving China.",
+   "why": "Nvidia makes the chips behind most AI. Its legal trouble can move the whole stock market and the AI industry.",
+   "next": "Congress is investigating whether the Commerce Department shared sensitive information with Nvidia.",
+   "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "cat": "cyber",
+   "t": "Australia hit by a wave of cyberattacks",
+   "sources": 3,
+   "what": "Woolworths, Australia's biggest supermarket, still has its website and apps offline after a criminal cyberattack. At least 11 Australian companies have reported breaches.",
+   "why": "This is a real-world example of how one attack can stop a giant company from selling online. Customer data from about 14 million records may be at risk of scams.",
+   "next": "Woolworths says there is no timeline yet for online shopping to come back.",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day"
+  }
+ ],
+ "world": [
+  {
+   "region": "Americas",
+   "t": "Colombia's president says a drone targeted him",
+   "s": "President Abelardo De La Espriella called it a terrorist attack in Pasto. The drone missed his helicopter but killed one woman.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/colombias-president-says-drone-missed-him-but-killed-a-woman?traffic_source=rss"
+  },
+  {
+   "region": "Africa",
+   "t": "US calls for a 90-day ceasefire in Sudan",
+   "s": "Secretary of State Rubio asked for an immediate pause, right after the UAE left the group of countries working to end the war.",
+   "link": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan?traffic_source=rss"
+  },
+  {
+   "region": "Africa",
+   "t": "WHO wants a six-month truce to fight Ebola in Congo",
+   "s": "Fighting in eastern DR Congo is blocking work against the country's deadliest Ebola outbreak on record.",
+   "link": "https://www.aljazeera.com/news/2026/12/10/who-calls-for-six-month-truce-to-contain-dr-congo-ebola-outbreak?traffic_source=rss"
+  },
+  {
+   "region": "Asia",
+   "t": "Deadly riots in Indonesian Papua",
+   "s": "At least 64 people have been killed and more than 11,000 forced from their homes after an attack on students.",
+   "link": "https://www.bbc.co.uk/news/articles/cmx2xl14p1kpo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "region": "Asia-Pacific",
+   "t": "Australia's teen social media ban: one year on",
+   "s": "A survey found more kids are on eight of ten big platforms than before the under-16 ban started.",
+   "link": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "region": "Middle East",
+   "t": "Iraq bans Grand Theft Auto VI",
+   "s": "Iraq's media regulator called the game harmful to children. Shops face fines up to $20,000.",
+   "link": "https://www.aljazeera.com/news/2026/12/10/iraq-bans-grand-theft-auto-vi?traffic_source=rss"
+  }
+ ],
+ "market": "The Fed hiked again, so markets were jumpy. Broadcom rose on a strong AI forecast, Adobe fell on a weak outlook, and Microsoft had its worst day since June.",
+ "business": [
+  {
+   "t": "Broadcom expects its revenue to double",
+   "s": "Its AI chip sales grew 245% last quarter, and the stock went up.",
+   "link": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories"
+  },
+  {
+   "t": "Adobe falls on a weak outlook",
+   "s": "Its forecast added to worries about software companies being hurt by AI.",
+   "link": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories"
+  },
+  {
+   "t": "Microsoft's worst day since June",
+   "s": "Analysts pointed to cybersecurity worries and new cloud rules in Europe.",
+   "link": "https://www.marketwatch.com/story/microsofts-stock-is-having-its-worst-day-since-february-heres-why-41bf5b16?mod=mw_rss_topstories"
+  },
+  {
+   "t": "Hong Kong passes a crypto tax break",
+   "s": "The law aims to attract investment funds and rich family offices.",
+   "link": "https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  }
+ ],
+ "tech": [
+  {
+   "t": "AI drug startup Valkai worth $1.5 billion",
+   "s": "Sequoia, Index and a16z invested in the two-year-old company, run by a 29-year-old founder.",
+   "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/"
+  },
+  {
+   "t": "OpenAI adds new safety steps to ChatGPT",
+   "s": "ChatGPT will now step in when users show ongoing interest in violence against others.",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
+  },
+  {
+   "t": "NASA's Mars Odyssey runs out of fuel",
+   "s": "The orbiter ends a record 25-year mission.",
+   "link": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/"
+  }
+ ],
+ "cyber": [
+  {
+   "t": "Microsoft IIS 'NemesIIS' flaw under active attack",
+   "s": "CVE-2026-142748 lets attackers run code on IIS web servers.",
+   "action": "Patch IIS servers now and check them for signs of compromise.",
+   "link": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation"
+  },
+  {
+   "t": "Second IIS bug: 'IIS2Bleed'",
+   "s": "CVE-2026-145705 lets attackers read server memory and steal ASP.NET keys without logging in.",
+   "action": "Patch, then rotate ASP.NET machine keys on affected servers.",
+   "link": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/"
+  },
+  {
+   "t": "HashiCorp confirms Terraform cloud breach",
+   "s": "Attackers got into HCP Terraform, and the company suspended the service.",
+   "action": "If you use HCP Terraform, rotate tokens and secrets stored there.",
+   "link": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/"
+  },
+  {
+   "t": "26-year-old Linux bug in glibc",
+   "s": "A flaw from 2000 lets local users become root through setuid programs on Ubuntu and Debian.",
+   "action": "Update glibc on your Linux machines and lab VMs.",
+   "link": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html"
+  },
+  {
+   "t": "Russia-linked 'Caspian Raven' spies on 36 groups",
+   "s": "Targets include energy, defense, government and aviation in Central Asia.",
+   "link": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html"
+  },
+  {
+   "t": "New AI attack hides orders inside images",
+   "s": "'Dolos' hides malicious instructions in pictures to trick AI agents — a new kind of prompt injection.",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images"
+  }
+ ],
+ "science": [
+  {
+   "t": "2027 'virtually certain' to be the hottest year on record",
+   "s": "The UK Met Office says a strong El Niño plus climate change will push temperatures to new highs.",
+   "link": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "t": "Record-breaking pair of black holes",
+   "s": "NASA's Chandra telescope confirmed the tightest-orbiting pair of supermassive black holes found in the young universe.",
+   "link": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/"
+  },
+  {
+   "t": "Extra measles shot for some babies",
+   "s": "US pediatricians say babies 6–11 months may need a 'dose zero' as measles spreads.",
+   "link": "https://arstechnica.com/health/2026/12/pediatricians-say-more-babies-should-get-extra-measles-shot-as-outbreaks-rage/"
+  }
+ ],
+ "sports": [
+  {
+   "sport": "Champions League",
+   "t": "Real Madrid beat Arsenal 4–2",
+   "s": "Kylian Mbappé scored twice. Real Madrid have won all six group games.",
+   "link": "https://www.espn.com/soccer/story/_/id/50735846/mourinho-real-madrid-champions-league"
+  },
+  {
+   "sport": "Champions League",
+   "t": "Liverpool lose 2–1 at home to Porto",
+   "s": "Two late goals sank Liverpool. Also: Bayern Munich were shocked by Slavia Prague.",
+   "link": "https://www.espn.com/soccer/story/_/id/50732988/champions-league-talking-points-bayern-munich-kylian-mbappe"
+  },
+  {
+   "sport": "NFL",
+   "t": "Tyreek Hill suspended for the rest of the season",
+   "s": "The free-agent receiver is out for all games, playoffs included, for breaking the league's conduct policy.",
+   "link": "https://www.espn.com/nfl/story/_/id/50734700/tyreek-hill-suspended-nfl-remainder-2026-season"
+  },
+  {
+   "sport": "NBA",
+   "t": "Ex-NBA player Malik Beasley pleads guilty",
+   "s": "He admitted changing how he played to help gamblers win bets.",
+   "link": "https://www.bbc.co.uk/news/articles/cr62p6v783nno?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "sport": "NHL",
+   "t": "Devils crush Red Wings 7–1",
+   "s": "Dallas also shut out Toronto 3–0.",
+   "link": "https://www.espn.com/nhl/scoreboard"
+  }
+ ],
+ "calendar": [
+  {
+   "when": "Thu 7:15 PM",
+   "t": "NFL Thursday night: Vikings at Patriots"
+  },
+  {
+   "when": "Fri midnight",
+   "t": "US government funding runs out unless Congress passes a deal"
+  },
+  {
+   "when": "Sat 9:00 AM",
+   "t": "Premier League weekend starts (Brentford at Fulham)"
+  },
+  {
+   "when": "Sat 2:00 PM",
+   "t": "Army vs. Navy college football game"
+  },
+  {
+   "when": "Sat 4:00 PM",
+   "t": "UFC 335: Oliveira vs. Lopes"
+  },
+  {
+   "when": "Sun 7:20 PM",
+   "t": "NFL Sunday night: Bills at Packers"
+  }
+ ],
+ "number": {
+  "n": "133",
+  "s": "Air strikes Saudi-backed forces say they carried out on Sanaa in just 24 hours."
+ },
+ "learn": {
+  "term": "Remote code execution (RCE)",
+  "text": "RCE means an attacker can run their own commands on a computer from far away, over the internet. It is the most dangerous kind of bug, because the attacker basically controls the machine. That's why the IIS flaw today is a 'patch now' story."
+ },
+ "focus": {
+  "title": "Two Microsoft IIS bugs at once",
+  "text": "One IIS flaw (NemesIIS) is already being used by attackers, and a second one (IIS2Bleed) leaks secret keys. If you ever work in a SOC or IT job, this is exactly the kind of alert you'd handle: find every IIS server, patch it, and look for signs of attack.",
+  "link": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation"
+ },
+ "plan": [
+  {
+   "time": "7:00",
+   "title": "Morning news in 15 minutes",
+   "detail": "NPR's quick daily news",
+   "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/72383fee-98ec-4aca-89ae-22e7a3fb0dc9/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=72383fee-98ec-4aca-89ae-22e7a3fb0dc9&feed=HMwRVgVt&t=podcast&e=nx-s1-6069095&p=510318&d=802&size=12838497",
+   "epTitle": "Trump Arch And TikTok Settlement, SCOTUS Arizona Voting Laws, Kennedy Center Honors",
+   "show": "Up First from NPR",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/0e/35/25/0e352569-e694-81d9-ea55-5f935981c15a/mza_1788275989855583986.png/600x600bb.jpg"
+  },
+  {
+   "time": "7:20",
+   "title": "Cyber briefing",
+   "detail": "5-minute daily threat update",
+   "audio": "https://traffic.libsyn.com/securitypodcast/10208.mp3",
+   "epTitle": "Agentic AI Attacks; Exchange 0-Day; Stolen HashiCorp Keys; p7zip Vulnerabilities (Dec 08th, 2026)",
+   "show": "SANS Internet Stormcenter Daily Cyber Security Podcast (Stormcast)",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d4/9c/81/d49c8165-a577-c73c-2bd9-4639ae957f61/mza_487580744484205315.jpg/600x600bb.jpg"
+  },
+  {
+   "time": "8:00",
+   "title": "Commute: Nvidia under fire",
+   "detail": "Billionaire investors on the Nvidia scandal",
+   "audio": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/ALLIN-E299_Ch.mp3?dest-id=1928300",
+   "epTitle": "Jensen Grilled, Nvidia Under Fire, Encryption Panic, Warren Buffett's Legacy",
+   "show": "All-In with Chamath, Jason, Sacks & Friedberg",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts124/v4/c7/d2/92/c7d292ea-44b3-47ff-2f5e-74fa5b23db6c/mza_7005270671777648882.png/600x600bb.jpg"
+  },
+  {
+   "time": "12:30",
+   "title": "Lunch read: the IIS flaw",
+   "detail": "Read how the NemesIIS bug works",
+   "link": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation"
+  },
+  {
+   "time": "5:30",
+   "title": "Afternoon: post-quantum crypto",
+   "detail": "Why the encryption scare is moving markets",
+   "audio": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/286e821c-2407-41ff-888c-b51900416d42/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
+   "epTitle": "Why Everyone Is Sounding the Alarm About Post-Quantum Cryptography",
+   "show": "Odd Lots",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f3/99/6a/f3996a52-e4a4-bf0d-b7d6-e376c4058568/mza_15550359494736224565.jpg/600x600bb.jpg"
+  },
+  {
+   "time": "Evening",
+   "title": "Michael Dell on reinventing a company",
+   "detail": "What top founders listen to",
+   "audio": "https://traffic.megaphone.fm/CLS4793797903.mp3",
+   "epTitle": "Michael Dell - Making Your Own Tailwinds and Reinventing Dell Through Every Tech Cycle",
+   "show": "Invest Like the Best with Patrick O'Shaughnessy",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/61/ae/be/61aebe7a-06e8-7390-3ae5-f2fc5889e36c/mza_10827489189939068066.jpg/600x600bb.jpg"
+  }
+ ],
+ "skill": {
+  "title": "Find a web server's version",
+  "text": "In your lab, run `curl -I http://<test-server>` and read the Server header. Then look up CVE-2026-142748 on the CISA Known Exploited Vulnerabilities list, and write two sentences on how you'd find every IIS server in a company network.",
+  "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+ },
+ "quiz": [
+  {
+   "q": "What did the Federal Reserve do on Wednesday?",
+   "options": [
+    "Cut rates",
+    "Raised rates",
+    "Kept rates the same"
+   ],
+   "a": 1,
+   "why": "It raised its key rate by another quarter point, even though President Trump wants cuts."
+  },
+  {
+   "q": "What is Nvidia CEO Jensen Huang's pay now?",
+   "options": [
+    "$1",
+    "$1 million",
+    "$36 million"
+   ],
+   "a": 0,
+   "why": "Nvidia cut his pay to $1 after a spying scandal involving China."
+  },
+  {
+   "q": "Which Microsoft product has a flaw being actively exploited?",
+   "options": [
+    "Outlook",
+    "IIS web server",
+    "Xbox"
+   ],
+   "a": 1,
+   "why": "CVE-2026-142748, nicknamed NemesIIS, affects Internet Information Services (IIS)."
+  }
+ ],
+ "readMin": 7,
+ "briefIntro": null
+}

@@ -1,0 +1,12 @@
+[
+ {
+  "date": "2026-12-09",
+  "label": "Wed, Dec 9",
+  "intro": "Good evening. Today the Fed raised interest rates again, Congress is still stuck two days before a shutdown deadline, the Saudi–Houthi war escalated, and Australia is fighting off a wave of cyberattacks. Plus: Nvidia's CEO now earns $1, a Microsoft web-server flaw is being exploited, and Real Madrid beat Arsenal 4–2."
+ },
+ {
+  "date": "2026-12-08",
+  "label": "Tue, Dec 8",
+  "intro": "An Exchange zero-day with no patch yet: today's must-know for your field. Microsoft's December Patch Tuesday fixed more than 1,500 flaws, but not the Exchange zero-day attackers are already using. CISA has ordered federal agencies to mitigate it by Thursday. Read how teams protect systems before a patch exists, then hear the short SANS briefing."
+ }
+]
