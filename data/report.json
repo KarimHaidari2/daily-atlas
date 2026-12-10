@@ -1,26 +1,26 @@
 {
- "date": "2026-12-08",
- "dateLabel": "Tue, Dec 8",
+ "date": "2026-12-09",
+ "dateLabel": "Wed, Dec 9",
  "focus": {
-  "title": "An Exchange zero-day with no patch yet: today's must-know for your field",
-  "text": "Microsoft's December Patch Tuesday fixed more than 1,500 flaws, but not the Exchange zero-day attackers are already using. CISA has ordered federal agencies to mitigate it by Thursday. Read how teams protect systems before a patch exists, then hear the short SANS briefing.",
-  "link": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/"
+  "title": "Microsoft IIS flaw 'NemesIIS' is being exploited right now",
+  "text": "Attackers are using CVE-2026-142748, a remote code execution bug in Microsoft's IIS web server, against real servers. IIS runs a huge number of company and government websites, so this is the patch-now story of the day. Learn what IIS is, how to check its version, and why remote code execution on a web server is so dangerous.",
+  "link": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation"
  },
  "three": [
   {
-   "t": "US charges 3 people with smuggling Nvidia chips worth billions to China",
-   "why": "The most-covered story today. AI chips sit at the center of US–China tech rivalry and move the stock market.",
-   "link": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700"
+   "t": "Fed raises rates again",
+   "why": "Borrowing gets more expensive for everyone, and it shows the Fed is still fighting inflation from the Iran war.",
+   "link": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss"
   },
   {
-   "t": "Zelensky responds to a Pentagon threat to cut off support for Ukraine",
-   "why": "US support is the biggest factor in how the war goes from here.",
-   "link": "https://thehill.com/policy/defense/6266515-zelensky-hegseth-memo-ukraine-funding-shutdown/"
+   "t": "Shutdown deadline Friday, no deal yet",
+   "why": "If Congress fails, federal workers get furloughed right before the holidays.",
+   "link": "https://thehill.com/homenews/senate/6270332-senate-democrats-block-thune-funding-bill/"
   },
   {
-   "t": "The Fed is likely to keep raising rates despite Wall Street's warnings",
-   "why": "Interest rates move stocks, crypto, car loans and rent.",
-   "link": "https://www.marketwatch.com/story/fed-likely-to-forge-ahead-with-rate-hikes-despite-warnings-from-wall-street-b21eb808"
+   "t": "Nvidia cuts CEO pay to $1 and warns of penalties",
+   "why": "The world's most valuable chip company is in legal trouble, which can move the whole AI market.",
+   "link": "https://www.aljazeera.com/economy/2026/12/10/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-penalties-risk?traffic_source=rss"
   }
  ],
  "plan": [
@@ -68,9 +68,90 @@
   }
  ],
  "skill": {
-  "title": "Protect a system before the patch exists",
-  "text": "Find the Exchange flaw in CISA's Known Exploited Vulnerabilities list, read the required action and due date, and write down the mitigation steps in your own words. This is everyday work in a SOC.",
+  "title": "Check a web server's version like a pro",
+  "text": "In your lab, run `curl -I` against a test web server and read the Server header. Then look up CVE-2026-142748 on the CISA Known Exploited Vulnerabilities list and write two lines on how you would find every IIS server in a company network.",
   "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
  },
- "market": "Bitcoin is holding near $47K as traders wait on the Fed, and MarketWatch reports the Fed is likely to keep raising rates. Live prices are in the Markets tab."
+ "market": "The Fed hiked again, so stocks and bitcoin were jumpy. Nvidia is in focus after its warnings and the CEO pay cut.",
+ "briefIntro": "The big themes today: the Fed raised interest rates again, Congress is still stuck two days before a shutdown deadline, the Saudi-Houthi fight got worse, and Australia is dealing with a wave of cyberattacks.",
+ "brief": [
+  {
+   "cat": "business",
+   "t": "The Fed raised interest rates again",
+   "s": "The Federal Reserve lifted rates by another quarter point even though President Trump keeps demanding cuts. Loans, credit cards and mortgages get more expensive.",
+   "link": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "cat": "us",
+   "t": "Shutdown fight: Senate vote fails",
+   "s": "Senate Democrats blocked the Republican funding bill 45 to 50. Government money runs out Friday, and Democrats want limits on the Iran war in the deal.",
+   "link": "https://thehill.com/homenews/senate/6270332-senate-democrats-block-thune-funding-bill/"
+  },
+  {
+   "cat": "us",
+   "t": "Trump says US troops stay in the Iran war",
+   "s": "He rejected calls to pull troops out as Democrats push to cut funding for offensive operations.",
+   "link": "https://thehill.com/homenews/administration/6270666-trump-rejects-iran-troop-withdrawal/"
+  },
+  {
+   "cat": "world",
+   "t": "Saudi Arabia and the Houthis trade harder blows",
+   "s": "After a Houthi strike hit a Riyadh skyscraper, government forces said they carried out 133 air strikes on Sanaa in 24 hours.",
+   "link": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows?traffic_source=rss"
+  },
+  {
+   "cat": "world",
+   "t": "Colombia's president says a drone targeted him",
+   "s": "President Abelardo De La Espriella called the attack in Pasto terrorism. One person was killed.",
+   "link": "https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004?maca=en-rss-en-world-4025-rdf"
+  },
+  {
+   "cat": "world",
+   "t": "US calls for a 90-day ceasefire in Sudan",
+   "s": "Secretary of State Rubio asked for an immediate pause in the war, right after the UAE left the group of countries trying to end it.",
+   "link": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan?traffic_source=rss"
+  },
+  {
+   "cat": "business",
+   "t": "Nvidia cuts Jensen Huang's pay to $1",
+   "s": "Nvidia filed its delayed quarterly report, warned of possible big penalties, and listed problems from export rules to China sales after a spying scandal.",
+   "link": "https://www.aljazeera.com/economy/2026/12/10/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-penalties-risk?traffic_source=rss"
+  },
+  {
+   "cat": "cyber",
+   "t": "Australia hit by a wave of cyberattacks",
+   "s": "Woolworths' website and apps are still offline after a major breach, a day after a big bank outage. Australia Post was also hit.",
+   "link": "https://www.theguardian.com/business/live/2026/dec/10/woolworths-outage-live-updates-albanese-says-no-indication-foreign-actor-behind-hacks-as-burke-says-australians-in-new-era-of-cyber-attacks"
+  },
+  {
+   "cat": "cyber",
+   "t": "Microsoft IIS flaw under active attack",
+   "s": "CVE-2026-142748 lets attackers run code on IIS web servers. SAP also patched max-severity bugs today.",
+   "link": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation"
+  },
+  {
+   "cat": "crypto",
+   "t": "Hong Kong passes a crypto tax break",
+   "s": "The new law is meant to bring investment funds and rich family offices to the city. Bitcoin won back some losses after the Fed.",
+   "link": "https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "cat": "tech",
+   "t": "Cost of breaking crypto keys with AI research estimated",
+   "s": "A cryptographer says the elliptic-curve attack Anthropic described could cost hundreds of millions to billions, so only nation-states could afford it.",
+   "link": "https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "cat": "science",
+   "t": "2027 is 'virtually certain' to be the hottest year on record",
+   "s": "The UK Met Office says a strong El Niño on top of climate change will push temperatures to new highs.",
+   "link": "https://www.espn.com/mlb/story/_/id/50722858/lockout-tv-rights-deal-2027-season"
+  },
+  {
+   "cat": "sports",
+   "t": "NFL suspends Tyreek Hill for the rest of the season",
+   "s": "The free-agent receiver is out for all games including the playoffs for breaking the league's conduct policy.",
+   "link": "https://www.espn.com/nfl/story/_/id/50734700/tyreek-hill-suspended-nfl-remainder-2026-season"
+  }
+ ]
 }

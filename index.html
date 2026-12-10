@@ -49,6 +49,13 @@ section[data-tab]{display:none}section[data-tab].on{display:block}
 <!-- ================= TODAY ================= -->
 <style>
 .report{padding:16px}
+.brief{padding:4px 16px}
+.brief a,.brief div.ln{display:block;padding:12px 0;border-bottom:1px solid var(--line);color:inherit;text-decoration:none}
+.brief>:last-child{border-bottom:0}
+.brief .tag{margin-bottom:5px}
+.brief b{display:block;font-size:15.5px;line-height:1.35;font-weight:600}
+.brief span.s{display:block;font-size:14.5px;line-height:1.45;color:#4a505c;margin-top:3px}
+.brief .intro{font-size:15px;line-height:1.5;color:#2b2f38;padding:12px 0}
 .report .k{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:600;color:var(--blue)}
 .report .k i{width:8px;height:8px;border-radius:50%;background:var(--blue)}
 .report h3{font-size:18px;font-weight:600;margin:6px 0 4px;line-height:1.3}
@@ -83,6 +90,8 @@ section[data-tab]{display:none}section[data-tab].on{display:block}
 <section data-tab="today" class="on" id="today">
   <header class="top"><div><small id="dateTxt"></small><h1 id="greet">Good morning</h1></div><button class="av" id="avBtn" aria-label="Your settings">A</button></header>
   <div class="card report" id="reportCard" hidden></div>
+  <h2 class="h2" id="briefH">The day in 2 minutes <small id="briefNote"></small></h2>
+  <div class="card brief" id="brief"><p class="empty">Loading…</p></div>
   <div class="tape" id="tapeToday"></div>
   <div class="tbar"><div class="chips scroll" id="catChips" aria-label="News topics"></div></div>
   <p class="catintro" id="catIntro"></p>
@@ -326,6 +335,21 @@ function hotSheet(h){
   sheet('<div class="meta">'+h.sources+' outlets covering this story</div><h3 style="font-size:21px;margin:6px 0 10px;line-height:1.25">'+esc(h.title)+'</h3>'+(h.summary?'<p style="margin:0 0 14px;color:#4a505c">'+esc(h.summary)+'</p>':'')+'<div class="card">'+h.items.map(x=>'<a class="src" href="'+esc(url(x.link))+'" target="_blank" rel="noopener"><span class="meta"><span>'+esc(x.src)+'</span><span>· '+ago(x.ts)+'</span></span><b>'+esc(x.title)+'</b></a>').join('')+'</div><p class="upd">Tap a source to read the full article.</p>');
 }
 
+
+/* ---------- day summary ---------- */
+const sent=t=>{t=(t||'').replace(/\s+/g,' ').trim();const m=t.match(/^.{40,230}?[a-z0-9)\u2019\u201d'"%][.!?](?=\s+[A-Z\u201c"']|$)/);t=m?m[0].trim():t;return t.length>220?t.slice(0,217).replace(/\s\S*$/,'')+'…':t};
+function brief(){
+  const fresh=R&&R.date===new Date().toLocaleDateString('en-CA')&&R.brief&&R.brief.length;
+  if(fresh){
+    $('#briefNote').textContent='daily summary';
+    $('#brief').innerHTML=(R.briefIntro?'<div class="ln intro">'+esc(R.briefIntro)+'</div>':'')+R.brief.map(b=>{const inner=(b.cat?tag(b.cat):'')+'<b>'+esc(b.t)+'</b><span class="s">'+esc(b.s)+'</span>';return b.link?'<a href="'+esc(url(b.link))+'" target="_blank" rel="noopener">'+inner+'</a>':'<div class="ln">'+inner+'</div>'}).join('');
+    return}
+  if(!N){$('#brief').innerHTML='<p class="empty">Loading…</p>';return}
+  $('#briefNote').textContent='top story in every topic';
+  const L=N.cats.map(c=>{const hs=(N.hot||[]).filter(h=>h.cat===c.id).sort((a,b)=>b.sources-a.sources);const h=hs[0];const it=h?{title:h.title,summary:h.summary,link:h.items[0].link,n:h.sources}:(N.items[c.id]||[])[0];if(!it)return '';
+    const s=sent(it.summary);return '<a href="'+esc(url(it.link))+'" target="_blank" rel="noopener">'+tag(c.id)+'<b>'+esc(it.title)+'</b>'+(s&&s!==it.title?'<span class="s">'+esc(s)+'</span>':'')+'</a>'}).join('');
+  $('#brief').innerHTML=L||'<p class="empty">No news yet.</p>';
+}
 /* ---------- report & plan ---------- */
 const done=()=>store.get('atlas-done-'+(R&&R.date),[]);
 function report(){
@@ -488,7 +512,7 @@ header();go(location.hash.slice(1)||'today');
 async function refresh(first){
   const [n,p,r]=await Promise.all([load('news.json'),first?load('podcasts.json'):Promise.resolve(P),load('report.json')]);
   if(n)N=n;if(p)P=p;if(r)R=r;
-  header();news();report();if(first)pods();
+  header();news();report();brief();if(first)pods();
 }
 refresh(true);
 setInterval(()=>{if(!document.hidden)refresh(false)},5*60*1000);
