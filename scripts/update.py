@@ -7,6 +7,7 @@ and builds podcast lists from Apple's public charts and each show's RSS feed
 data/podcasts.json. Any feed that fails is skipped.
 """
 import json, re, html, time, os, sys, concurrent.futures as cf
+import datetime as _dt
 import urllib.request, urllib.parse
 import xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
@@ -406,6 +407,161 @@ def build_sports():
     out["updated"] = int(time.time())
     return out
 
+# ---------------------------------------------------------------------------
+# Backup daily report: if Claude's morning report hasn't arrived by 8 AM
+# Central, build a simpler one automatically from the news, ESPN and podcasts.
+# ---------------------------------------------------------------------------
+try:
+    from zoneinfo import ZoneInfo
+    CT = ZoneInfo("America/Chicago")
+except Exception:  # pragma: no cover
+    CT = None
+
+def _first_sentence(t, n=230):
+    t = re.sub(r"\s+", " ", t or "").strip()
+    m = re.match(r"^(.{40,%d}?[a-z0-9)%%'\"’”][.!?])(?=\s+[A-Z\"'“]|$)" % n, t)
+    t = m.group(1) if m else t
+    return t if len(t) <= n else t[: n - 1].rsplit(" ", 1)[0] + "…"
+
+ESPN = "https://site.api.espn.com/apis/site/v2/sports/"
+AUTO_SPORTS = [("Champions League", "soccer/uefa.champions"), ("Premier League", "soccer/eng.1"),
+               ("NFL", "football/nfl"), ("NBA", "basketball/nba"), ("College football", "football/college-football"),
+               ("College basketball", "basketball/mens-college-basketball"), ("NHL", "hockey/nhl"), ("UFC", "mma/ufc")]
+
+def _espn(path, what="scoreboard"):
+    try:
+        return get_json(ESPN + path + "/" + what) or {}
+    except Exception:
+        return {}
+
+def _ct(iso):
+    try:
+        d = _dt.datetime.fromisoformat(iso.replace("Z", "+00:00")).astimezone(CT)
+        return d
+    except Exception:
+        return None
+
+def build_auto_report(now_ct):
+    n = json.load(open(os.path.join(OUT, "news.json")))
+    try:
+        pods = json.load(open(os.path.join(OUT, "podcasts.json")))
+    except Exception:
+        pods = {"shows": {}}
+    shows = pods["shows"].values() if isinstance(pods.get("shows"), dict) else pods.get("shows", [])
+    byname = {s.get("name"): s for s in shows}
+    used = set()
+    hot = sorted(n.get("hot", []), key=lambda h: -h.get("sources", 0))
+    top, cats = [], {}
+    for h in hot:
+        if len(top) >= 5:
+            break
+        if cats.get(h["cat"], 0) >= 2 or h["cat"] == "sports":
+            continue
+        w = set(x for x in re.findall(r"[a-z0-9$]{3,}", h["title"].lower()) if x not in ("the", "and", "for", "with", "says", "after", "over"))
+        if any(len(w & t["_w"]) >= 2 for t in top):
+            continue
+        cats[h["cat"]] = cats.get(h["cat"], 0) + 1
+        link = h["items"][0]["link"]
+        used.add(link)
+        top.append({"cat": h["cat"], "t": h["title"], "sources": h.get("sources"),
+                    "what": _first_sentence(h.get("summary")), "link": link, "_w": w})
+    for t in top:
+        t.pop("_w", None)
+    def pick(cat, k):
+        out = []
+        for it in n.get("items", {}).get(cat, []):
+            if it["link"] in used or not it.get("link", "").startswith("https"):
+                continue
+            used.add(it["link"])
+            out.append({"t": it["title"], "s": _first_sentence(it.get("summary")), "link": it["link"]})
+            if len(out) >= k:
+                break
+        return out
+    world = [dict(x, region="World") for x in pick("world", 4)] + [dict(x, region="Asia") for x in pick("asia", 2)]
+    rep = {"date": now_ct.strftime("%Y-%m-%d"), "dateLabel": now_ct.strftime("%a, %b ") + str(now_ct.day),
+           "version": 2, "auto": True, "top": top, "world": world,
+           "business": pick("business", 3) + pick("crypto", 1), "tech": pick("tech", 3),
+           "cyber": pick("cyber", 5), "science": pick("science", 2)}
+    # sports: last results + news, and the calendar from upcoming games
+    sports, cal = [], []
+    for name, path in AUTO_SPORTS:
+        sb = _espn(path)
+        for e in sb.get("events", []):
+            st = e.get("status", {}).get("type", {})
+            d = _ct(e.get("date", ""))
+            c = (e.get("competitions") or [{}])[0]
+            comp = c.get("competitors") or []
+            link = next((l.get("href") for l in e.get("links", []) if l.get("href", "").startswith("https")), "https://www.espn.com/")
+            if st.get("state") == "post" and d and (now_ct - d).total_seconds() < 36 * 3600 and len(comp) == 2 and comp[0].get("team"):
+                a, b = sorted(comp, key=lambda x: x.get("homeAway") != "away")
+                score = f'{a["team"].get("shortDisplayName")} {a.get("score")}, {b["team"].get("shortDisplayName")} {b.get("score")}'
+                if len([x for x in sports if x["sport"] == name]) < 2:
+                    sports.append({"sport": name, "t": score, "s": "Final score.", "link": link})
+            elif st.get("state") == "pre" and d and 0 < (d - now_ct).total_seconds() < 4 * 86400:
+                if len([x for x in cal if x.get("_s") == name]) < 1:
+                    cal.append({"_s": name, "_d": d, "when": d.strftime("%a ") + d.strftime("%I:%M %p").lstrip("0"),
+                                "t": f'{name}: {e.get("name")}'})
+        if name in ("NFL", "NBA", "Premier League"):
+            for a in _espn(path, "news").get("articles", [])[:1]:
+                href = ((a.get("links") or {}).get("web") or {}).get("href", "")
+                if href.startswith("https"):
+                    sports.append({"sport": name, "t": a.get("headline", ""), "s": _first_sentence(a.get("description", "")), "link": href})
+    rep["sports"] = sports[:8]
+    cal.sort(key=lambda x: x["_d"])
+    rep["calendar"] = [{"when": x["when"], "t": x["t"]} for x in cal[:7]]
+    # listening plan from the freshest episodes of well-known shows
+    def ep(names, time_, title, detail):
+        for nm in names:
+            s = byname.get(nm)
+            if s and s.get("eps") and s["eps"][0].get("a", "").startswith("https"):
+                e = s["eps"][0]
+                return {"time": time_, "title": title, "detail": detail, "audio": e["a"], "epTitle": e.get("t", ""),
+                        "show": s["name"], "art": s.get("art", "")}
+    lunch = (rep["cyber"] or rep["tech"] or [{}])[0]
+    plan = [ep(["Up First from NPR", "The Daily", "Global News Podcast"], "7:00", "Morning news", "A short daily news show"),
+            ep(["SANS Internet Stormcenter Daily Cyber Security Podcast (Stormcast)", "CyberWire Daily"], "7:20", "Cyber briefing", "Today's threats in a few minutes"),
+            ep(["The Intelligence from The Economist", "Global News Podcast"], "8:00", "Commute: world in depth", "Three stories explained"),
+            {"time": "12:30", "title": "Lunch read", "detail": lunch.get("t", ""), "link": lunch.get("link", "")} if lunch.get("link") else None,
+            ep(["All-In with Chamath, Jason, Sacks & Friedberg", "Odd Lots", "Hard Fork"], "5:30", "Afternoon: markets & tech", "What investors are talking about"),
+            ep(["Invest Like the Best with Patrick O'Shaughnessy", "Acquired", "Founders"], "Evening", "Think like a top investor", "A show top founders listen to")]
+    rep["plan"] = [x for x in plan if x]
+    heads = [t["t"] for t in top[:3]]
+    rep["intro"] = ("Good morning. This is today's quick automatic report. Top stories: " + "; ".join(heads) + ".") if heads else "Good morning."
+    rep["market"] = ""
+    words = len(re.findall(r"[A-Za-z']+", json.dumps(rep)))
+    rep["readMin"] = max(3, round(words / 260))
+    rep.pop("market")
+    return rep
+
+def maybe_backup_report():
+    if CT is None:
+        return
+    now_ct = _dt.datetime.now(CT)
+    today = now_ct.strftime("%Y-%m-%d")
+    rp = os.path.join(OUT, "report.json")
+    try:
+        cur = json.load(open(rp))
+    except Exception:
+        cur = {}
+    if cur.get("date") == today or now_ct.hour < 8:
+        return
+    rep = build_auto_report(now_ct)
+    if len(rep.get("top", [])) < 3:
+        return
+    os.makedirs(os.path.join(OUT, "reports"), exist_ok=True)
+    write("report.json", rep)
+    write(os.path.join("reports", today + ".json"), rep)
+    ip = os.path.join(OUT, "reports", "index.json")
+    try:
+        idx = json.load(open(ip))
+    except Exception:
+        idx = []
+    idx = [x for x in idx if x.get("date") != today]
+    idx.insert(0, {"date": today, "label": rep["dateLabel"], "intro": rep["intro"]})
+    write(os.path.join("reports", "index.json"), idx[:60])
+    print("wrote backup report for", today)
+
+
 def write(name, obj):
     p = os.path.join(OUT, name)
     tmp = p + ".tmp"
@@ -426,6 +582,10 @@ if __name__ == "__main__":
         sp = build_sports()
         if any(sp.get(k) for k in SPORT_FEEDS):
             write("sports.json", sp)
+        try:
+            maybe_backup_report()
+        except Exception as ex:
+            print("backup report skipped:", ex)
     if "podcasts" in what:
         p = build_podcasts()
         if len(p["shows"]) > 50:
