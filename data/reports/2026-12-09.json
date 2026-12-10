@@ -41,7 +41,7 @@
    "cat": "business",
    "t": "Nvidia cuts Jensen Huang's pay to $1",
    "sources": 8,
-   "what": "Nvidia filed its delayed quarterly report, cut its CEO's pay to $1, and warned it could face big penalties after a spying scandal involving China.",
+   "what": "Nvidia filed its delayed quarterly report, cut its CEO's pay to $1, and warned it could face big penalties after an alleged China spy scandal.",
    "why": "Nvidia makes the chips behind most AI. Its legal trouble can move the whole stock market and the AI industry.",
    "next": "Congress is investigating whether the Commerce Department shared sensitive information with Nvidia.",
    "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
@@ -335,7 +335,7 @@
     "$36 million"
    ],
    "a": 0,
-   "why": "Nvidia cut his pay to $1 after a spying scandal involving China."
+   "why": "Nvidia cut his pay to $1 after an alleged China spy scandal."
   },
   {
    "q": "Which Microsoft product has a flaw being actively exploited?",
