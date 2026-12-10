@@ -446,7 +446,7 @@ function report(){
     const fresh=R.date===new Date().toLocaleDateString('en-CA');
     const f=R.focus||{};
     $('#reportCard').hidden=false;
-    $('#reportCard').innerHTML='<div class="k"><i></i>'+(fresh?'Your daily report':'Latest report')+' · '+esc(R.dateLabel||'')+(R.readMin?' · '+R.readMin+' min read':'')+'</div><h3>'+esc(R.intro?((R.top&&R.top[0]&&R.top[0].t)||f.title):f.title)+'</h3><p>'+esc(R.intro||f.text||'')+'</p><button class="btn" data-go="plan">Read the full report</button>';
+    $('#reportCard').innerHTML='<div class="k"><i></i>'+(fresh?'Your daily report':'Latest report')+' · '+esc(R.dateLabel||'')+(R.readMin?' · '+R.readMin+' min read':'')+'</div><h3>'+esc(R.top?(R.top.length+' top stories, world, business, cyber, sports and a quiz'):f.title)+'</h3><p>'+esc(R.intro||f.text||'')+'</p><button class="btn" data-go="plan">Read the full report</button>';
     $('#repStatus').innerHTML=fresh?'<b style="color:var(--green)">Today\'s report is ready.</b>':'Showing the report from <b>'+esc(R.dateLabel||R.date)+'</b>. The next one arrives tomorrow morning.';
     const nb=$('.nav [data-go=plan]');nb.classList.toggle('new',store.get('atlas-seen','')!==R.date&&!$('#plan').classList.contains('on'));
   }
