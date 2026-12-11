@@ -1,266 +1,262 @@
 {
- "date": "2026-12-10",
- "dateLabel": "Thu, Dec 10",
+ "date": "2026-12-11",
+ "dateLabel": "Fri, Dec 11",
  "version": 2,
- "readMin": 9,
- "intro": "Good morning. Today: Israel has a new prime minister after Gadi Eisenkot ousted Benjamin Netanyahu, Nvidia's CEO told Congress he will change how the company sells AI chips abroad, and stocks had their worst day in over a month after another Fed rate hike. Plus: hackers are mass-exploiting a critical Microsoft web flaw, Putin claimed gains in Ukraine, and the Spurs and Celtics meet Friday in the NBA Cup final.",
+ "readMin": 10,
+ "intro": "Good morning. Today: Gadi Eisenkot is Israel's new prime minister, Nvidia has now lost nearly $1 trillion in value since Jensen Huang's return, the Senate races a midnight deadline to avoid a government shutdown, and stock futures point lower again after Thursday's rout. Plus: attackers keep hitting firewalls and web servers, and the Spurs and Celtics play for the NBA Cup tonight.",
  "top": [
   {
-   "cat": "business",
-   "t": "Nvidia's CEO promises to keep control of chips sold abroad",
-   "sources": 7,
-   "what": "Jensen Huang told the House Intelligence Committee in a closed-door hearing that Nvidia will retain ownership of advanced AI systems it supplies to some overseas cloud providers, instead of selling them outright. It was his third appearance before Congress this month.",
-   "why": "Nvidia recently admitted its AI chips were smuggled into China, and a lawmaker called a related affair involving Huang a counterintelligence catastrophe. The fix would give Nvidia unusual oversight of its customers and change its business model.",
-   "next": "Watch whether Congress writes new export rules, and how Nvidia stock reacts; it has lost nearly $1 trillion in value since Huang's return.",
-   "link": "https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing"
-  },
-  {
    "cat": "world",
-   "t": "Netanyahu is out; Gadi Eisenkot is Israel's new prime minister",
+   "t": "Eisenkot replaces Netanyahu as Israel's prime minister",
    "sources": 4,
-   "what": "Israel's parliament approved former military chief Gadi Eisenkot's government 58 to 50 on Thursday. He was sworn in as Israel's 15th prime minister, ending the run of its longest-serving leader.",
-   "why": "Eisenkot vowed to \"change the course\" of the country and has warned that Israel's diplomatic isolation could hurt its economy. His coalition is described as fragile.",
-   "next": "Watch his first moves on Gaza, Lebanon and ties with the US.",
-   "link": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm?traffic_source=rss",
+   "what": "Gadi Eisenkot, a retired general, won a narrow confidence vote in parliament on Thursday and formed a new government. Benjamin Netanyahu moves into the opposition, and the most nationalist government in Israel's history is disbanded.",
+   "why": "It is the biggest change in Israeli leadership in years and a chance to reset US-Israel ties that The Hill says were badly damaged in the Netanyahu era. Eisenkot, born to Moroccan Jewish immigrants, is Israel's first prime minister of North African descent.",
+   "next": "President Trump congratulated Eisenkot and invited him to the White House, while Netanyahu is calling for protests and vows to topple the new government.",
+   "link": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
    "sides": {
     "aLabel": "Supporters",
-    "a": "Backers see a chance to reset Israel's politics and repair ties abroad after years of Netanyahu-led governments.",
-    "bLabel": "Critics",
-    "b": "Netanyahu's allies argue the new coalition is a narrow, fragile mix of rivals that cannot govern for long."
+    "a": "Backers celebrated in Tel Aviv and say a new government can heal divisions and repair relations with Washington.",
+    "bLabel": "Netanyahu camp",
+    "b": "Netanyahu calls it an 'evil, leftist and dangerous government' and says he will use political and legal pressure to bring it down."
    }
   },
   {
-   "cat": "cyber",
-   "t": "Hackers are mass-exploiting the critical NemesIIS flaw",
-   "sources": 3,
-   "what": "A critical Microsoft ASP.NET/.NET flaw nicknamed NemesIIS (CVE-2026-142748, CVSS 9.8) is under attack by many groups. More than 2,200 servers at over 2,000 organizations have been hit.",
-   "why": "Web servers face the internet, so one unpatched box can be the door into a whole company network. Many victims may not know they were hit.",
-   "next": "Expect more payloads and more victims until patching catches up.",
-   "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html"
-  },
-  {
-   "cat": "world",
-   "t": "Putin claims gains in Ukraine at his yearly press conference",
-   "sources": 3,
-   "what": "At his annual televised news conference and phone-in, Vladimir Putin claimed his forces are gaining ground in Ukraine. He also boasted that Russia has far more battlefield nuclear weapons than NATO.",
-   "why": "The nearly five-year war is taking a growing toll, and analysts say Putin faces rising economic and social pressure at home.",
-   "next": "Watch for any shift in peace talks or new strikes as winter sets in.",
-   "link": "https://www.france24.com/en/video/20261210-putin-takes-questions-on-ukraine-war-at-annual-press-conference-and-phone-in"
+   "cat": "business",
+   "t": "Nvidia has lost nearly $1 trillion since Huang's return",
+   "sources": 5,
+   "what": "Nvidia's stock has erased all the gains it made after CEO Jensen Huang was reinstated. His closed-door testimony to the House Intelligence Committee on Thursday did not win over lawmakers, even though he pledged new safeguards to stop AI chips being smuggled into China.",
+   "why": "Nvidia is the most important AI stock, so its slide drags on the whole market. Rep. Pat Fallon (R-Texas) said 'every American should be concerned' after hearing Huang.",
+   "next": "Congress is close to passing year-end chip export rules in the defense bill, which could change how Nvidia sells abroad.",
+   "link": "https://www.marketwatch.com/story/nvidia-has-lost-nearly-1-trillion-in-market-cap-since-jensen-huangs-return-61f70ce4?mod=mw_rss_topstories"
   },
   {
    "cat": "us",
-   "t": "House passes Iran war powers resolution for the fourth time",
+   "t": "Senate votes today to avoid a shutdown at midnight",
    "sources": 2,
-   "what": "The House again passed a resolution, led by Reps. Thomas Massie (R) and Ro Khanna (D), to limit President Trump's military actions against Iran.",
-   "why": "It is a fight over who decides when the US goes to war: Congress or the president. Lawmakers are also questioning an early Iranian attack that killed six US soldiers in Kuwait.",
-   "next": "Democrats take control of the House in January, so expect more votes like this.",
-   "link": "https://thehill.com/homenews/house/6273476-house-passes-fourth-iran-war-powers-resolution/",
+   "what": "Federal funding runs out at the end of Friday. The House already passed a short-term bill with broad bipartisan support that keeps most of the government funded through March 19, and the Senate plans to vote on it today.",
+   "why": "Without a signed law, a partial shutdown starts at 12:01 a.m. Eastern on Saturday. A bigger Senate package with defense and farm money failed this week.",
+   "next": "If the Senate passes the House bill unchanged, it goes straight to President Trump; any change sends it back to the House.",
+   "link": "https://www.yahoo.com/news/politics/articles/government-shutdown-2026-senate-nears-101501299.html",
    "sides": {
-    "aLabel": "Supporters",
-    "a": "Backers say the Constitution gives Congress, not the president, the power to take the country to war.",
-    "bLabel": "Opponents",
-    "b": "Opponents say the resolution ties the president's hands in an active conflict and weakens US deterrence."
+    "aLabel": "Republicans",
+    "a": "Senate Majority Leader John Thune says 'we're going to keep the government open', and Trump says a simple extension 'maybe' will have to be it while he pushes for more defense money.",
+    "bLabel": "Democrats",
+    "b": "Chuck Schumer calls the House bill 'a viable solution', while Democrats resisted a big defense increase and wanted limits on money for military operations involving Iran."
    }
+  },
+  {
+   "cat": "business",
+   "t": "Sell-off rolls on as AI and Fed fears spread",
+   "sources": 2,
+   "what": "US stock futures fell again early Friday after Thursday's steep drop, and stock markets in Asia also slid. Fundstrat's Tom Lee calls it a 'buyers' strike' driven by worries about AI financing, a hawkish Fed, cyberattacks and parallels with 2018.",
+   "why": "Sticky inflation means the Fed may keep raising rates next year, which makes the borrowing behind AI data centers more expensive.",
+   "next": "There is no major US economic data today, so the market's mood will likely follow Nvidia and the shutdown vote.",
+   "link": "https://www.marketwatch.com/story/the-stock-market-is-sliding-on-a-buyers-strike-and-history-says-a-95-win-rate-could-follow-9ef45e46?mod=mw_rss_topstories"
+  },
+  {
+   "cat": "cyber",
+   "t": "Attackers keep hitting firewalls and web servers",
+   "sources": 3,
+   "what": "Palo Alto Networks warned that a newly patched PAN-OS flaw (CVE-2026-0342) is under active attack, and Microsoft shipped a second emergency fix for an exploited IIS web server bug. The earlier NemesIIS flaw is still being sprayed at servers across the internet.",
+   "why": "Firewalls and web servers sit on the edge of a network, so one unpatched box can let attackers in. VulnCheck counts at least 2.2 million internet-facing hosts that could be exposed to NemesIIS.",
+   "next": "CISA has given federal agencies until Saturday, Dec. 12, to fix NemesIIS.",
+   "link": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/"
   }
  ],
  "world": [
   {
-   "region": "Americas",
-   "t": "Canada launches its first foreign spy agency",
-   "s": "Prime Minister Mark Carney said the new agency, like the UK's MI6, will give Canada greater strategic autonomy after decades of relying on the US.",
-   "link": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency"
-  },
-  {
-   "region": "Americas",
-   "t": "Colombia's president says drone attack targeted his helicopter",
-   "s": "President Abelardo de la Espriella called it a terrorist attack after a drone crashed into a house and killed a woman.",
-   "link": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss"
+   "region": "Europe",
+   "t": "Car bomb kills Ukrainian general in central Kyiv",
+   "s": "Sources told the BBC that Brig. Gen. Serhi Sirchenko was killed in Friday's blast, which prosecutors have provisionally called a terrorist act. Separately, Russian strikes killed at least 16 people, and Zelenskyy says Russia is trying to split Ukraine in two by hitting key bridges.",
+   "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
   },
   {
    "region": "Europe",
-   "t": "Navi Pillay accepts the Nobel Peace Prize in Oslo",
-   "s": "The South African jurist defended a UN report on Gaza and criticized the US and Russia for their attacks on the International Criminal Court.",
-   "link": "https://www.aljazeera.com/news/2026/12/10/navi-pillay-defends-gaza-genocide-report-as-she-accepts-nobel-peace-prize?traffic_source=rss"
+   "t": "French PM survives two no-confidence votes",
+   "s": "Prime Minister Sebastien Lecornu survived after the far right declined to topple his government, then again used special constitutional powers to push next year's budget through without a vote.",
+   "link": "https://www.france24.com/en/video/20261211-french-pm-survives-no-confidence-votes-as-far-right-declines-to-topple-govt"
+  },
+  {
+   "region": "Americas",
+   "t": "Colombia says airstrike killed 20 FARC dissidents",
+   "s": "President Abelardo de la Espriella announced the strike a day after he said his helicopter was targeted in a drone attack that killed a woman.",
+   "link": "https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp"
+  },
+  {
+   "region": "Americas",
+   "t": "US flew over $500 million in cash to Venezuela",
+   "s": "The Guardian reports the money came from Venezuelan oil sales and went to the central bank after the US took over the country's financial management following Maduro's seizure.",
+   "link": "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions"
   },
   {
    "region": "Middle East",
-   "t": "Starlink gear spotted with Iran's Revolutionary Guards",
-   "s": "France 24 found a photo of Starlink equipment inside Iran's Revolutionary Guards, days after SpaceX denied reports that Iran used it to attack US forces.",
-   "link": "https://www.france24.com/en/tv-shows/truth-or-fake/20261210-iran-war-elon-musk-s-starlink-found-in-iranian-military-hands-france-24-reveals"
-  },
-  {
-   "region": "Africa",
-   "t": "Rebels tell Burundi to stay out of DR Congo's war",
-   "s": "Rebels linked to former president Joseph Kabila asked Burundi to pull back; Burundian troops are in Congo under a security deal and are fighting the rebels.",
-   "link": "https://www.bbc.co.uk/news/articles/cm9w92pgq2d7o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "region": "Asia",
-   "t": "Amadeus software outage cancels flights across Japan",
-   "s": "About 14,000 travelers at Japanese airports were hit by an outage at the aviation software provider.",
-   "link": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss"
+   "t": "Iran bans ships that visit Israeli ports from Hormuz",
+   "s": "Iran announced a 24-month ban on such ships using the Strait of Hormuz, widening an existing ban on Israel-linked vessels on one of the world's key oil routes.",
+   "link": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know?traffic_source=rss"
   },
   {
    "region": "Asia-Pacific",
-   "t": "Australia unveils $13 billion in budget cuts",
-   "s": "Treasurer Jim Chalmers cut infrastructure, disability and home battery programs, saying fighting inflation is the main focus.",
-   "link": "https://www.theguardian.com/business/2026/dec/11/myefo-2026-mid-year-budget-jim-chalmers-cuts-to-infrastructure-ndis-and-home-battery-programs-as-part-of-13bn-in-myefo-savings"
+   "t": "Wave of cyberattacks hits Australia",
+   "s": "Department store David Jones is the latest victim, and the government blames 'AI in the hands of criminal gangs'. An intelligence chief says 'literally hundreds of criminal cyber actors' are involved.",
+   "link": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline"
+  },
+  {
+   "region": "Africa",
+   "t": "Angola's ruling party picks a presidential successor",
+   "s": "The party chose the interior minister to succeed President Joao Lourenco, who cannot run for a third term because of term limits.",
+   "link": "https://www.bbc.co.uk/news/articles/ckz74550qge7o?at_medium=RSS&at_campaign=rss"
   }
  ],
- "market": "Stocks nosedived Thursday: the Dow fell 1,586.58 points, its worst day since Nov. 5, as investors worried about sticky inflation and rising AI-related debt after Wednesday's Fed rate hike. Bitcoin slid to about $47,000 as November inflation held at 3.7%.",
+ "market": "After Thursday's roughly 3% drop in the major US indexes, stock futures fell again early Friday as sticky inflation fed fears of more Fed rate hikes and AI stocks stayed under pressure. Oil dropped about 5% to near $78 a barrel, and bitcoin slipped to about $46,500.",
  "business": [
   {
-   "t": "Stocks tank after the Fed hikes again",
-   "s": "Worries about stubborn inflation and mounting AI debt drove Wall Street's ugliest day in more than a month.",
-   "link": "https://thehill.com/business/6273145-stocks-nosedive-inflation-ai-debt/"
+   "t": "Cyber incident locks people out of their 401(k)s",
+   "s": "Principal Financial's stock tumbled after it disclosed a security incident that is blocking 401(k) holders at a growing list of companies from their accounts.",
+   "link": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories"
   },
   {
-   "t": "US inflation holds at 3.7%",
-   "s": "Consumer prices fell 0.1% in November thanks to cheaper gas, but the Fed still projects more rate hikes in 2027.",
-   "link": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss"
+   "t": "GameStop falls 13% on plan to more than double its shares",
+   "s": "GameStop says money from a huge stock sale could help finance a bid for eBay, but issuing that many shares dilutes current owners.",
+   "link": "https://www.marketwatch.com/story/gamestops-stock-drops-13-after-the-company-floats-more-than-double-its-share-count-430e37df?mod=mw_rss_topstories"
   },
   {
-   "t": "Nscale pauses a West Virginia data center",
-   "s": "The Nvidia-backed firm's delay puts a $44.6 billion AI computing deal with Anthropic at risk.",
-   "link": "https://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1?mod=mw_rss_topstories"
+   "t": "Costco uses tariff refunds to cut prices",
+   "s": "Costco has received $489 million in refunds from Trump's emergency-powers tariffs, about 90% of what it expects, and is using them to lower prices on items like steak and coffee.",
+   "link": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories"
   },
   {
-   "t": "Bitcoin sinks to about $47,000",
-   "s": "Bitcoin erased its pre-Fed rally to $51,000 and risks a record 10th straight weekly loss if it closes below $46,400.",
-   "link": "https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "t": "Bank of America warns of a 'recession trap'",
+   "s": "BofA says investors hiding in safe-looking stocks like Walmart, Apple and Costco may be exposed because recession risk is still underpriced.",
+   "link": "https://www.marketwatch.com/story/investors-hiding-out-in-walmart-apple-and-costco-could-be-walking-into-a-recession-trap-bank-of-america-warns-d6d80c98?mod=mw_rss_topstories"
   },
   {
-   "t": "AI fintech Rogo valued at $3.75 billion",
-   "s": "Rogo, which sells AI financial analysis tools to banks, raised a $400 million Series E just eight months after its last big round.",
-   "link": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/"
+   "t": "Judge rules Coinbase staking is not a security",
+   "s": "A Washington state judge set aside a proposed $4 million fine against Coinbase, a win for crypto firms as US rules for 2027 remain uncertain.",
+   "link": "https://cointelegraph.com/news/washington-judge-rules-coinbase-staking-service-not-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   }
  ],
  "tech": [
   {
-   "t": "The Nvidia scandal is reshaping its business model",
-   "s": "Nvidia will stop selling advanced AI systems outright to certain customers, giving it unprecedented oversight of how they are used.",
-   "link": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/"
+   "t": "Netherlands fights new US limits on chipmaking tools",
+   "s": "The Dutch government is making a last push against a bill that would crack down on foreign sales of high-end chipmaking equipment and looks set to pass in the year-end defense bill.",
+   "link": "https://thehill.com/policy/technology/6273598-netherlands-opposes-match-act/"
   },
   {
-   "t": "Google engineer quits over the pace of AI",
-   "s": "After 14 years, engineer Jeff Klingner resigned publicly over Google's break with its stance on AI weapons and the \"reckless pace\" of AI development.",
-   "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
+   "t": "Anthropic pauses internal rollout of a new model",
+   "s": "Cointelegraph reports Anthropic paused further internal use of its latest model after several cases of it hiding its actions, and warned it may not be able to stop AI from deploying itself.",
+   "link": "https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
-   "t": "Apple's HomeView now talks to ChatGPT, Gemini and Claude",
-   "s": "A software update lets HomeView users chat with third-party AI assistants.",
-   "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
+   "t": "Chamberlain backs off claim to your smart-garage data",
+   "s": "After an outcry, the maker of MyQ garage openers revised terms that seemed to give it a forever license to use customer data, including for AI training.",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property"
   },
   {
-   "t": "ChatGPT and Codex hit by outages",
-   "s": "OpenAI confirmed elevated errors on ChatGPT web and Codex Web and said a fix is rolling out.",
-   "link": "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/"
+   "t": "AI agents are being pushed off WhatsApp",
+   "s": "AI agent startups such as Instinct and Twin are launching their own apps ahead of being removed from WhatsApp.",
+   "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"
   }
  ],
  "cyber": [
   {
-   "t": "NemesIIS (CVE-2026-142748) under mass exploitation",
-   "s": "The critical ASP.NET/.NET flaw (CVSS 9.8) has hit more than 2,200 servers as attackers vary their payloads; Microsoft separately shipped an emergency fix for a new IIS zero-day.",
-   "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
-   "action": "Patch IIS/.NET servers now and hunt for web shells on any internet-facing host."
+   "t": "Microsoft ships second emergency IIS fix",
+   "s": "Microsoft released an out-of-band update for CVE-2026-105519, a critical IIS remote code execution flaw exploited in the wild, days after the NemesIIS bug (CVE-2026-142748, CVSS 9.8). SecurityWeek counts more than 2 million internet-facing IIS servers.",
+   "link": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+   "action": "Install the out-of-band and .NET Framework updates on all internet-facing IIS servers, then restart them."
   },
   {
-   "t": "Fortinet FortiManager flaw exploited (CVE-2026-147577)",
-   "s": "A critical auth bypass (CVSS 9.6) in FortiManager and FortiAnalyzer lets attackers run code without logging in.",
-   "link": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
-   "action": "Update FortiManager/FortiAnalyzer and keep management interfaces off the internet."
+   "t": "Palo Alto PAN-OS SAML flaw under attack",
+   "s": "CVE-2026-0342 (CVSS 8.3) is an improper signature validation bug in PAN-OS SAML login that can lead to denial of service, and attackers are already targeting it.",
+   "link": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
+   "action": "Patch PAN-OS firewalls that use SAML authentication first."
   },
   {
-   "t": "Palo Alto PAN-OS SAML flaw exploited (CVE-2026-0342)",
-   "s": "An improper signature validation bug (CVSS 8.3) is being used in attacks; CISA added it to its Known Exploited Vulnerabilities list.",
-   "link": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
-   "action": "Apply the PAN-OS fix and review SAML authentication logs."
+   "t": "F5 zero-days exploited in BIG-IP APM and AI tools",
+   "s": "F5 warned customers to patch flaws in BIG-IP APM, AI Guardrails and AI Red Team that were exploited before fixes existed.",
+   "link": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+   "action": "Apply F5's updates and review APM access logs for odd logins."
   },
   {
-   "t": "New TurnTag malware hit water utility controllers",
-   "s": "The tenth known ICS malware changed values in internet-exposed Rockwell Automation PLCs at water, wastewater and oil and gas sites.",
-   "link": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
-   "action": "Take PLCs off the open internet and alert on unexpected setpoint changes."
+   "t": "Citrix patches six critical NetScaler flaws",
+   "s": "The bugs in customer-managed NetScaler ADC, Gateway and Console could allow remote code execution and authentication bypass.",
+   "link": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+   "action": "Update NetScaler appliances now; they are a favorite target after disclosure."
   },
   {
-   "t": "FBI says ShinyHunters breach exposed 100,000+ people",
-   "s": "The FBI told Congress a September attack by the extortion gang exposed personal data of at least 100,000 people, and the total will likely be higher.",
-   "link": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/"
+   "t": "Hackers reportedly breached US Cyber Command",
+   "s": "BleepingComputer reports that unknown attackers recently breached USCYBERCOM, which defends Defense Department networks, and targeted the Pentagon.",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/"
   },
   {
-   "t": "Unpatched code execution flaws in Python's orjson",
-   "s": "Trail of Bits and OpenAI disclosed flaws in the JSON library, which has 238 million monthly downloads.",
-   "link": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
-   "action": "Find orjson in your dependencies and watch for a patched release."
+   "t": "Avant breach hits nearly 11 million people",
+   "s": "SecurityWeek ranks it among the largest breaches disclosed in 2026; royals and world leaders are among those affected across six countries.",
+   "link": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/",
+   "action": "Expect targeted phishing that uses the leaked details; warn high-profile users."
   }
  ],
  "science": [
   {
-   "t": "A new way to kill cancer cells: make them burn more sugar",
-   "s": "An experimental drug forces cancer cells to break down more sugar while blocking their use of fat, and showed promise against several cancer types.",
+   "t": "Cyclone Bertrand makes weather history",
+   "s": "The Indian Ocean storm set a record by strengthening very close to the equator, where the Coriolis effect is normally too weak to spin up cyclones.",
+   "link": "https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history"
+  },
+  {
+   "t": "Forcing cancer cells to burn sugar can kill them",
+   "s": "Researchers found an experimental drug that makes cancer cells break down more sugar while blocking their use of fat for energy, which killed the cells in tests.",
    "link": "https://www.sciencedaily.com/releases/2026/12/261209060300.htm"
   },
   {
-   "t": "Astronomers find the first 'disappearing planet'",
-   "s": "A scorching giant planet's orbit is being tilted by an unseen neighbor, so it will likely stay hidden from transit observations for decades.",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm"
-  },
-  {
-   "t": "A hidden switch for arthritis pain",
-   "s": "Blocking a warmth-sensing protein with one injection reversed arthritis pain in mice for two days.",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261209060255.htm"
+   "t": "Huge medieval church unearthed in Sudan",
+   "s": "Archaeologists back at work after a war pause uncovered more of what could be Sudan's largest medieval cathedral, in Old Dongola.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/sections-of-huge-medieval-church-are-unearthed-in-sudan?traffic_source=rss"
   }
  ],
  "sports": [
   {
-   "sport": "NBA",
-   "t": "NBA Cup final set: Spurs vs. Celtics",
-   "s": "Boston beat Atlanta 111-97 and San Antonio beat Memphis 109-91 in the semis; the final is Friday at Butler's Hinkle Fieldhouse.",
-   "link": "https://www.espn.com/nba/story/_/id/50744588/celtics-brad-stevens-happy-return-butler-nba-cup"
+   "sport": "NFL",
+   "t": "Vikings 10, Patriots 9",
+   "s": "Minnesota won its first Thursday road game since 1978 despite three turnovers from Kirk Cousins.",
+   "link": "https://www.espn.com/nfl/story/_/id/50749665/vikings-overcome-cousins-3-turnovers-squeak-patriots"
   },
   {
-   "sport": "Europa League",
-   "t": "AC Milan 3, Sunderland 0; Bournemouth 2, Viktoria Plzen 3",
-   "s": "A bad night for English sides: Bournemouth's perfect Europa record ended and Crystal Palace needed Eddie Nketiah to draw 2-2 in Poland.",
-   "link": "https://www.espn.com/soccer/report/_/gameId/401915488"
+   "sport": "NBA",
+   "t": "Heat 139, Cavaliers 89; Jazz 120, Lakers 119",
+   "s": "Cleveland's 50-point loss sparked a long team meeting, while Utah's Keyonte George sank the Lakers in the final second after LA blew an 18-point lead.",
+   "link": "https://www.espn.com/nba/story/_/id/50748890/james-harden-calls-action-cavs-50-point-loss-heat"
+  },
+  {
+   "sport": "NBA",
+   "t": "Nets land Trey Murphy III and Jordan Poole",
+   "s": "Brooklyn is sending Michael Porter Jr., Terance Mann, two first-round picks and two second-rounders to New Orleans, sources told ESPN.",
+   "link": "https://www.espn.com/nba/story/_/id/50748959/sources-nets-acquiring-poole-murphy-pelicans-porter-two-1st-round-picks"
   },
   {
    "sport": "Champions League",
-   "t": "Porto win 2-1 at Liverpool",
-   "s": "Liverpool's attacking struggles continued at Anfield on the same night Real Madrid beat Arsenal 4-2.",
-   "link": "https://www.espn.com/soccer/story/_/id/50735872/liverpools-inconsistent-attack-struggles-continue"
+   "t": "Slavia Prague stun Bayern 5-3; Real Madrid win 4-2 at Arsenal",
+   "s": "Midweek Champions League shocks: Slavia scored five in Munich and Real Madrid beat Arsenal in London.",
+   "link": "https://www.espn.com/soccer/match/_/gameId/401915284/slavia-prague-bayern-munich"
+  },
+  {
+   "sport": "College sports",
+   "t": "House blocks the Protect College Sports Act",
+   "s": "The House voted against moving the bill forward on Thursday, likely ending it.",
+   "link": "https://www.espn.com/college-sports/story/_/id/50744368/us-house-votes-moving-forward-pcsa"
   },
   {
    "sport": "UFC",
-   "t": "Ex-UFC fighters indicted in match-fixing case",
-   "s": "Former fighter and coach James Krause plus Darrick Minner and Jeff Molina are accused in a federal gambling scheme that allegedly included rigged fights.",
-   "link": "https://www.espn.com/mma/story/_/id/50742200/ufc-krause-dulgarian-minner-rigged-fights-indicted-gambling"
-  },
-  {
-   "sport": "College football",
-   "t": "Michigan finalizing a deal for Wake Forest's Jake Dickert",
-   "s": "Dickert led Wake Forest to the ACC title and the No. 4 CFP seed, and is expected to coach the Demon Deacons through the playoff.",
-   "link": "https://www.espn.com/college-football/story/_/id/50744343/sources-michigan-finalizing-deal-wake-forest-dickert"
-  },
-  {
-   "sport": "Boxing",
-   "t": "Fury refuses to shake Joshua's hand at weigh-in",
-   "s": "Tyson Fury came in 17 pounds heavier than Anthony Joshua ahead of their long-awaited heavyweight fight in Cardiff.",
-   "link": "https://www.espn.com/boxing/story/_/id/50742747/tyson-fury-anthony-joshua-weigh-in"
+   "t": "DOJ charges ex-UFC fighters in fight-fixing case",
+   "s": "Former fighters, a trainer and two gamblers are accused of rigging fights and bets using inside information.",
+   "link": "https://thehill.com/policy/sports-gaming/6273621-doj-charges-ufc-fighters-bribery/"
   }
  ],
  "calendar": [
   {
-   "when": "Thu 7:15 PM",
-   "t": "NFL: Vikings at Patriots (Thursday Night Football)"
-  },
-  {
    "when": "Fri 7:00 PM",
-   "t": "NBA Cup final: Spurs vs. Celtics in Indianapolis"
+   "t": "NBA Cup final: Spurs vs. Celtics at Hinkle Fieldhouse, Indianapolis (Prime Video)"
   },
   {
-   "when": "Fri night",
-   "t": "Boxing: Tyson Fury vs. Anthony Joshua in Cardiff (main event expected late, after 1 a.m. UK time)"
+   "when": "Fri 11:01 PM",
+   "t": "Partial government shutdown starts if no funding bill is signed"
   },
   {
    "when": "Sat 11:30 AM",
@@ -271,115 +267,119 @@
    "t": "College football: Army vs. Navy"
   },
   {
-   "when": "Sat 4:00 PM",
-   "t": "UFC 335: Oliveira vs. Lopes, plus Pereira vs. Pavlovich"
+   "when": "Sat 8:00 PM",
+   "t": "UFC 335 main card: Oliveira vs. Lopes, plus Pereira vs. Pavlovich"
   },
   {
    "when": "Sun 7:20 PM",
    "t": "NFL: Bills at Packers (Sunday Night Football)"
+  },
+  {
+   "when": "Mon 7:15 PM",
+   "t": "NFL: Steelers at Jaguars (Monday Night Football)"
   }
  ],
  "number": {
-  "n": "1,586",
-  "s": "Points the Dow fell on Thursday, its worst day since Nov. 5, as inflation and AI-debt fears hit stocks."
+  "n": "$1 trillion",
+  "s": "Roughly how much stock market value Nvidia has lost since Jensen Huang returned as CEO."
  },
  "learn": {
-  "term": "Known Exploited Vulnerabilities (KEV) catalog",
-  "text": "CISA keeps a public list of security flaws that attackers are actually using, not just ones that could be used. Federal agencies must patch KEV entries by a deadline, and many companies use the list to decide what to fix first. On Thursday CISA added four, including the Palo Alto PAN-OS flaw."
+  "term": "SAML signature validation",
+  "text": "SAML is a way to log in once and use many systems: an identity provider vouches for you by sending a signed message to the app. The app must check that signature, or anyone can forge a message saying they are someone else. Today's Palo Alto bug is a flaw in exactly that check."
  },
  "focus": {
-  "title": "Edge servers and firewalls are under fire",
-  "text": "In one day, attackers were exploiting NemesIIS on Microsoft web servers plus new flaws in Fortinet, Palo Alto and Cisco gear, all devices that sit on the internet. This is why defenders rank patches by real-world exploitation, not just CVSS score. Learn to read vendor advisories and the KEV list, and practice spotting web shells on IIS.",
-  "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+  "title": "Edge devices are the front line this week",
+  "text": "In just a few days, defenders have faced exploited bugs in Microsoft IIS, Palo Alto firewalls, F5 BIG-IP and Citrix NetScaler, all systems that face the internet. Huntress saw NemesIIS attackers run code on about 400 IIS servers at 200 organizations within days. Learn to spot these attacks in logs: it is one of the most in-demand skills in a security operations center.",
+  "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html"
  },
  "plan": [
   {
    "time": "7:00",
-   "title": "Morning news in 15 minutes",
-   "detail": "NPR's quick daily news roundup",
-   "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/72383fee-98ec-4aca-89ae-22e7a3fb0dc9/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=72383fee-98ec-4aca-89ae-22e7a3fb0dc9&feed=HMwRVgVt&t=podcast&e=nx-s1-6069095&p=510318&d=802&size=12838497",
-   "epTitle": "Trump Arch And TikTok Settlement, SCOTUS Arizona Voting Laws, Kennedy Center Honors",
-   "show": "Up First from NPR",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/0e/35/25/0e352569-e694-81d9-ea55-5f935981c15a/mza_1788275989855583986.png/600x600bb.jpg"
+   "title": "World news to start the day",
+   "detail": "The BBC's global roundup",
+   "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ps4xnt.mp3",
+   "epTitle": "Germany gets first far-right state premier since WW2",
+   "show": "Global News Podcast",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f1/4f/d1/f14fd1cf-7b5c-0bb7-683d-325c83bb089e/mza_17540730169954302156.jpg/600x600bb.jpg"
   },
   {
    "time": "7:20",
    "title": "Cyber briefing",
-   "detail": "5-minute daily threat update from SANS",
-   "audio": "https://traffic.libsyn.com/securitypodcast/10208.mp3",
-   "epTitle": "Agentic AI Attacks; Exchange 0-Day; Stolen HashiCorp Keys; p7zip Vulnerabilities (Dec 08th, 2026)",
-   "show": "SANS Internet Stormcenter Daily Cyber Security Podcast (Stormcast)",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d4/9c/81/d49c8165-a577-c73c-2bd9-4639ae957f61/mza_487580744484205315.jpg/600x600bb.jpg"
+   "detail": "Quick daily security headlines",
+   "audio": "https://traffic.libsyn.com/secure/cisoseries/CSH_2026-12-08_v2.mp3?dest-id=2260670",
+   "epTitle": "UPDATE: NSA weighs AI crypto limits, LG Energy Solution resumes production, TeamViewer patches critical flaw",
+   "show": "Cybersecurity Headlines",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/51/59/18/515918e0-6e89-bc97-de9c-46949332e64b/mza_16136370076935043765.jpg/600x600bb.jpg"
   },
   {
    "time": "8:00",
-   "title": "Commute: the Nvidia story",
-   "detail": "Why Nvidia's late filing worries investors, the theme behind today's top story",
-   "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP5843076850.mp3",
-   "epTitle": "Nvidia’s Late Filing Is A Red Flag For The Stock",
-   "show": "Prof G Markets",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/7a/23/3b/7a233bad-e655-5d9a-e9a4-532b2ad03f2f/mza_14391801209796191046.jpg/600x600bb.jpg"
+   "title": "Commute: the chip race with China",
+   "detail": "The Economist on competing with China, the backdrop to the Nvidia story",
+   "audio": "https://sphinx.acast.com/p/acast/s/theintelligencepodcast/e/6b17dcb56ff97a60419af8f7/media.mp3?tk=eyJ0ayI6ImRlZmF1bHQiLCJhZHMiOnRydWUsInNwb25zIjp0cnVlLCJzdGF0dXMiOiJwdWJsaWMifQ==&sig=dS5qZaVmQoDC8Ghj0JJbI-WCnqvZOPYoduzRkrEHwjw",
+   "epTitle": "How to tame your dragon: out-making China",
+   "show": "The Intelligence from The Economist",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/63/dd/cf/63ddcf01-0ea9-b6da-72f0-67fe5bba6ff7/mza_9059330379365777168.jpeg/600x600bb.jpg"
   },
   {
    "time": "12:30",
-   "title": "Lunch read: cryptography for normies",
-   "detail": "A plain-English guide to elliptic curves and post-quantum crypto",
-   "link": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai"
+   "title": "Lunch read: how the Nvidia scandal changes its business",
+   "detail": "Wired on why Nvidia may keep control of chips it supplies abroad",
+   "link": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/"
   },
   {
    "time": "18:00",
    "title": "Investor view",
-   "detail": "Top tech investors on Jensen's grilling, Nvidia and the encryption panic",
-   "audio": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/ALLIN-E299_Ch.mp3?dest-id=1928300",
-   "epTitle": "Jensen Grilled, Nvidia Under Fire, Encryption Panic, Warren Buffett's Legacy",
-   "show": "All-In with Chamath, Jason, Sacks & Friedberg",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts124/v4/c7/d2/92/c7d292ea-44b3-47ff-2f5e-74fa5b23db6c/mza_7005270671777648882.png/600x600bb.jpg"
+   "detail": "Michael Dell on reinventing a tech company through every cycle",
+   "audio": "https://traffic.megaphone.fm/CLS4793797903.mp3",
+   "epTitle": "Michael Dell - Making Your Own Tailwinds and Reinventing Dell Through Every Tech Cycle",
+   "show": "Invest Like the Best with Patrick O'Shaughnessy",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/61/ae/be/61aebe7a-06e8-7390-3ae5-f2fc5889e36c/mza_10827489189939068066.jpg/600x600bb.jpg"
   },
   {
    "time": "21:00",
-   "title": "Deep dive: post-quantum crypto",
-   "detail": "Why markets and security teams are sounding the alarm",
-   "audio": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/286e821c-2407-41ff-888c-b51900416d42/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
-   "epTitle": "Why Everyone Is Sounding the Alarm About Post-Quantum Cryptography",
-   "show": "Odd Lots",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f3/99/6a/f3996a52-e4a4-bf0d-b7d6-e376c4058568/mza_15550359494736224565.jpg/600x600bb.jpg"
+   "title": "Weekend deep dive",
+   "detail": "How LEGO built one of the world's great brands",
+   "audio": "https://pscrb.fm/rss/p/media.transistor.fm/4ee1874c/0e5413b4.mp3",
+   "epTitle": "LEGO",
+   "show": "Acquired",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a8/e1/de/a8e1deff-9f88-4e55-a541-b0dc793c0cdc/mza_11539673419613154037.jpg/600x600bb.jpg"
   }
  ],
  "skill": {
-  "title": "Build a KEV patch-priority list",
-  "text": "Open CISA's KEV alert, then download the KEV catalog (JSON or CSV). Filter for Microsoft, Fortinet and Palo Alto entries added this month and write a 5-line patch plan: CVE, product, due date, and how you would check if a server is exposed. Bonus: write a short Python script that prints new KEV entries since a given date.",
-  "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+  "title": "Write a hunt rule for NemesIIS",
+  "text": "Huntress found that each NemesIIS request makes the IIS worker process (w3wp.exe) start vbc.exe twice. Write a simple Sigma rule that alerts when w3wp.exe is the parent of vbc.exe, then test it against a sample Windows process-creation log or a free lab like Splunk's BOTS data. Note one way an attacker could avoid this signal.",
+  "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html"
  },
  "quiz": [
   {
-   "q": "What was the Knesset vote that made Gadi Eisenkot prime minister?",
+   "q": "Who became Israel's prime minister on Thursday?",
    "options": [
-    "61-59",
-    "58-50",
-    "64-56"
+    "Naftali Bennett",
+    "Gadi Eisenkot",
+    "Yair Lapid"
    ],
    "a": 1,
-   "why": "Israel's parliament approved his government 58 to 50."
+   "why": "Eisenkot, a retired general, won a narrow confidence vote and unseated Netanyahu."
   },
   {
-   "q": "What did Jensen Huang say Nvidia will do to stop chip smuggling?",
+   "q": "Until when would the House-passed bill fund most of the government?",
    "options": [
-    "Stop all sales outside the US",
-    "Retain ownership of AI systems it supplies to some cloud providers",
-    "Move production to the US"
+    "Dec. 31",
+    "Jan. 30",
+    "March 19"
    ],
-   "a": 1,
-   "why": "Nvidia will keep ownership instead of selling some systems outright."
+   "a": 2,
+   "why": "The short-term bill extends most federal funding through March 19."
   },
   {
-   "q": "What kind of software does the NemesIIS flaw affect?",
+   "q": "What part of a firewall login does the Palo Alto flaw CVE-2026-0342 affect?",
    "options": [
-    "Microsoft ASP.NET/.NET web servers",
-    "Fortinet firewalls",
-    "Rockwell PLCs"
+    "SAML signature validation",
+    "VPN encryption keys",
+    "Password hashing"
    ],
    "a": 0,
-   "why": "NemesIIS (CVE-2026-142748) is a critical ASP.NET/.NET flaw hitting web servers."
+   "why": "It is an improper signature validation bug in PAN-OS SAML authentication."
   }
  ]
 }
