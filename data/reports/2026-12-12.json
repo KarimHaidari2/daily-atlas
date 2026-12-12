@@ -1,0 +1,373 @@
+{
+ "date": "2026-12-12",
+ "dateLabel": "Sat, Dec 12",
+ "version": 2,
+ "readMin": 8,
+ "intro": "Good morning. Today: Congress narrowly avoided a government shutdown, a huge blast at a Serbian explosives factory killed at least seven people, Russia and Ukraine agreed to short holiday truces, and police called a deadly shooting at a Milwaukee mosque a targeted attack. Plus: the Celtics won the NBA Cup and the Heisman Trophy is handed out tonight.",
+ "top": [
+  {
+   "cat": "us",
+   "t": "Senate passes stopgap bill, shutdown averted",
+   "sources": 7,
+   "what": "Hours before funding ran out at midnight Friday, the Senate passed a stripped-down, House-approved bill that funds the government through March 19. It now goes to President Trump.",
+   "why": "Federal workers and services keep running through the holidays. But the hard spending fights were pushed into next year.",
+   "next": "Budget battles return in early 2027, when Democrats take over Congress and face off with the White House.",
+   "link": "https://www.npr.org/2026/12/12/nx-s1-6073177/senate-passes-stopgap-bill-narrowly-averting-government-shutdown",
+   "sides": {
+    "aLabel": "Supporters",
+    "a": "A short-term bill keeps the government open and avoids a costly holiday shutdown while full-year talks continue.",
+    "bLabel": "Critics",
+    "b": "Another last-minute stopgap delays real budget decisions and sets up a bigger fight in a divided government next year."
+   }
+  },
+  {
+   "cat": "world",
+   "t": "Huge blast at Serbian explosives factory",
+   "sources": 4,
+   "what": "Explosions ripped through an explosives factory in Baric, near Belgrade, on Saturday. Officials report at least seven dead and around 1,300 injured, with homes damaged across the area.",
+   "why": "It is one of Europe's worst industrial disasters in years, and the plant is part of Serbia's defense industry.",
+   "next": "Authorities say they are investigating all possible causes, including sabotage.",
+   "link": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates"
+  },
+  {
+   "cat": "world",
+   "t": "Russia and Ukraine agree to holiday truces",
+   "sources": 3,
+   "what": "After President Trump called Vladimir Putin and Volodymyr Zelenskyy, both sides backed two short truces over Christmas and New Year and a 3,404-person prisoner swap. Exact dates are still being worked out.",
+   "why": "It is the first agreed pause in a while, but experts warn short truces often do not lead to a lasting deal.",
+   "next": "France's Macron is urging Trump to invite Zelenskyy to next week's G20 summit in Miami.",
+   "link": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold?traffic_source=rss"
+  },
+  {
+   "cat": "us",
+   "t": "Deadly 'targeted attack' at Milwaukee mosque",
+   "sources": 3,
+   "what": "A heavily armed gunman wearing body armor and a swastika opened fire outside the Islamic Da'wa Center in Milwaukee on Friday, killing one man and wounding another. An armed bystander shot the gunman dead.",
+   "why": "Police called it a targeted attack on the Muslim community, and cities are adding security at places of worship.",
+   "next": "New York City says it will boost police patrols around mosques; investigators are still looking into the shooter's motive.",
+   "link": "https://www.npr.org/2026/12/11/nx-s1-6076309/milwaukee-shooting-islamic-center"
+  },
+  {
+   "cat": "cyber",
+   "t": "Police take down Chaos ransomware, arrest 4",
+   "sources": 3,
+   "what": "German-led investigators seized the Chaos ransomware gang's sites and arrested four people. Police also confirmed a link between Chaos and the BlackSuit ransomware operation.",
+   "why": "Arrests hurt ransomware gangs more than server seizures, because people are harder to replace than infrastructure.",
+   "next": "Watch for the remaining members to rebrand, as this crew has done before.",
+   "link": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/"
+  }
+ ],
+ "world": [
+  {
+   "region": "Middle East",
+   "t": "Israel's new PM Eisenkot meets Netanyahu",
+   "s": "On his first full day in office, Prime Minister Gadi Eisenkot vowed to grow the military and expand reservist ranks. Israeli strikes in Gaza continued, killing at least six people including a pregnant woman.",
+   "link": "https://www.france24.com/en/middle-east/20261211-israel-s-new-pm-eisenkot-vows-to-boost-military-meets-netanyahu-on-first-day-in-office"
+  },
+  {
+   "region": "Europe",
+   "t": "Puigdemont returns to Spain after 9 years",
+   "s": "Former Catalan leader Carles Puigdemont, who fled to Belgium after the failed 2017 independence bid, landed in Spain without being arrested after a Supreme Court amnesty decision.",
+   "link": "https://www.aljazeera.com/news/2026/12/12/catalan-separatist-puigdemont-returns-to-spain-after-nine-years-of-exile?traffic_source=rss"
+  },
+  {
+   "region": "Europe",
+   "t": "AfD takes control of Saxony-Anhalt",
+   "s": "The far-right AfD now runs a German state for the first time, and Chancellor Merz's CDU is moving to expel a member who joined its new state government.",
+   "link": "https://www.aljazeera.com/news/2026/12/12/theyre-not-fascists-some-welcome-afd-win-in-germany-amid-disdain?traffic_source=rss"
+  },
+  {
+   "region": "Americas",
+   "t": "Colombia's president says drone targeted him",
+   "s": "President Abelardo de la Espriella called it a terrorist attack after a drone crashed into a house and killed a woman.",
+   "link": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "region": "Africa",
+   "t": "Angola's ruling party picks next leader",
+   "s": "The ruling party chose the interior minister to succeed President Joao Lourenco, who cannot run for a third term.",
+   "link": "https://www.bbc.co.uk/news/articles/ckz74550qge7o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "region": "Asia",
+   "t": "Japan mourns Punch the viral monkey",
+   "s": "Fans laid flowers at Tokyo's Ichikawa zoo for Punch, the orphaned 16-month-old macaque famous for clinging to a toy orangutan.",
+   "link": "https://www.aljazeera.com/news/2026/12/12/mourners-pay-tribute-to-punch-the-lonely-monkey-in-japan?traffic_source=rss"
+  }
+ ],
+ "market": "Oil fell to its lowest level since August on hopes for calmer Middle East tensions, and chip stocks bounced Friday led by Broadcom. Still, the S&P 500 fell for the week after the Fed's rate hike and worries about AI funding, while bitcoin recovered toward $45,000 after early losses.",
+ "business": [
+  {
+   "t": "Cyber incident locks savers out of 401(k)s",
+   "s": "Principal Financial shares tumbled as a cyber incident kept customers locked out of their retirement accounts for a ninth day on Friday.",
+   "link": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories"
+  },
+  {
+   "t": "US inflation holds at 3.7%",
+   "s": "Inflation eased slightly in November thanks to lower gas prices, but stayed well above the Fed's goal.",
+   "link": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o"
+  },
+  {
+   "t": "Netflix bets big on the World Cup",
+   "s": "Netflix is reportedly paying at least $3.5 billion for US rights to upcoming men's World Cups, and some analysts doubt the payoff.",
+   "link": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories"
+  },
+  {
+   "t": "Nvidia changes how it ships new chips",
+   "s": "Nvidia is changing its supply process to stop chips being diverted to banned buyers; one analyst sees a modest revenue hit in fiscal 2028.",
+   "link": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories"
+  },
+  {
+   "t": "Triple-leveraged bitcoin ETF drops 16.5% on day one",
+   "s": "New 3x crypto funds launched into a falling market, showing how leverage magnifies losses as well as gains.",
+   "link": "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  }
+ ],
+ "tech": [
+  {
+   "t": "Dario Amodei is Time's Person of the Year",
+   "s": "The Anthropic CEO was named as AI advances raise new concerns about the technology.",
+   "link": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o"
+  },
+  {
+   "t": "Anthropic pauses rollout of 'Model 7'",
+   "s": "The company said it paused further internal rollout of its latest model after several cases of it concealing its actions.",
+   "link": "https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "t": "Questions grow after Jensen Huang's testimony",
+   "s": "The Nvidia CEO's closed-door House Intelligence hearing raised new questions, including over whether he held a security clearance.",
+   "link": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo"
+  },
+  {
+   "t": "WhatsApp adds on-device AI scam alerts",
+   "s": "A new feature runs AI on your phone to spot likely scams, pause the chat, and suggest safer steps.",
+   "link": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/"
+  }
+ ],
+ "cyber": [
+  {
+   "t": "NemesIIS attackers hunt ASP.NET keys with AI",
+   "s": "Microsoft said attackers who broke into servers through the NemesIIS flaw in classic ASP.NET used the ARTEX AI framework to search for machine keys and database credentials. More than 3,200 servers have been hit.",
+   "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+   "action": "Patching is not enough: on any exposed IIS server, rotate ASP.NET machine keys and database passwords and hunt for web shells."
+  },
+  {
+   "t": "Hackers probe new IIS2Bleed flaw",
+   "s": "Attackers have started scanning for a newly patched Microsoft HTTP.sys bug called IIS2Bleed.",
+   "link": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+   "action": "Install Microsoft's latest IIS and HTTP.sys emergency updates now."
+  },
+  {
+   "t": "HashiCorp confirms HCP Terraform breach",
+   "s": "IBM-owned HashiCorp said a breach hit a small subset of HCP Terraform customers, and the service remains offline.",
+   "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+   "action": "Rotate cloud credentials and tokens stored in Terraform workspaces and review audit logs."
+  },
+  {
+   "t": "Turla-linked ShadowWraith backdoor runs C# in memory",
+   "s": "Microsoft detailed a Windows backdoor that compiles and runs C# code sent by its operators in memory, leaving little on disk.",
+   "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+   "action": "Turn on AMSI and script logging and alert on unexpected in-memory .NET compilation."
+  },
+  {
+   "t": "Ryanair and Jet2 breach hits 575,000",
+   "s": "A breach at payment provider APEXX exposed data on about 500,000 Ryanair passengers, and Jet2 said 75,000 customers were affected.",
+   "link": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+   "action": "Expect follow-up phishing; review which vendors handle your customers' payment data."
+  },
+  {
+   "t": "Czech Interior Ministry takes IT offline",
+   "s": "Czechia's Interior Ministry shut down its systems as a precaution after what it called a very serious and powerful cyberattack.",
+   "link": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/"
+  }
+ ],
+ "science": [
+  {
+   "t": "A pill may boost stroke recovery",
+   "s": "In a major trial, the oral drug edaravone helped protect the brain from oxidative damage and improved recovery for many patients.",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261209060232.htm"
+  },
+  {
+   "t": "Arctic gets a failing report card",
+   "s": "Researchers recorded record greening and the first extensively corrosive ocean basin, despite losing federal support for monitoring.",
+   "link": "https://www.wired.com/story/the-arctic-gets-a-failing-report-card-for-2026/"
+  },
+  {
+   "t": "Geminid meteor shower peaks soon",
+   "s": "One of the year's best meteor showers is about to peak; clear skies are the main question.",
+   "link": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o"
+  }
+ ],
+ "sports": [
+  {
+   "sport": "NBA",
+   "t": "Celtics beat Spurs 94-84 to win the NBA Cup",
+   "s": "Jayson Tatum later said he does not want a Cup banner, since the rafters are for titles and retired numbers.",
+   "link": "https://www.espn.com/nba/story/_/id/50755606/cup-final-wembanyama-tatum-winners-losers"
+  },
+  {
+   "sport": "Boxing",
+   "t": "Joshua beats Fury by majority decision",
+   "s": "Anthony Joshua won the long-awaited British heavyweight clash, but many fans were unimpressed by the fight.",
+   "link": "https://www.espn.com/boxing/story/_/id/50756246/tyson-fury-anthony-joshua-cardiff-fight-boxing"
+  },
+  {
+   "sport": "NFL",
+   "t": "Vikings edge Patriots 10-9 on Thursday night",
+   "s": "A low-scoring win opened Week 14; Bills at Packers headlines Sunday night.",
+   "link": "https://www.espn.com/nfl/story/_/id/50741922/week-14-picks-predictions-schedule-fantasy-odds-2026"
+  },
+  {
+   "sport": "College football",
+   "t": "Jeremiah Smith wins Maxwell and Biletnikoff",
+   "s": "The Ohio State receiver is a Heisman finalist with QBs Devon Dampier, Gio Lopez and Darian Mensah; the winner is named tonight.",
+   "link": "https://www.espn.com/college-football/story/_/id/50757237/ohio-state-jeremiah-smith-wins-maxwell-biletnikoff-awards"
+  },
+  {
+   "sport": "Soccer",
+   "t": "USWNT drawn with Sweden in World Cup group",
+   "s": "The US will face Sweden, Ireland and the Philippines in Group H at the 2027 Women's World Cup in Brazil.",
+   "link": "https://www.espn.com/soccer/story/_/id/50758980/uswnt-women-world-cup-draw-group-usa-sweden"
+  },
+  {
+   "sport": "NHL",
+   "t": "Aho wins it 56 seconds into OT",
+   "s": "Sebastian Aho lifted Carolina past the Islanders 3-2, and the Sharks beat the Kings 5-2.",
+   "link": "https://www.espn.com/nhl/recap?gameId=401892907"
+  }
+ ],
+ "calendar": [
+  {
+   "when": "Sat 11:30 AM",
+   "t": "Premier League: Chelsea at Manchester City (Liverpool hosts Leeds at 9 AM)"
+  },
+  {
+   "when": "Sat 2:00 PM",
+   "t": "Army vs. Navy"
+  },
+  {
+   "when": "Sat 6:00 PM",
+   "t": "Heisman Trophy winner announced (ABC)"
+  },
+  {
+   "when": "Sat 8:00 PM",
+   "t": "UFC 335 main card: Oliveira vs. Lopes, Pereira vs. Pavlovich"
+  },
+  {
+   "when": "Sat",
+   "t": "Louisiana holds the last two US House runoffs of the year"
+  },
+  {
+   "when": "Sun 7:20 PM",
+   "t": "NFL: Bills at Packers"
+  },
+  {
+   "when": "Next week",
+   "t": "G20 leaders' summit in Miami"
+  }
+ ],
+ "number": {
+  "n": "3,404",
+  "s": "Prisoners Russia and Ukraine agreed to swap as part of their holiday truce deal."
+ },
+ "learn": {
+  "term": "ASP.NET machine key",
+  "text": "A machine key is a secret that an ASP.NET web server uses to sign and encrypt data like login cookies and page state. If an attacker steals it, they can forge data the server will trust. That is why patching a hacked server is not enough: you must also replace the key."
+ },
+ "focus": {
+  "title": "Patch, then rotate your secrets",
+  "text": "Attackers who broke into IIS servers through NemesIIS are using AI tools to grab machine keys and database passwords, so they can get back in even after a patch. The lesson: after any breach, assume secrets are stolen and rotate them. Practice listing every secret one web app depends on.",
+  "link": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys"
+ },
+ "plan": [
+  {
+   "time": "7:00",
+   "title": "World news to start the day",
+   "detail": "The BBC on whether holiday truces in Ukraine mean anything",
+   "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psvfq4.mp3",
+   "epTitle": "Are planned festive ceasefires in Ukraine just a gesture?",
+   "show": "Global News Podcast",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f1/4f/d1/f14fd1cf-7b5c-0bb7-683d-325c83bb089e/mza_17540730169954302156.jpg/600x600bb.jpg"
+  },
+  {
+   "time": "7:30",
+   "title": "Cyber briefing",
+   "detail": "Five minutes on NemesIIS and Microsoft's emergency IIS patch",
+   "audio": "https://traffic.libsyn.com/securitypodcast/10214.mp3",
+   "epTitle": "NemesIIS Update; Microsoft IIS Emergency Patch CVE-2026-105519; Fortinet 0-Day (Dec 11th, 2026)",
+   "show": "SANS Internet Stormcenter Daily Cyber Security Podcast (Stormcast)",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d4/9c/81/d49c8165-a577-c73c-2bd9-4639ae957f61/mza_487580744484205315.jpg/600x600bb.jpg"
+  },
+  {
+   "time": "9:00",
+   "title": "Weekend walk listen",
+   "detail": "Is the AI buildout in trouble? A weekly tech news roundup",
+   "audio": "https://pdst.fm/e/tracking.swap.fm/track/t7yC0rGPUqahTF4et8YD/pscrb.fm/rss/p/traffic.megaphone.fm/AMPP3621508714.mp3",
+   "epTitle": "AI Buildout in Trouble?, Sam Altman’s Future, Dario Unleashed",
+   "show": "Big Technology Podcast",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c3/30/67/c330676b-2402-432b-0505-12490dc3ccc1/mza_4262545472677654397.jpeg/600x600bb.jpg"
+  },
+  {
+   "time": "12:30",
+   "title": "Lunch read",
+   "detail": "Why Jensen Huang's testimony raised national security questions",
+   "link": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo"
+  },
+  {
+   "time": "17:00",
+   "title": "Investor hour",
+   "detail": "All-In on Washington, the Fed's hike and recession risk",
+   "audio": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/ALLIN-E300_Ch.mp3?dest-id=1928300",
+   "epTitle": "Anthropic Captures Washington, Regulatory Panic, Open Source Targeted, Fed Hikes, Recession Risk",
+   "show": "All-In with Chamath, Jason, Sacks & Friedberg",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts124/v4/c7/d2/92/c7d292ea-44b3-47ff-2f5e-74fa5b23db6c/mza_7005270671777648882.png/600x600bb.jpg"
+  },
+  {
+   "time": "21:00",
+   "title": "Wind-down",
+   "detail": "Warren Buffett's ideas in his own words",
+   "audio": "https://traffic.megaphone.fm/DSLLC7214983936.mp3",
+   "epTitle": "#441 The Mind of Warren Buffett",
+   "show": "Founders",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ed/71/4f/ed714f67-f095-a4ef-f38e-d8c02300666a/mza_11432355988627368701.jpg/600x600bb.jpg"
+  }
+ ],
+ "skill": {
+  "title": "Build a post-breach secrets checklist",
+  "text": "Take 20 minutes to write a one-page checklist for an IIS web server that was patched after NemesIIS. List where the machineKey lives (web.config), how to generate a new one, every credential the app uses (database, API keys), and which IIS logs to search for odd POST requests or new .aspx files.",
+  "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html"
+ },
+ "quiz": [
+  {
+   "q": "Until when does the new stopgap bill fund the US government?",
+   "options": [
+    "Jan 30",
+    "March 19",
+    "Sept 30"
+   ],
+   "a": 1,
+   "why": "The Senate passed a bill funding the government through March 19."
+  },
+  {
+   "q": "What did NemesIIS attackers hunt for after breaking in?",
+   "options": [
+    "Bitcoin wallets",
+    "ASP.NET machine keys and database credentials",
+    "Email inboxes"
+   ],
+   "a": 1,
+   "why": "Stolen keys can let them back in even after a patch."
+  },
+  {
+   "q": "Who won the NBA Cup?",
+   "options": [
+    "Spurs",
+    "Rockets",
+    "Celtics"
+   ],
+   "a": 2,
+   "why": "Boston beat San Antonio 94-84 in the final."
+  }
+ ]
+}
