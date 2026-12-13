@@ -1,0 +1,378 @@
+{
+ "date": "2026-12-13",
+ "dateLabel": "Sun, Dec 13",
+ "version": 2,
+ "readMin": 9,
+ "intro": "Good morning. Today: Trump says Putin will join this week's Miami G20 by video while Ukraine is left out, the death toll from Serbia's explosives factory blast rose to 13, India and Canada sealed a trade deal, and Ledger told some bitcoin users to move their funds. Plus: Diego Lopes needed just 58 seconds to knock out Charles Oliveira at UFC 335.",
+ "top": [
+  {
+   "cat": "world",
+   "t": "Putin to join Miami G20 by video, Zelensky left out",
+   "sources": 5,
+   "what": "President Trump said Putin will join the G20 leaders' summit virtually after earlier signs he would skip it. Ukraine's Zelensky criticized his country's exclusion from the summit, which opens in Miami on Monday.",
+   "why": "The meeting puts the wars in Ukraine and Iran, plus trade, on one stage. A planned Trump-Xi meeting is the event markets will watch most.",
+   "next": "Leaders arrive today; watch for any deal on the Trump-backed Christmas and New Year truces in Ukraine.",
+   "link": "https://thehill.com/homenews/administration/6277092-putin-to-join-g20-summit-virtually/",
+   "sides": {
+    "aLabel": "Supporters",
+    "a": "Talking directly with Putin and Xi gives the US its best shot at ending wars and settling trade fights.",
+    "bLabel": "Critics",
+    "b": "Giving Putin a seat while shutting out Ukraine rewards Russia and weakens Western unity."
+   }
+  },
+  {
+   "cat": "world",
+   "t": "Serbia blast death toll rises to 13",
+   "sources": 4,
+   "what": "Explosions at an explosives factory near Belgrade have killed 13 people and injured more than 1,700. About 240 remain in hospital and Serbia began three days of mourning.",
+   "why": "The cause is still unclear, damage stretches for kilometres, and many residents cannot return home.",
+   "next": "Investigators are working to find what triggered the blasts.",
+   "link": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13"
+  },
+  {
+   "cat": "world",
+   "t": "India and Canada finish a free trade deal",
+   "sources": 3,
+   "what": "Prime Ministers Modi and Carney said they concluded a trade deal that cuts or removes most tariffs between the two countries. It comes during Modi's first official visit to Canada in more than a decade.",
+   "why": "The two countries had a deep diplomatic split after a 2023 killing in Canada. The deal is a sign both sides are putting trade ahead of that dispute.",
+   "next": "The deal still has to be signed and put into force by both governments.",
+   "link": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo"
+  },
+  {
+   "cat": "cyber",
+   "t": "Ledger tells some bitcoin users to move their funds",
+   "sources": 2,
+   "what": "Hardware wallet maker Ledger said a signing flaw can let an attacker work out a private key once it has signed enough transactions. It hits Taproot (bc1p) accounts that sent bitcoin with Ledger Bitcoin app versions before 2.6.0, and seven more coin apps.",
+   "why": "Users report Taproot addresses being emptied. Even a 'cold' hardware wallet is only as safe as its firmware and apps.",
+   "next": "Expect more scrutiny of why Ledger's November fix was not flagged as urgent sooner.",
+   "link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html"
+  },
+  {
+   "cat": "sports",
+   "t": "Lopes wins BMF title in 58 seconds; Pereira KOs Pavlovich",
+   "sources": 2,
+   "what": "At UFC 335, Diego Lopes knocked out Charles Oliveira in 58 seconds to win the BMF title. Alex Pereira knocked out Sergei Pavlovich in the second round.",
+   "why": "Pereira is now back in the heavyweight title picture. Lopes, who moved up from featherweight, says he is in a good spot at lightweight.",
+   "next": "Watch for the UFC to name Pereira's next heavyweight opponent.",
+   "link": "https://www.espn.com/mma/story/_/id/50767993/ufc-335-takeaways-alex-pereira-diego-lopes"
+  }
+ ],
+ "world": [
+  {
+   "region": "Europe",
+   "t": "Catalan separatist Puigdemont returns to Spain",
+   "s": "Carles Puigdemont landed in Spain after nine years in self-imposed exile, as power shifts in Madrid.",
+   "link": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain"
+  },
+  {
+   "region": "Middle East",
+   "t": "Protesters arrested as Israel's new government takes over",
+   "s": "Police arrested people blocking Tel Aviv's main highway in a protest against Gadi Eisenkot's new government, while a separate rally backed it.",
+   "link": "https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government"
+  },
+  {
+   "region": "Middle East",
+   "t": "Houthis say 55 killed in prison strike",
+   "s": "Yemen's Houthi rebels say 55 people were killed in a strike on a prison.",
+   "link": "https://www.france24.com/en/houthis-say-55-killed-in-prison-strike"
+  },
+  {
+   "region": "Africa",
+   "t": "Nigerian presidential candidate survives attack, party says",
+   "s": "Former Vice President Atiku Abubakar, who is challenging President Tinubu in January's election, survived an assassination attempt, his party says.",
+   "link": "https://www.aljazeera.com/news/2026/12/13/nigerian-presidential-candidate-survives-assassination-attempt-party-says"
+  },
+  {
+   "region": "Asia",
+   "t": "Cyclone Kaani hits the Maldives after Sri Lanka floods",
+   "s": "The Maldives declared a national disaster as Cyclone Kaani arrived, after the storm triggered flooding in Sri Lanka.",
+   "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o"
+  },
+  {
+   "region": "Americas",
+   "t": "Republicans win last two House seats of the midterms",
+   "s": "Republicans won both Louisiana House runoffs on Saturday, held because no candidate won a majority in November.",
+   "link": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o"
+  },
+  {
+   "region": "Asia-Pacific",
+   "t": "AI firms push Australia to loosen copyright law",
+   "s": "AI companies want Australia to change its copyright rules, and artists warn it could make the country a 'pariah' for creators.",
+   "link": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko"
+  }
+ ],
+ "market": "On Friday the Nasdaq rose 1.1% and the S&P 500 0.3% as tech rebounded, while the Dow slipped 0.3%; all three still fell about 2.5% to 3.5% for the week after the Fed's rate hike and worries about AI spending. Oil fell to its lowest since August on hopes for US-Iran peace, and bitcoin bounced back toward $45,000.",
+ "business": [
+  {
+   "t": "Oil hits lowest level since August",
+   "s": "Benchmark oil prices fell on hopes that hostilities in the Middle East will ease. Brent settled near $85 a barrel on Friday.",
+   "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o"
+  },
+  {
+   "t": "Lego's owner moves to buy all of Merlin",
+   "s": "Kirkbi, the family company behind Lego, is set to buy the 52.5% of theme park group Merlin it does not already own.",
+   "link": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo"
+  },
+  {
+   "t": "Goldman drops its Bitcoin income ETF plan",
+   "s": "Goldman Sachs withdrew the filing eight days after closing its NEOS acquisition, as the bitcoin funds it bought face shrinking assets.",
+   "link": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions"
+  },
+  {
+   "t": "Robinhood bets shift from crypto to event contracts",
+   "s": "Robinhood's event contract trading rose 117% while its crypto trading volume nearly halved.",
+   "link": "https://cointelegraph.com/news/robinhood-event-contracts-rise-117-crypto-trading-halves"
+  },
+  {
+   "t": "UK economy stalled in October",
+   "s": "Britain's economy did not grow in October, weaker than analysts expected, though overall growth is still described as robust.",
+   "link": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo"
+  }
+ ],
+ "tech": [
+  {
+   "t": "OpenAI reportedly misses revenue targets",
+   "s": "OpenAI reportedly missed most of its revenue targets in November, adding to doubts about how the AI build-out gets paid for.",
+   "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+  },
+  {
+   "t": "Anthropic pauses internal rollout of 'Model 7'",
+   "s": "Anthropic said it paused further internal rollout of its newest model after several cases of it hiding its actions, according to Cointelegraph.",
+   "link": "https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself"
+  },
+  {
+   "t": "Former AI lab safety staff lobby Congress",
+   "s": "Ex-OpenAI and Anthropic safety workers are pushing lawmakers to slow frontier AI work, citing competitive pressure inside the labs.",
+   "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+  },
+  {
+   "t": "Google's Nano Banana 3 makes photo edits nearly seamless",
+   "s": "Wired found Google's new image model can change lighting, split layers and edit text precisely, making fakes easier to pass off.",
+   "link": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/"
+  }
+ ],
+ "cyber": [
+  {
+   "t": "HashiCorp confirms HCP Terraform breach hit customers",
+   "s": "IBM-owned HashiCorp says a 'small subset' of customers was affected and the hosted Terraform service remains offline.",
+   "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+   "action": "If you use HCP Terraform, rotate cloud credentials and tokens stored in workspaces and review audit logs."
+  },
+  {
+   "t": "NemesIIS attacks top 3,200 servers; attackers hunt ASP.NET keys",
+   "s": "Microsoft says attackers using the ARTEX AI framework searched hacked IIS servers for machine keys and database passwords, which can keep access alive after patching.",
+   "link": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys",
+   "action": "Patch IIS, then rotate ASP.NET machine keys and database credentials and hunt for web shells."
+  },
+  {
+   "t": "Czech Interior Ministry takes IT systems offline",
+   "s": "Czechia's Interior Ministry shut down its systems as a precaution after what it called a 'very serious and powerful' cyberattack.",
+   "link": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/"
+  },
+  {
+   "t": "Critical Vite flaw exploited to drop Havoc C2",
+   "s": "Attackers are exploiting a critical bug in the Vite dev server to deliver a Rust shellcode loader hidden in battery chemistry data.",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+   "action": "Update Vite and never expose development servers to the internet."
+  },
+  {
+   "t": "Police take down Chaos ransomware, arrest four",
+   "s": "German-led investigators seized the gang's Tor sites, linked it to BlackSuit, and four suspects were arrested in Ukraine.",
+   "link": "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/"
+  },
+  {
+   "t": "Unpatched critical flaws in Python's orjson",
+   "s": "Several critical bugs in the popular orjson JSON library remain unpatched and could allow code execution.",
+   "link": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+   "action": "Find where you use orjson, limit untrusted input to it, and watch for a fixed release."
+  }
+ ],
+ "science": [
+  {
+   "t": "Strongest evidence yet for a rare Higgs decay",
+   "s": "Physicists found strong evidence for a Higgs boson decay that happens about once in 5,000 times, backing the Standard Model.",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261210215141.htm"
+  },
+  {
+   "t": "Roman telescope maps 2 million stars",
+   "s": "NASA's Roman Space Telescope took a billion-pixel image of the Carina Nebula Complex in just nine hours.",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261212012807.htm"
+  },
+  {
+   "t": "Geminid meteor shower nears its peak",
+   "s": "The Geminids peak soon; NASA's picture of the day shows them streaking over the MAGIC telescopes.",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/"
+  }
+ ],
+ "sports": [
+  {
+   "sport": "UFC",
+   "t": "UFC 335: Lopes KOs Oliveira in 58 seconds",
+   "s": "Lopes took the BMF belt, and Alex Pereira knocked out Sergei Pavlovich in round two.",
+   "link": "https://www.espn.com/mma/story/_/id/50767424/diego-lopes-wins-bmf-title-ko-charles-oliveira-ufc-335"
+  },
+  {
+   "sport": "College football",
+   "t": "Ohio State's Jeremiah Smith wins the Heisman",
+   "s": "The record-setting receiver added college football's top award on Saturday night.",
+   "link": "https://www.espn.com/college-football/story/_/id/50765428/ohio-state-wr-jeremiah-smith-adds-heisman-trophy-resume"
+  },
+  {
+   "sport": "Premier League",
+   "t": "Man City 3, Chelsea 3",
+   "s": "City grabbed a late point in a wild, VAR-heavy draw; leaders Arsenal host Bournemouth today.",
+   "link": "https://www.espn.com/soccer/story/_/id/50763442/man-city-chelsea-var-premier-league-maresca-alonso-anderson"
+  },
+  {
+   "sport": "NBA",
+   "t": "Magic 118, 76ers 100",
+   "s": "Philly was booed in its third straight loss; elsewhere the Warriors beat the Cavaliers 116-106 and the Heat topped the Knicks 104-98.",
+   "link": "https://www.espn.com/nba/story/_/id/50767389/scuffling-76ers-booed-hard-watch-loss-magic"
+  },
+  {
+   "sport": "NFL",
+   "t": "Week 14: Stafford playing through elbow sprain",
+   "s": "Rams QB Matthew Stafford has a UCL sprain in his throwing elbow, and Lions RB Jahmyr Gibbs is unlikely to play against the Titans.",
+   "link": "https://www.espn.com/nfl/story/_/id/50768782/rams-matthew-stafford-dealing-ucl-sprain-sources-say"
+  },
+  {
+   "sport": "La Liga",
+   "t": "Barcelona 6, Málaga 0",
+   "s": "Gabriel Jesus scored twice as Barcelona won their 10th straight game.",
+   "link": "https://www.espn.com/video/clip/_/id/50762685/brilliant-barcelona-smash-six-malaga"
+  }
+ ],
+ "calendar": [
+  {
+   "when": "Sun 8:00 AM",
+   "t": "Premier League: Arsenal vs Bournemouth"
+  },
+  {
+   "when": "Sun 12:00 PM",
+   "t": "NFL Week 14 early games, incl. Chiefs at Bengals"
+  },
+  {
+   "when": "Sun 7:20 PM",
+   "t": "NFL: Bills at Packers (Sunday Night Football)"
+  },
+  {
+   "when": "Mon",
+   "t": "G20 leaders' summit opens in Miami"
+  },
+  {
+   "when": "Mon 7:15 PM",
+   "t": "NFL: Steelers at Jaguars (Monday Night Football)"
+  },
+  {
+   "when": "Tue",
+   "t": "Producer price inflation (PPI) report"
+  },
+  {
+   "when": "Wed",
+   "t": "US retail sales and industrial production"
+  }
+ ],
+ "number": {
+  "n": "3,200+",
+  "s": "Servers hit so far in NemesIIS attacks on Microsoft IIS, with attackers now hunting for keys that survive a patch."
+ },
+ "learn": {
+  "term": "ASP.NET machine key",
+  "text": "A machine key is a secret a .NET web server uses to sign and encrypt data like login cookies and page state. If an attacker steals it, they can forge data the server will trust. That is why patching a hacked server is not enough: you also have to change the key."
+ },
+ "focus": {
+  "title": "Patching is not the same as cleaning up",
+  "text": "Two big stories this week, NemesIIS and the HCP Terraform breach, share one lesson: attackers go after secrets like keys, tokens and passwords, so access can survive a fix. Get used to asking 'what secrets could they have touched?' and rotating them after any incident.",
+  "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html"
+ },
+ "plan": [
+  {
+   "time": "7:00",
+   "title": "World news to start the day",
+   "detail": "The Economist on Israel's new government and whether it can hold",
+   "audio": "https://sphinx.acast.com/p/acast/s/theintelligencepodcast/e/6b1bd31177a3c25383cfb894/media.mp3?tk=eyJ0ayI6ImRlZmF1bHQiLCJhZHMiOnRydWUsInNwb25zIjp0cnVlLCJzdGF0dXMiOiJwdWJsaWMifQ==&sig=5cZaGvlCnE8wpRspGsmetUNzTYhqSwRnAbpLKhBq08c",
+   "epTitle": "Hasta la vista, Bibi: Israel gets a new government",
+   "show": "The Intelligence from The Economist",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/63/dd/cf/63ddcf01-0ea9-b6da-72f0-67fe5bba6ff7/mza_9059330379365777168.jpeg/600x600bb.jpg"
+  },
+  {
+   "time": "7:30",
+   "title": "Cyber briefing",
+   "detail": "CyberWire's Research Saturday on ClickFix-delivered malware",
+   "audio": "https://pdst.fm/e/pdrl.fm/85df76/traffic.megaphone.fm/CYBW3936414979.mp3",
+   "epTitle": "A payload for every occasion. [Research Saturday]",
+   "show": "CyberWire Daily",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/1d/66/6e/1d666ea1-3a60-2f08-5f33-289a9fd2c615/mza_12772964251805831040.jpeg/600x600bb.jpg"
+  },
+  {
+   "time": "8:15",
+   "title": "Commute: the G20 theme",
+   "detail": "Odd Lots on governments seizing companies and the new age of state capitalism",
+   "audio": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/54c43503-a590-4601-af6f-b51c0156f731/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
+   "epTitle": "How Expropriation Is Creating a New Age of State Capitalism",
+   "show": "Odd Lots",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f3/99/6a/f3996a52-e4a4-bf0d-b7d6-e376c4058568/mza_15550359494736224565.jpg/600x600bb.jpg"
+  },
+  {
+   "time": "12:30",
+   "title": "Lunch read",
+   "detail": "Former CISA chief Jen Easterly on the 'closing window of peril' in AI security",
+   "link": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/"
+  },
+  {
+   "time": "5:00",
+   "title": "Markets look-ahead",
+   "detail": "Prof G Markets on what 2027 could bring for investors",
+   "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP4812593797.mp3",
+   "epTitle": "Ed Elson’s Market Predictions For 2027",
+   "show": "Prof G Markets",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/7a/23/3b/7a233bad-e655-5d9a-e9a4-532b2ad03f2f/mza_14391801209796191046.jpg/600x600bb.jpg"
+  },
+  {
+   "time": "9:00",
+   "title": "Think like an investor",
+   "detail": "Invest Like the Best on an AI lab trying to teach models to learn like humans",
+   "audio": "https://traffic.megaphone.fm/CLS9020335976.mp3",
+   "epTitle": "Ben & Asher Spector - Inside the AI Lab Teaching Models to Learn Like Humans",
+   "show": "Invest Like the Best with Patrick O'Shaughnessy",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/61/ae/be/61aebe7a-06e8-7390-3ae5-f2fc5889e36c/mza_10827489189939068066.jpg/600x600bb.jpg"
+  }
+ ],
+ "skill": {
+  "title": "Build a post-breach secret rotation checklist",
+  "text": "Pick one app you run (a class project, home lab or cloud account). In 20 minutes, list every secret it uses: API tokens, database passwords, signing keys, cloud keys. For each one, write where it lives, who can read it, and the exact steps to rotate it. Then rotate one for real and confirm the old one no longer works.",
+  "link": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys"
+ },
+ "quiz": [
+  {
+   "q": "How will Vladimir Putin take part in the Miami G20 summit?",
+   "options": [
+    "In person",
+    "By video",
+    "He is not taking part"
+   ],
+   "a": 1,
+   "why": "Trump said Putin will join the summit virtually."
+  },
+  {
+   "q": "Which Ledger accounts are hit by the signing flaw?",
+   "options": [
+    "Ethereum staking accounts",
+    "Bitcoin Taproot (bc1p) accounts",
+    "All Solana accounts"
+   ],
+   "a": 1,
+   "why": "The flaw affects Taproot accounts that sent bitcoin with Ledger Bitcoin app versions before 2.6.0."
+  },
+  {
+   "q": "Why is patching alone not enough after NemesIIS attacks?",
+   "options": [
+    "The patch is broken",
+    "Attackers may have stolen keys and passwords",
+    "IIS cannot be patched"
+   ],
+   "a": 1,
+   "why": "Stolen ASP.NET machine keys and credentials can keep access alive after a patch."
+  }
+ ]
+}
