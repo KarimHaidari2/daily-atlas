@@ -159,28 +159,28 @@
  ],
  "cyber": [
   {
-   "t": "NemesIIS flaw used to hack US government servers",
-   "s": "Attackers, including a likely Chinese-speaking group using the ARTEX AI framework, are exploiting the critical NemesIIS bug (CVE-2026-142748) in classic ASP.NET on IIS; ransomware gangs have joined in.",
+   "t": "NemesIIS flaw used to hack 81 US government servers",
+   "s": "A likely Chinese-speaking actor using the ARTEX AI framework planted webshells on 81 US government servers in under 13 hours on Dec 9-10, via the critical NemesIIS bug (CVE-2026-142748, CVSS 9.8) in classic ASP.NET on IIS. Ransomware gangs are now using it too.",
    "link": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/",
-   "action": "Patch IIS now, then rotate ASP.NET machine keys and any secrets in web.config."
+   "action": "Install the Dec 8 .NET Framework update and the out-of-band CVE-2026-105519 fix, reboot, then rotate machine keys and other secrets."
   },
   {
    "t": "Etherscan breached through ASP.NET and IIS flaws",
-   "s": "The Ethereum blockchain explorer said some of its servers were compromised using NemesIIS and a second recently disclosed IIS flaw.",
+   "s": "The Ethereum blockchain explorer said some servers were breached through NemesIIS and a second IIS flaw. Huntress counts more than 3,300 compromised servers across about 3,000 organizations so far.",
    "link": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
-   "action": "Inventory every internet-facing IIS server, not just the obvious ones."
+   "action": "Find every internet-facing IIS server, including Exchange and SharePoint, and hunt for webshells and odd w3wp.exe child processes."
   },
   {
    "t": "Vite bug exploited to backdoor AI coding tools",
-   "s": "Attackers are using a recently patched critical Vite flaw to plant an implant that steals credentials and tokens for AI coding tools like Claude Code and Codex.",
+   "s": "Attackers are exploiting CVE-2026-140097 (CVSS 9.1) in Vite dev servers exposed to the network to steal Claude Code, Codex and Gemini CLI credentials, plus AWS keys and .env files. CISA added it to its known-exploited list.",
    "link": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
-   "action": "Update Vite, never expose the dev server to the internet, and rotate AI tool tokens on exposed machines."
+   "action": "Update Vite, never run it with --host on an open network, and rotate AI tool sessions and secrets on exposed machines."
   },
   {
    "t": "Malware found in official Mailbird installers",
-   "s": "Some official Windows installers and in-app updates for the Mailbird Next email client were altered to include malware that could give attackers access.",
+   "s": "Tampered 64-bit Windows builds of Mailbird Next 4.38.2 and some in-app updates carried broad-access malware. A limited number of users were hit; Mac and mobile were not.",
    "link": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
-   "action": "Check Mailbird Next installs and follow the vendor's cleanup advice."
+   "action": "Update to 4.39.1 or later, which removes the malware, and block the domain bleakmidnight[.]com."
   },
   {
    "t": "Deloitte tells US staff payroll data was breached",
@@ -281,16 +281,16 @@
   }
  ],
  "number": {
-  "n": "$7.7 trillion",
-  "s": "The record value of stock options set to expire this Friday, a day that can make markets jumpy."
+  "n": "81",
+  "s": "US government servers that got webshells through the NemesIIS flaw in under 13 hours, including 7 federal agencies and 3 US courts."
  },
  "learn": {
   "term": "ASP.NET machine key",
-  "text": "A machine key is a secret that an ASP.NET site uses to sign and encrypt data such as ViewState and login cookies. If attackers steal it, they can forge data the server trusts and run code again, even after a patch. That is why NemesIIS attackers hunt for keys, and why defenders must rotate them after patching."
+  "text": "A machine key is a secret that an ASP.NET site uses to sign and encrypt data such as ViewState and login cookies. If attackers steal it, they can forge data the server trusts and run code again, even after a patch. That is why NemesIIS attackers hunt for keys, and why Microsoft's advice is to replace them, using the same new pair on every server in a web farm."
  },
  "focus": {
   "title": "Patching NemesIIS is not enough",
-  "text": "Attackers broke into servers via NemesIIS and then used AI tools to search for machine keys, database passwords and other secrets that let them back in after a patch. For a defender the lesson is: patch, then assume secrets were stolen and rotate them. Learn how to find every IIS server you own and what lives in its web.config.",
+  "text": "Attackers broke into thousands of IIS servers through NemesIIS, then used the ARTEX AI framework to hunt for machine keys and passwords that keep them inside after a patch. One AI agent ran at least 928 tasks across 13 hours. The lesson: patch and reboot, then assume secrets were stolen and rotate them, because patching does not remove an attacker who is already in.",
   "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html"
  },
  "plan": [
@@ -363,14 +363,14 @@
    "why": "Prime Minister Andy Burnham said Russia staged the attack in June."
   },
   {
-   "q": "Why must defenders rotate ASP.NET machine keys after patching NemesIIS?",
+   "q": "How many US government servers got webshells through NemesIIS in under 13 hours?",
    "options": [
-    "Patches delete the keys",
-    "Stolen keys can let attackers back in",
-    "Keys expire every December"
+    "8",
+    "81",
+    "810"
    ],
    "a": 1,
-   "why": "Attackers hunted for keys that could keep access even after a patch."
+   "why": "Infrawatch counted 81 servers across 65 government entities."
   },
   {
    "q": "Who scored the game-winning touchdown in Bills 40, Packers 37?",
