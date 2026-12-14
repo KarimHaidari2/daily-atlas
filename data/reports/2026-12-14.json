@@ -1,0 +1,386 @@
+{
+ "date": "2026-12-14",
+ "dateLabel": "Mon, Dec 14",
+ "version": 2,
+ "readMin": 10,
+ "intro": "Good morning. Today: a 5.4-magnitude earthquake killed at least 62 people in northwest China, Trump opens the G20 summit at his Miami golf club, the UK accused Russia of a cyberattack on its energy sector, and attackers are racing to exploit the NemesIIS flaw in Microsoft IIS. In sports, Josh Allen led the Bills to a 40-37 comeback win in Green Bay.",
+ "top": [
+  {
+   "cat": "world",
+   "t": "Earthquake in northwest China kills at least 62",
+   "sources": 5,
+   "what": "A 5.4-magnitude quake hit a rural part of Gansu province early Monday, knocking down houses. At least 62 people died and dozens are trapped under rubble.",
+   "why": "Sub-zero temperatures make every hour count for people trapped. Rural homes in the region are often not built to resist quakes.",
+   "next": "Expect the death toll to change as rescuers reach more villages.",
+   "link": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures"
+  },
+  {
+   "cat": "us",
+   "t": "Trump hosts G20 leaders at his Miami golf club",
+   "sources": 3,
+   "what": "Leaders of the Group of 20 meet for two days at Trump National Doral, starting today, with trade and relationship-building on the agenda. Ukraine is not represented, and Trump said he would meet the Saudi defense minister, Italy and France.",
+   "why": "Trade, AI and the wars in Ukraine and the Middle East all hang over the summit. A planned Trump-Xi meeting is the moment markets will watch most.",
+   "next": "Watch for any trade announcement after Trump meets China's Xi Jinping.",
+   "link": "https://thehill.com/newsletters/morning-report/6278174-ukraine-war-g20-florida-summit-trump-congress-national-guard-dc/",
+   "sides": {
+    "aLabel": "Supporters",
+    "a": "A 'back to basics' summit focused on trade and face-to-face talks with rivals like Xi can deliver real deals.",
+    "bLabel": "Critics",
+    "b": "Hosting at the president's own resort and leaving Ukraine out weakens the summit and raises conflict-of-interest questions."
+   }
+  },
+  {
+   "cat": "world",
+   "t": "UK accuses Russia of cyberattack on its energy sector",
+   "sources": 3,
+   "what": "Prime Minister Andy Burnham said Monday that Russia staged a cyberattack on the UK's energy sector in June. He said Russian aggression does not stop at Ukraine's borders.",
+   "why": "Governments rarely name an attacker publicly, so this is a political signal. It also follows the UK armed forces chief warning that Russia will likely step up hybrid warfare in Europe.",
+   "next": "Watch for sanctions or other UK responses, and any technical details on how the attack worked.",
+   "link": "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector?traffic_source=rss"
+  },
+  {
+   "cat": "world",
+   "t": "Israel's new government orders October 7 inquiry",
+   "sources": 3,
+   "what": "Israel's cabinet under new Prime Minister Gadi Eisenkot voted Monday to open an independent state inquiry into the failures before the 2023 Hamas-led attack. Benjamin Netanyahu's former cabinet had resisted this step.",
+   "why": "It is the first time Israel will formally investigate the authorities' failures that allowed the attack. It could put past leaders' decisions under a spotlight.",
+   "next": "Next comes picking who leads the inquiry and what it can examine.",
+   "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+   "sides": {
+    "aLabel": "Supporters",
+    "a": "Families and many Israelis say only an independent state inquiry can find out what went wrong and prevent a repeat.",
+    "bLabel": "Critics",
+    "b": "Allies of the former government argued that an inquiry during wartime would be divisive and politically aimed at them."
+   }
+  },
+  {
+   "cat": "tech",
+   "t": "Meta fixes outage that hit Instagram, Facebook and WhatsApp",
+   "sources": 3,
+   "what": "More than 40,000 people reported trouble reaching Meta's apps, according to Downdetector, with reports from the US and Australia. Meta says the problem is fixed and apologized.",
+   "why": "Billions of people and many businesses rely on these apps for messaging and sales. Big outages show how much depends on a single company's systems.",
+   "next": "Watch for Meta to explain the cause.",
+   "link": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia"
+  }
+ ],
+ "world": [
+  {
+   "region": "Americas",
+   "t": "Drone attacks kill six soldiers in Colombia",
+   "s": "Colombia's army said six soldiers were killed and nine hurt in drone attacks on Sunday. It comes days after President Abelardo de la Espriella said his helicopter was targeted by a drone.",
+   "link": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "region": "Europe",
+   "t": "Russian sabotage suspected in deadly Serbian factory blast",
+   "s": "Serbian and international papers are asking whether Russia was behind the deadly blast at an explosives plant near Belgrade. No official cause has been announced.",
+   "link": "https://www.france24.com/en/tv-shows/press-review/20261214-suspicions-of-russian-sabotage-what-caused-the-deadly-serbian-factory-blast"
+  },
+  {
+   "region": "Europe",
+   "t": "EU sanctions Iranian cyber unit over supermarket freezer attacks",
+   "s": "The EU put sanctions on an Iranian cyber unit it blames for attacks on European supermarket freezers. Finland and Norway also pushed for bans on Russian tourist visas as EU ministers met.",
+   "link": "https://www.france24.com/en/europe/20261214-eu-slaps-sanctions-on-iranian-cyber-unit-over-european-supermarket-freezer-attacks"
+  },
+  {
+   "region": "Middle East",
+   "t": "Hospital hit as fighting grows across Yemen",
+   "s": "Local officials blamed Houthi attacks for civilian casualties, including a strike on an amputee center at al-Thawra hospital in Taiz.",
+   "link": "https://www.aljazeera.com/news/2026/12/14/hospital-struck-in-taiz-as-fighting-intensifies-across-yemen?traffic_source=rss"
+  },
+  {
+   "region": "Africa",
+   "t": "Somali Airlines flies again after 35 years",
+   "s": "Somalia relaunched its national airline with a ceremony in Mogadishu and a first passenger flight to Nairobi, 35 years after civil war grounded it.",
+   "link": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu"
+  },
+  {
+   "region": "Asia",
+   "t": "Cyclone Kaani hits the Maldives after Sri Lanka floods",
+   "s": "The Maldives declared a national disaster as Cyclone Kaani arrived, after the storm caused flooding in Sri Lanka.",
+   "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "region": "Americas",
+   "t": "Paul Martin, ex-Canadian PM and 'father of the G20', dies at 88",
+   "s": "Martin led Canada from 2003 to 2006 and was a driving force behind creating the G20, which meets in Miami today.",
+   "link": "https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88"
+  }
+ ],
+ "market": "US stocks steadied Friday after the S&P 500's 2.9% drop on Thursday, as Brent oil fell 6.6% to about $84 a barrel and AI stocks stopped sliding; the Fed raised rates earlier in the week with inflation at 3.7%. Bitcoin snapped a nine-week losing streak with a nearly 3% weekly gain.",
+ "business": [
+  {
+   "t": "BP agrees $3.6bn deal to leave the North Sea",
+   "s": "BP will exit the North Sea after 60 years, a move likely to restart debate over Britain's energy strategy and its oil and gas industry.",
+   "link": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "t": "Wall Street banks say 'buy' on Anthropic after IPO quiet period",
+   "s": "The banks that ran Anthropic's stock-market listing started coverage now that the post-IPO quiet period is over, and their advice is to buy.",
+   "link": "https://www.marketwatch.com/story/the-quiet-period-on-anthropic-is-over-how-wall-street-banks-are-valuing-the-ai-giant-ce1d67a5?mod=mw_rss_topstories"
+  },
+  {
+   "t": "Record $7.7 trillion options expiration looms",
+   "s": "Big funds are pulling back from US stocks ahead of Friday's 'triple witching', when a record $7.7 trillion in options expire.",
+   "link": "https://www.marketwatch.com/story/big-funds-are-backing-away-from-u-s-stocks-just-ahead-of-a-record-7-7-trillion-options-event-6f52904e?mod=mw_rss_topstories"
+  },
+  {
+   "t": "Bitcoin holders move $30B out of quantum-vulnerable addresses",
+   "s": "Chainalysis says nearly $1 billion of the bitcoin moved came from wallets dormant for over a decade, as fears grow that quantum computers could break older address types.",
+   "link": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "t": "Solana protocol Hylo hit by $9.86M exploit",
+   "s": "An attacker manipulated hyloSOL pricing to drain its earn pool; Hylo is offering a 10% bounty if 90% of funds are returned within 48 hours.",
+   "link": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  }
+ ],
+ "tech": [
+  {
+   "t": "Chip-smuggling probe: 'just the tip of the iceberg'",
+   "s": "A 60-person DC group that helped expose the Megaspeed chip-smuggling network says the problem of AI chips reaching China illegally is much bigger than people think.",
+   "link": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/"
+  },
+  {
+   "t": "Nvidia's China chip scandal under the microscope",
+   "s": "A WIRED investigation traces how Nvidia chips flowed to China and the role of Trump administration policy, as an investigation into Nvidia and CEO Jensen Huang continues.",
+   "link": "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/"
+  },
+  {
+   "t": "Anthropic CEO: 'we don't know how' AI models work",
+   "s": "Dario Amodei told CBS that building AI is 'more like growing a plant than designing a bridge'. Separately, Anthropic said AI safety was the top request in a survey of 490,074 users.",
+   "link": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "t": "Apple could launch smart glasses in 2027",
+   "s": "Apple may mark the iPhone's 20th anniversary with a wave of new products, including smart glasses and several new iPhones.",
+   "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"
+  }
+ ],
+ "cyber": [
+  {
+   "t": "NemesIIS flaw used to hack US government servers",
+   "s": "Attackers, including a likely Chinese-speaking group using the ARTEX AI framework, are exploiting the critical NemesIIS bug (CVE-2026-142748) in classic ASP.NET on IIS; ransomware gangs have joined in.",
+   "link": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/",
+   "action": "Patch IIS now, then rotate ASP.NET machine keys and any secrets in web.config."
+  },
+  {
+   "t": "Etherscan breached through ASP.NET and IIS flaws",
+   "s": "The Ethereum blockchain explorer said some of its servers were compromised using NemesIIS and a second recently disclosed IIS flaw.",
+   "link": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+   "action": "Inventory every internet-facing IIS server, not just the obvious ones."
+  },
+  {
+   "t": "Vite bug exploited to backdoor AI coding tools",
+   "s": "Attackers are using a recently patched critical Vite flaw to plant an implant that steals credentials and tokens for AI coding tools like Claude Code and Codex.",
+   "link": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+   "action": "Update Vite, never expose the dev server to the internet, and rotate AI tool tokens on exposed machines."
+  },
+  {
+   "t": "Malware found in official Mailbird installers",
+   "s": "Some official Windows installers and in-app updates for the Mailbird Next email client were altered to include malware that could give attackers access.",
+   "link": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+   "action": "Check Mailbird Next installs and follow the vendor's cleanup advice."
+  },
+  {
+   "t": "Deloitte tells US staff payroll data was breached",
+   "s": "A threat actor accessed Deloitte's payroll records in September, exposing employees' personal and financial information.",
+   "link": "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/",
+   "action": "Affected people should watch bank accounts and consider a credit freeze."
+  },
+  {
+   "t": "Five European airlines report customer data breaches",
+   "s": "A breach at payment provider APEXX Global alone hit more than 575,000 customers of three European airlines.",
+   "link": "https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/",
+   "action": "Review third-party payment providers' access to customer data."
+  }
+ ],
+ "science": [
+  {
+   "t": "Geminid meteor shower peaks",
+   "s": "One of the year's most active meteor showers is at its peak; find a dark spot away from city lights after nightfall.",
+   "link": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "t": "Closest early-universe pair of giant black holes found",
+   "s": "NASA's Chandra helped find two supermassive black holes just 570 light-years apart from the universe's first two billion years; they could one day merge.",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261209235644.htm"
+  },
+  {
+   "t": "Kazakhstan joins the Artemis Accords",
+   "s": "Kazakhstan became the 79th country to sign NASA's rules for peaceful space exploration, in a record year for signings.",
+   "link": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/"
+  }
+ ],
+ "sports": [
+  {
+   "sport": "NFL",
+   "t": "Bills 40, Packers 37",
+   "s": "Josh Allen threw four touchdowns and ran in the winner from 1 yard with 21 seconds left to complete a comeback in Green Bay.",
+   "link": "https://www.espn.com/nfl/story/_/id/50777875/bills-qb-josh-allen-leads-comeback-win-packers"
+  },
+  {
+   "sport": "NFL",
+   "t": "49ers beat Rams 27-12, first team into the playoffs",
+   "s": "San Francisco clinched the first playoff spot of the season; elsewhere the Colts shut out the Eagles 27-0 and the Panthers beat the Saints 52-35.",
+   "link": "https://www.espn.com/nfl/story/_/id/50770979/week-14-sunday-games-takeaways-questions-2026"
+  },
+  {
+   "sport": "Premier League",
+   "t": "Arsenal 4, Bournemouth 1",
+   "s": "Martin Odegaard scored twice as the champions got their title defense back on track; Aston Villa won 6-0 at Coventry.",
+   "link": "https://www.espn.com/soccer/story/_/id/50768432/arsenal-bournemouth-premier-league-player-ratings"
+  },
+  {
+   "sport": "Premier League",
+   "t": "Man United lose 2-1 to bottom club Crystal Palace",
+   "s": "United sit 19th, deep in the relegation zone, and boss Mauricio Pochettino says something needs to change.",
+   "link": "https://www.espn.com/soccer/story/_/id/50771893/man-united-defense-relegation-premier-league-stats-analysis"
+  },
+  {
+   "sport": "UFC",
+   "t": "Diego Lopes knocks out Charles Oliveira in 58 seconds",
+   "s": "Lopes won the BMF title at UFC 335, and Alex Pereira stopped Sergei Pavlovich in round two to enter the heavyweight title picture.",
+   "link": "https://www.espn.com/mma/story/_/id/50767424/diego-lopes-wins-bmf-title-ko-charles-oliveira-ufc-335"
+  },
+  {
+   "sport": "NBA",
+   "t": "Celtics turn NBA Cup win into a hot streak",
+   "s": "Boston, which lost six of seven before the Cup knockouts, beat Brooklyn 115-105 Sunday and goes for a 7th straight win tonight vs Washington.",
+   "link": "https://www.espn.com/nba/story/_/id/50776378/how-nba-cup-run-turned-boston-celtics-season-around"
+  }
+ ],
+ "calendar": [
+  {
+   "when": "Mon",
+   "t": "G20 leaders' summit opens at Trump National Doral, Miami (two days)"
+  },
+  {
+   "when": "Mon",
+   "t": "White House committee holds 'hearing' on Fed Governor Lisa Cook"
+  },
+  {
+   "when": "Mon 7:15 PM",
+   "t": "NFL: Steelers at Jaguars (Monday Night Football)"
+  },
+  {
+   "when": "Tue",
+   "t": "Producer price inflation (PPI) and Empire State manufacturing survey"
+  },
+  {
+   "when": "Wed",
+   "t": "US retail sales and industrial production"
+  },
+  {
+   "when": "Fri",
+   "t": "Record $7.7 trillion 'triple witching' options expiration"
+  },
+  {
+   "when": "Fri 7:00 PM",
+   "t": "College Football Playoff first round: Indiana at BYU"
+  }
+ ],
+ "number": {
+  "n": "$7.7 trillion",
+  "s": "The record value of stock options set to expire this Friday, a day that can make markets jumpy."
+ },
+ "learn": {
+  "term": "ASP.NET machine key",
+  "text": "A machine key is a secret that an ASP.NET site uses to sign and encrypt data such as ViewState and login cookies. If attackers steal it, they can forge data the server trusts and run code again, even after a patch. That is why NemesIIS attackers hunt for keys, and why defenders must rotate them after patching."
+ },
+ "focus": {
+  "title": "Patching NemesIIS is not enough",
+  "text": "Attackers broke into servers via NemesIIS and then used AI tools to search for machine keys, database passwords and other secrets that let them back in after a patch. For a defender the lesson is: patch, then assume secrets were stolen and rotate them. Learn how to find every IIS server you own and what lives in its web.config.",
+  "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html"
+ },
+ "plan": [
+  {
+   "time": "7:00",
+   "title": "World news to start the day",
+   "detail": "BBC on whether Trump's proposed festive truce in Ukraine is real or just a gesture",
+   "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psvfq4.mp3",
+   "epTitle": "Are planned festive ceasefires in Ukraine just a gesture?",
+   "show": "Global News Podcast",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f1/4f/d1/f14fd1cf-7b5c-0bb7-683d-325c83bb089e/mza_17540730169954302156.jpg/600x600bb.jpg"
+  },
+  {
+   "time": "7:30",
+   "title": "5-minute cyber briefing",
+   "detail": "SANS Stormcast on the NemesIIS update and Microsoft's emergency IIS patch",
+   "audio": "https://traffic.libsyn.com/securitypodcast/10214.mp3",
+   "epTitle": "NemesIIS Update; Microsoft IIS Emergency Patch CVE-2026-105519; Fortinet 0-Day (Dec 11th, 2026)",
+   "show": "SANS Internet Stormcenter Daily Cyber Security Podcast (Stormcast)",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d4/9c/81/d49c8165-a577-c73c-2bd9-4639ae957f61/mza_487580744484205315.jpg/600x600bb.jpg"
+  },
+  {
+   "time": "8:30",
+   "title": "Commute: the chips fight",
+   "detail": "Hard Fork on the chips at the center of everything, a good fit for the AI chip-smuggling news",
+   "audio": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/3e43d072-f8a5-430f-bc8e-4c70aafdf3c7/episodes/12767091-2864-498c-903e-155e8e82f38c/audio/128/default.mp3?aid=rss_feed&awCollectionId=3e43d072-f8a5-430f-bc8e-4c70aafdf3c7&awEpisodeId=12767091-2864-498c-903e-155e8e82f38c&feed=6HKOhNgS",
+   "epTitle": "The Chips at the Center of Everything",
+   "show": "Hard Fork",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/de/c5/20/dec52092-6be0-9007-875c-6aa8e690a905/mza_12490014444602578825.jpg/600x600bb.jpg"
+  },
+  {
+   "time": "12:30",
+   "title": "Lunch read",
+   "detail": "How a small DC team helped expose the Megaspeed chip-smuggling network",
+   "link": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/"
+  },
+  {
+   "time": "17:30",
+   "title": "Think like a CISO",
+   "detail": "Cybersecurity Headlines' Department of Know on moving to post-quantum crypto",
+   "audio": "https://traffic.libsyn.com/secure/cisoseries/DOK_121126_v2.mp3?dest-id=2260670",
+   "epTitle": "The Department of Know: Keep calm and migrate to PQC",
+   "show": "Cybersecurity Headlines",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/51/59/18/515918e0-6e89-bc97-de9c-46949332e64b/mza_16136370076935043765.jpg/600x600bb.jpg"
+  },
+  {
+   "time": "20:00",
+   "title": "Evening with investors",
+   "detail": "All-In's 300th episode on Anthropic in Washington, the Fed hike and recession risk",
+   "audio": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/ALLIN-E300_Ch.mp3?dest-id=1928300",
+   "epTitle": "Anthropic Captures Washington, Regulatory Panic, Open Source Targeted, Fed Hikes, Recession Risk",
+   "show": "All-In with Chamath, Jason, Sacks & Friedberg",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts124/v4/c7/d2/92/c7d292ea-44b3-47ff-2f5e-74fa5b23db6c/mza_7005270671777648882.png/600x600bb.jpg"
+  }
+ ],
+ "skill": {
+  "title": "Hunt for exposed ASP.NET machine keys",
+  "text": "In a lab Windows VM with IIS (or any ASP.NET repo you own), search every web.config for a hardcoded <machineKey> element. Note which apps have one, then generate a new key with IIS Manager's Machine Key feature and redeploy. Finish by writing a one-line rule: alert when w3wp.exe starts cmd.exe or powershell.exe.",
+  "link": "https://blog.thomasmarcussen.com/nemesiis-cve-2026-142748-patch-hunt-defender-powershell/"
+ },
+ "quiz": [
+  {
+   "q": "Which country did the UK accuse of a cyberattack on its energy sector?",
+   "options": [
+    "Iran",
+    "Russia",
+    "China"
+   ],
+   "a": 1,
+   "why": "Prime Minister Andy Burnham said Russia staged the attack in June."
+  },
+  {
+   "q": "Why must defenders rotate ASP.NET machine keys after patching NemesIIS?",
+   "options": [
+    "Patches delete the keys",
+    "Stolen keys can let attackers back in",
+    "Keys expire every December"
+   ],
+   "a": 1,
+   "why": "Attackers hunted for keys that could keep access even after a patch."
+  },
+  {
+   "q": "Who scored the game-winning touchdown in Bills 40, Packers 37?",
+   "options": [
+    "Josh Allen",
+    "James Cook",
+    "Jordan Love"
+   ],
+   "a": 0,
+   "why": "Allen ran in from 1 yard with 21 seconds left."
+  }
+ ]
+}
