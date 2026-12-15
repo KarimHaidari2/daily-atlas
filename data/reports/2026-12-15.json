@@ -35,7 +35,7 @@
    "sources": 4,
    "what": "An international operation called Dystopia seized or disrupted more than 300 servers and domains used by the Akira gang. Police also took more than 3 million euros in crypto.",
    "why": "Akira has hit hundreds of victims and extorted hundreds of millions of dollars. Taking down servers and money together hurts a gang more than an arrest alone.",
-   "next": "Watch whether Akira's members rebuild or move to other gangs, which has happened after past takedowns.",
+   "next": "Watch whether Akira's members rebuild or move to other gangs.",
    "link": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/"
   },
   {
@@ -197,7 +197,7 @@
  ],
  "science": [
   {
-   "t": "'Fire amoeba' breaks the heat record for complex cells",
+   "t": "'Fire amoeba' thrives in heat thought impossible for complex cells",
    "s": "Found in California's volcanic hot springs, it reproduces at 145°F and can survive 158°F, once thought impossible for complex life.",
    "link": "https://www.sciencedaily.com/releases/2026/12/261211205703.htm"
   },
@@ -290,7 +290,7 @@
  },
  "focus": {
   "title": "NemesIIS now spreads on its own",
-  "text": "Last week attackers had to aim at each server. Now a worm scans for vulnerable IIS servers and infects them by itself, so one forgotten machine can become the way in. Your lesson: know every internet-facing server you own, patch the exposed ones first, and limit which machines can reach each other so a worm has nowhere to go.",
+  "text": "Attackers already used AI tools to hit IIS servers fast. Now a worm scans for vulnerable IIS servers and infects them by itself, so one forgotten machine can become the way in. Your lesson: know every internet-facing server you own, patch the exposed ones first, and limit which machines can reach each other so a worm has nowhere to go.",
   "link": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html"
  },
  "plan": [
