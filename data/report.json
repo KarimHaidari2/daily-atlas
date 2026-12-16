@@ -1,267 +1,269 @@
 {
- "date": "2026-12-15",
- "dateLabel": "Tue, Dec 15",
+ "date": "2026-12-16",
+ "dateLabel": "Wed, Dec 16",
  "version": 2,
- "readMin": 10,
- "intro": "Good morning. Today: Trump meets China's Xi Jinping as the G20 summit wraps up in Miami, US stocks fell back into a correction, police disrupted the Akira ransomware gang, a judge threw out the latest case against James Comey, and a self-spreading worm is now hitting Microsoft IIS servers. In sports, the Jaguars beat the Steelers 27-9 on Monday night.",
+ "readMin": 11,
+ "intro": "Good morning. Today: Russia and Ukraine swap prisoners in the biggest exchange of the war even as missiles kill at least seven in Kyiv, a Border Patrol agent is charged with murder in the Alex Pretti shooting, a hack keeps Australia's Woolworths from selling online until 2027, security firm Trend Micro is breached, and the Dow wipes out its 2026 gains. In sports, Victor Wembanyama scored 39 as the Spurs beat the Cavaliers 117-113.",
  "top": [
   {
    "cat": "world",
-   "t": "Trump meets Xi on the G20's final day after India and Vietnam trade deals",
-   "sources": 4,
-   "what": "President Trump is set to hold his fourth meeting of the year with China's Xi Jinping today in Miami. On Monday the US signed trade deals with India and Vietnam, and Al Jazeera reports India will buy $500 billion of US goods.",
-   "why": "US-China ties shape chip rules, tariffs and markets. The summit also showed a split on Ukraine: European leaders confronted Vladimir Putin after his video address, while Trump said 'it takes two to tango' to end the war.",
-   "next": "Watch for any US-China statement on trade or chips after the meeting.",
-   "link": "https://www.france24.com/en/americas/20261215-live-g20-summit-enters-final-day-with-ai-and-trump-xi-talks-in-focus",
+   "t": "Russia and Ukraine hold their largest prisoner swap as missiles hit Kyiv",
+   "sources": 3,
+   "what": "About 500 prisoners from each side went home Tuesday, and US envoys say roughly 3,400 in total will be swapped this week. Hours later, a Russian ballistic missile strike on Kyiv killed at least seven people.",
+   "why": "The swap shows the two sides can still make deals, with US help. The strike shows how far away peace is. The G20 summit in Florida ended Tuesday with no mention of the war in its final declaration.",
+   "next": "US envoys Steve Witkoff and Jared Kushner planned to oversee the next exchange today, while Zelensky is in Paris for air defense talks.",
+   "link": "https://www.rferl.org/a/russia-strikes-kyiv-largest-ukraine-russia-prisoner-swap/33921826.html",
    "sides": {
-    "aLabel": "Supporters",
-    "a": "Trump says the new deals lower tariffs on US exports and help American farming, defense and aerospace, and regular Xi meetings have kept a trade war at bay.",
-    "bLabel": "Critics",
-    "b": "Some analysts say the US-China disputes are no closer to being solved, and others raise ethics questions about holding the summit at the president's own resort."
+    "aLabel": "Trump",
+    "a": "He says Vladimir Putin wants a deal to end the war and Volodymyr Zelensky does not, and he has urged Zelensky to step down.",
+    "bLabel": "Zelensky",
+    "b": "He says Russia is doing everything it can to keep peace from getting closer, and that he would step down if that helped end the war."
    }
-  },
-  {
-   "cat": "business",
-   "t": "US stocks fall back into a correction",
-   "sources": 2,
-   "what": "The S&P 500 and Nasdaq each fell 1.2% Monday and the Dow lost 1%, after an early gain vanished. Bank stocks were the biggest drag.",
-   "why": "A correction means a drop of at least 10% from a recent high. Investors worry that high interest rates will slow the economy, and that the AI boom leans too much on borrowed money.",
-   "next": "Wholesale inflation data is due this morning, then retail sales Wednesday and Micron earnings Thursday.",
-   "link": "https://www.marketwatch.com/story/stocks-are-in-correction-a-recession-signal-is-close-138362f9?mod=mw_rss_topstories"
-  },
-  {
-   "cat": "cyber",
-   "t": "Police disrupt Akira ransomware and arrest a suspect in Romania",
-   "sources": 4,
-   "what": "An international operation called Dystopia seized or disrupted more than 300 servers and domains used by the Akira gang. Police also took more than 3 million euros in crypto.",
-   "why": "Akira has hit hundreds of victims and extorted hundreds of millions of dollars. Taking down servers and money together hurts a gang more than an arrest alone.",
-   "next": "Watch whether Akira's members rebuild or move to other gangs.",
-   "link": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/"
   },
   {
    "cat": "us",
-   "t": "Judge dismisses classified leak case against James Comey",
+   "t": "Border Patrol agent charged with murder in Alex Pretti killing",
    "sources": 3,
-   "what": "A federal judge on Monday threw out a case accusing the former FBI director of authorizing a leak of classified information to a journalist. It was the Justice Department's third criminal case against him.",
-   "why": "The case tests how far the Justice Department can go against a well-known critic of the president.",
-   "next": "Trump says the case will be refiled.",
-   "link": "https://www.npr.org/2026/12/15/nx-s1-6079609/judge-dismisses-case-james-comey",
+   "what": "Minnesota prosecutors charged agent Jesus Ochoa, 44, with two counts of murder over the January shooting of Pretti, a 37-year-old nurse and US citizen. They allege Ochoa fired eight of the 10 shots.",
+   "why": "It is the first time a federal agent has been charged in the case, which set off protests across the country. A state charging a federal agent also raises hard questions about who can hold federal officers to account.",
+   "next": "Prosecutors issued an arrest warrant and are seeking $1 million bond; officials said Tuesday he was not in custody.",
+   "link": "https://www.cbsnews.com/news/border-patrol-agent-charged-alex-pretti-shooting-death-minneapolis/",
    "sides": {
-    "aLabel": "Administration",
-    "a": "It accuses Comey of authorizing a leak of classified information, and Trump expects the charges to be brought again.",
-    "bLabel": "Critics",
-    "b": "They see repeated failed cases against a prominent Trump critic as a sign that politics is driving the prosecutions."
+    "aLabel": "Prosecutors",
+    "a": "Hennepin County says video shows Pretti was shot during a brief encounter, and that state investigators were blocked from the scene and from interviewing agents.",
+    "bLabel": "The defense",
+    "b": "Ochoa is presumed innocent, the charges are unproven, and the early reports we read did not include a response from him or a lawyer."
    }
   },
   {
-   "cat": "world",
-   "t": "Morocco names its first ambassador to Israel",
+   "cat": "cyber",
+   "t": "Hack keeps Woolworths offline until 2027 as Australia faces a wave of attacks",
    "sources": 4,
-   "what": "King Mohammed VI appointed Zineb Bentahila on Monday, days after Israel swore in a new government under Gadi Eisenkot.",
-   "why": "It deepens ties six years after Morocco joined the Abraham Accords. The king said he hopes Eisenkot, who has Moroccan Jewish roots, will mend ties with the Arab world.",
-   "next": "Watch whether other Arab states warm to Israel's new government.",
-   "link": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss"
+   "what": "Australia's supermarket giant says online shopping will not return until next year, and it won a court order over data that may have been exposed. ABC News reports data on 14 million customers was accessed on December 4.",
+   "why": "Australia Post, Bunnings and government agencies have also been hit this month. It shows how a cyberattack can empty real shelves, not just leak data.",
+   "next": "Woolworths is pointing shoppers to DoorDash while it rebuilds.",
+   "link": "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks"
+  },
+  {
+   "cat": "cyber",
+   "t": "NemesIIS hits a security company: Trend Micro discloses breach",
+   "sources": 3,
+   "what": "Attackers used the NemesIIS flaw in Microsoft web servers to steal partner portal usernames, passwords and contact details from Trend Micro. The company says its products and services were not affected and it reset the passwords.",
+   "why": "Even a firm that sells security lost one server in the race to patch. Huntress counts at least 3,722 servers hit at about 3,354 organizations, and a worm now spreads the attack by itself.",
+   "next": "Expect more victims to come forward as companies check servers that were exposed before they were patched.",
+   "link": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/"
+  },
+  {
+   "cat": "business",
+   "t": "Nvidia's troubles grow before a Senate hearing on chips and China",
+   "sources": 3,
+   "what": "The New York Times reports that CEO Jensen Huang told lawmakers in a classified briefing about relationships with more foreign nationals than he had acknowledged in public. Commerce Secretary Howard Lutnick is due to testify to the Senate Banking Committee on Thursday.",
+   "why": "Congress is asking how Nvidia's AI chips reached China. Nvidia shares fell about 3.6% Tuesday to a new low for the year, and the company matters to the whole AI trade.",
+   "next": "Senators are expected to press Lutnick on Nvidia's chip sales and China.",
+   "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo",
+   "sides": {
+    "aLabel": "Critics",
+    "a": "They say the new account differs from his earlier public testimony, which could expose him to a perjury claim, and they want answers on export controls.",
+    "bLabel": "Other view",
+    "b": "The report describes a classified briefing the public cannot see, and no charge has been reported, so the key facts are still unproven."
+   }
   }
  ],
  "world": [
   {
-   "region": "Americas",
-   "t": "Amazon defender Chief Raoni dies at 94",
-   "s": "Brazil is mourning Raoni Metuktire, the Indigenous leader who took his fight for the Amazon to the world when he toured with Sting in the 1980s.",
-   "link": "https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil"
+   "region": "Middle East",
+   "t": "Houthi-Saudi fighting drives hundreds of thousands from their homes",
+   "s": "The Saudi-led coalition says it intercepted several missiles headed for Riyadh. It follows Houthi attacks on landmark skyscrapers in the Saudi capital.",
+   "link": "https://www.france24.com/en/video/20261216-hundreds-of-thousands-flee-as-fighting-between-houthis-and-s-arabia-intensifies"
+  },
+  {
+   "region": "Middle East",
+   "t": "Israel approves an inquiry into the October 7 attack",
+   "s": "The new cabinet backed the first investigation into the failures by Israeli authorities that enabled the Hamas-led attack in 2023.",
+   "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o"
   },
   {
    "region": "Americas",
-   "t": "US Supreme Court leaves Ten Commandments school laws in place",
-   "s": "The court turned away challenges to laws in Texas and Louisiana that require public schools to display the Ten Commandments. Opponents had argued the laws violate the Constitution.",
-   "link": "https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments"
+   "t": "Three Salvadoran soldiers killed by gangs in Haiti",
+   "s": "They were part of a force of more than 2,500 that El Salvador sent in October to help fight armed groups.",
+   "link": "https://www.france24.com/en/americas/20261216-three-salvadoran-soldiers-killed-in-clashes-with-gangs-in-haiti"
   },
   {
    "region": "Americas",
-   "t": "Venezuela pardons more than 1,000 people held over protests",
-   "s": "An advocacy group confirmed that more than 141 political prisoners were released in the hours after the decree.",
-   "link": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss"
+   "t": "US House retries defense and spy bills today",
+   "s": "Republican leaders will use a fast-track process for the $1.15 trillion defense bill and a renewal of foreign spy powers, after rebels in their own party blocked them Tuesday.",
+   "link": "https://thehill.com/homenews/house/6283978-house-gop-fast-track-defense-spy-bills/"
   },
   {
    "region": "Europe",
-   "t": "German state's far-right premier plans 'remigration' office",
-   "s": "Ulrich Siegmund of the AfD set out a hardline immigration agenda in his first speech to parliament as leader of Saxony-Anhalt. He is Germany's first far-right state premier since the Nazi era.",
-   "link": "https://www.france24.com/en/europe/20261215-germany-s-first-far-right-premier-since-nazi-era-to-set-up-remigration-office"
+   "t": "UK blames Russia's FSB for a cyberattack on its energy sector",
+   "s": "Britain says Russia was almost certainly behind the June attack, which had limited impact and did not threaten supply. The Kremlin called the claim 'utterly baseless'.",
+   "link": "https://www.cbsnews.com/news/russia-uk-britain-energy-cyberattack-hack/"
   },
   {
    "region": "Asia",
-   "t": "More than 50 miners trapped in India after coal mine blast",
-   "s": "Rescue teams in West Bengal face debris and toxic gas as they try to reach workers trapped since Sunday's explosion.",
-   "link": "https://www.aljazeera.com/news/2026/12/15/at-least-50-miners-trapped-in-an-indian-coal-mine-36-hours-after-blast?traffic_source=rss"
-  },
-  {
-   "region": "Asia",
-   "t": "China quake survivors face extreme cold",
-   "s": "Thousands are displaced after the 5.4-magnitude quake in Gansu province that killed at least 62 people.",
-   "link": "https://www.aljazeera.com/news/2026/12/15/thousands-displaced-by-earthquake-in-northwest-china-face-extreme-cold?traffic_source=rss"
+   "t": "Tribal protesters storm a state parliament in India",
+   "s": "People demanding land and jobs held a two-hour siege in Chhattisgarh that turned violent. Opposition groups criticized how it was handled.",
+   "link": "https://www.aljazeera.com/news/2026/12/16/tribal-protesters-demanding-land-and-jobs-storm-india-state-parliament"
   },
   {
    "region": "Africa",
-   "t": "South Africa's top court strikes down rape law on consent",
-   "s": "The landmark ruling closes a legal loophole that had denied some survivors of sexual violence justice.",
-   "link": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss"
+   "t": "Uganda arrests a former army commander",
+   "s": "Opposition politician Mugisha Muntu, who ran for president this year, is accused of 'subversive activities'.",
+   "link": "https://www.bbc.co.uk/news/articles/c6zxvj0npl0go"
   }
  ],
- "market": "The S&P 500 and Nasdaq fell 1.2% Monday and the Dow 1%, led by banks, as high interest rates raised worries about the economy. Bitcoin slid below $45,000 as the tech sell-off spread to Asia, while Brent oil barely moved at $84.78 a barrel.",
+ "market": "The Dow fell 786 points (1.6%) Tuesday, the S&P 500 lost 1.3% and the Nasdaq 0.9%, after a closely watched measure of wholesale prices rose twice as much as expected. Brent oil fell 1.9% to about $83 a barrel, a four-month low, and bitcoin slid to around $44,000.",
  "business": [
   {
-   "t": "Oracle beats forecasts as cloud revenue jumps 80%",
-   "s": "Oracle's quarterly earnings and revenue topped estimates and its stock climbed after hours. It also confirmed that Microsoft wound down a large cloud contract, and said it quickly resold those AI chips at a profit.",
-   "link": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
+   "t": "Dow erases its 2026 gains as rate worries return",
+   "s": "It was the Dow's fifth straight loss. Core wholesale prices rose 0.4% in November, against 0.2% expected, and traders now see about an 80% chance that the Federal Reserve raises rates in January.",
+   "link": "https://www.home.saxo/en-gb/content/articles/macro/market-quick-take---asian-tech-stocks-try-to-lift-the-mood---16-december-2026-16122026"
   },
   {
-   "t": "JPMorgan and Jefferies cut their 2027 S&P 500 targets",
-   "s": "They are the first big banks to lower their 2027 forecasts, as the Federal Reserve under Kevin Warsh clouds the outlook.",
-   "link": "https://www.marketwatch.com/story/jpmorgan-and-jefferies-slash-2027-s-p-500-targets-as-kevin-warshs-fed-clouds-the-outlook-1c541160?mod=mw_rss_topstories"
+   "t": "Oracle jumps almost 10% on AI cloud demand",
+   "s": "Cloud infrastructure revenue rose 146% from a year earlier to about $10 billion. The other side: it burned $24.4 billion in cash in the quarter and has about $135 billion of debt.",
+   "link": "https://www.techflowpost.com/en-US/article/36218/us-stocks-dec-16-core-ppi-hot-dow-drops-786-oracle-jumps-10"
   },
   {
-   "t": "White House holds hearing on Fed Governor Lisa Cook",
-   "s": "The unusual hearing weighed mortgage fraud allegations against Cook, who did not take part. Critics called it a 'kangaroo court'; the case matters because it tests the Fed's independence.",
-   "link": "https://www.npr.org/2026/12/14/nx-s1-6078137/white-house-holds-unusual-hearing-on-charges-against-federal-reserve-governor-lisa-cook"
+   "t": "BP to leave the North Sea after 60 years",
+   "s": "The oil giant agreed a $3.6 billion deal to exit. It is likely to restart the debate over Britain's energy strategy.",
+   "link": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o"
   },
   {
-   "t": "Buffett leaves 99% of his estate to charity",
-   "s": "His wife gets $100 million and each of his three children $20 million, less than 1% of his estimated wealth. Longtime employees also receive millions.",
-   "link": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories"
+   "t": "Japan's yen slides toward a 40-year low",
+   "s": "It fell past 162 per dollar, close to the level that led Japan and the US to step in together. The Bank of Japan is expected to raise rates this week.",
+   "link": "https://www.aljazeera.com/economy/2026/12/16/japans-yen-continues-slide-nearing-low-that-triggered-intervention"
   },
   {
-   "t": "24 states sue over new prediction market rule",
-   "s": "The states say the federal rule could let sportsbooks dodge state gambling laws. Separately, the top court in Massachusetts upheld a ban on Kalshi's sports contracts.",
-   "link": "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "t": "Strategy admits it sold too much preferred stock",
+   "s": "The big bitcoin holder issued 75.3 million STRC shares in the first half of 2026. It is now weighing a more careful approach, with more cash set aside for bitcoin slumps.",
+   "link": "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns"
   }
  ],
  "tech": [
   {
-   "t": "Nvidia reportedly gives Amazon 364 days to pay for AI chips",
-   "s": "The extra time on billions of dollars of chips adds to worries about how the AI boom is being paid for.",
-   "link": "https://www.marketwatch.com/story/nvidia-reportedly-gives-amazon-extra-time-to-pay-billions-for-ai-chips-testing-the-ai-boom-0b94a813?mod=mw_rss_topstories"
+   "t": "Meta is behind on one of its data center goals",
+   "s": "Internal documents seen by Wired suggest it will miss one of its computing capacity targets for 2026.",
+   "link": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/"
   },
   {
-   "t": "UK orders WhatsApp to allow rival AI agents",
-   "s": "The competition regulator says Meta must let other AI agents work on WhatsApp while it investigates. Meta had blocked one called Instinct.",
-   "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
+   "t": "AI data centers could add 130 gas power plants in the US",
+   "s": "A study finds the planned plants could release 864 million tons of greenhouse gases a year, about as much as Germany emits.",
+   "link": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany"
   },
   {
-   "t": "France fines Meta 275 million euros over ads",
-   "s": "Regulators said Meta abused its dominant position in social media advertising.",
-   "link": "https://www.france24.com/en/business/20261215-meta-fined-275-million-euros-french-watchdog-social-media-advertising-practices"
+   "t": "G20 makes little progress on AI rules",
+   "s": "Leaders left Florida without much movement on regulation. Argentina's Javier Milei rejected AI rules and backed Trump's stance.",
+   "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po"
   },
   {
-   "t": "Europe clears Tesla's assisted-driving software",
-   "s": "An EU vote allows the feature on the continent, with some limits. Tesla stock rose in early trading Tuesday.",
-   "link": "https://www.marketwatch.com/story/europe-just-cleared-teslas-assisted-driving-software-with-a-few-notable-catches-f5d00c78?mod=mw_rss_topstories"
+   "t": "Meta brings its Muse AI app to India",
+   "s": "It starts on iPhones only. The launch comes after Meta pushed a rival AI agent, Instinct, off WhatsApp.",
+   "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"
   }
  ],
  "cyber": [
   {
-   "t": "Self-spreading worm now exploits NemesIIS",
-   "s": "ESET found a worm that scans for and breaks into Microsoft IIS servers through the critical ASP.NET flaw CVE-2026-142748 (CVSS 9.8). Attacks no longer need a person behind each one.",
-   "link": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
-   "action": "Patch and reboot every IIS server now, take unpatched ones off the internet, and look for IIS servers making unusual outbound scans."
+   "t": "SAP flaw rated 10 out of 10 is under attack",
+   "s": "CVE-2026-120017 is a missing login check in SAP NetWeaver's ABAP platform. Attackers are using it to go after privileged accounts, says security firm Onapsis.",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+   "action": "Apply SAP Security Note 3849308 from November. There is no workaround, so also review recent logins by high-privilege accounts."
   },
   {
-   "t": "Microsoft 365 flaw let phishers pose as 100+ brands",
-   "s": "Attackers used a flaw called SoftSeal to send more than 10 million emails posing as names like GitHub, Cisco and UBS. The emails passed Microsoft 365 authentication checks.",
-   "link": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
-   "action": "Do not treat a 'pass' on email checks as proof of safety. Search mail logs for lures from the abused brands and confirm odd requests another way."
+   "t": "CISA flags attacks on VMware vCenter and ONLYOFFICE",
+   "s": "The US cyber agency added critical flaws in both products to its list of bugs used in real attacks. The ONLYOFFICE one was exploited as a zero-day.",
+   "link": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+   "action": "Patch both now and keep vCenter's management page off the internet."
   },
   {
-   "t": "Apple fixes 347 flaws, including one exploited in Chrome",
-   "s": "Most of the bugs affect macOS. Some could allow remote code execution, root access or a bypass of Gatekeeper, the Mac's app safety check.",
-   "link": "https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/",
-   "action": "Update Macs, iPhones and iPads, and update Chrome too."
+   "t": "MetLife, Athene and Allstate all disclose cyber incidents",
+   "s": "MetLife took some systems offline after a breach of its US group benefits portals. Athene expects a 'substantial number' of people had data accessed, and Allstate blames AI-driven attacks for outages since mid-November.",
+   "link": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/",
+   "action": "If you are a customer, expect phishing about claims or benefits. Go to the company's site yourself instead of clicking links."
   },
   {
-   "t": "Supply-chain worm goes after AI coding agents",
-   "s": "A new Shai-Hulud variant targets the config files of AI coding agents. It has hit more than 400 repositories across 50 GitHub accounts so far.",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents",
-   "action": "Review changes to agent config files like any other code, and rotate tokens if you find ones you did not make."
+   "t": "Phishing kit takes over a Microsoft 365 account in 18 seconds",
+   "s": "Hostile Harbor has automated more than 2,800 account takeovers at 265 organizations, setting up lasting access almost at once.",
+   "link": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
+   "action": "Use phishing-resistant sign-in such as passkeys. After a takeover, end all sessions and check for new devices, apps and mail rules."
   },
   {
-   "t": "WordPress sites backdoored through Popup Maker's feed",
-   "s": "Hackers abused the plugin's official notification feed to push malicious JavaScript to websites.",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
-   "action": "If you run Popup Maker, check the vendor's advice, then look for unknown admin accounts and changed files."
+   "t": "GitLab fixes a critical bug triggered by crafted images",
+   "s": "CVE-2026-151084 is in the ExifTool library that GitLab uses to read image data. It could let attackers run code.",
+   "link": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+   "action": "If you run your own GitLab server, install the latest security release."
   },
   {
-   "t": "US firm accused of supplying zero-days to Predator spyware",
-   "s": "Amnesty International and Lighthouse Reports say Kryptos Logic supplied exploits that Intellexa's Predator used to break into phones from at least 2021 to 2024.",
-   "link": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
-   "action": "People at high risk should keep phones updated and turn on Lockdown Mode or Android's Advanced Protection."
+   "t": "Hijacked engine software updates spread an infostealer",
+   "s": "Attackers used AI tools to take over updates for DEUTZ SerDia, which diagnoses engines. They changed and resent the malware seven times in under two hours, hitting hundreds of organizations.",
+   "link": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
+   "action": "If you use SerDia, treat recently updated machines as suspect and change passwords stored on them."
   }
  ],
  "science": [
   {
-   "t": "'Fire amoeba' thrives in heat thought impossible for complex cells",
-   "s": "Found in California's volcanic hot springs, it reproduces at 145°F and can survive 158°F, once thought impossible for complex life.",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261211205703.htm"
+   "t": "A scorpion as long as a coffee table",
+   "s": "Scientists confirmed that a meter-long predator from 415 million years ago is the largest scorpion known. It solves a fossil mystery more than 150 years old.",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm"
   },
   {
-   "t": "Tiny wires that beat copper could change chips",
-   "s": "Stanford researchers found that niobium phosphide conducts electricity better as it gets thinner, the opposite of normal metal wires.",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm"
+   "t": "Europe plans its own astronaut program",
+   "s": "European ministers voted to develop plans for a space program that would not need NASA or SpaceX.",
+   "link": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go"
   },
   {
-   "t": "A hidden planet may lie beyond Neptune",
-   "s": "Computer simulations suggest a world up to twice Earth's mass could be out there. Nobody has seen it yet.",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261214013817.htm"
+   "t": "Roman telescope maps newborn stars in Orion",
+   "s": "NASA's new space telescope captured a huge, sharp view of the Orion Nebula in just 10 hours, showing planet-forming disks and jets of gas.",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261212012822.htm"
   }
  ],
  "sports": [
   {
-   "sport": "NFL",
-   "t": "Jaguars 27, Steelers 9",
-   "s": "Jacksonville moved to 9-4 and can win the AFC South next week, but quarterback Trevor Lawrence is in concussion protocol.",
-   "link": "https://www.espn.com/nfl/story/_/id/50771972/2026-nfl-week-14-pittsburgh-steelers-jacksonville-jaguars"
+   "sport": "NBA",
+   "t": "Spurs 117, Cavaliers 113",
+   "s": "Victor Wembanyama had 39 points and scored 15 of San Antonio's last 16.",
+   "link": "https://www.espn.com/nba/story/_/id/50795586/victor-wembanyama-closes-cavaliers-19-fourth"
   },
   {
    "sport": "NBA",
-   "t": "Grizzlies 135, Warriors 129",
-   "s": "Cedric Coward scored a career-high 44 points to top Stephen Curry's 40.",
-   "link": "https://www.espn.com/nba/story/_/id/50786859/grizzlies-cedric-coward-scores-career-high-44-points-win-warriors"
+   "t": "Nuggets 120, Trail Blazers 111",
+   "s": "Nikola Jokic scored 30 before he and Ja Morant were both ejected after a late scuffle.",
+   "link": "https://www.espn.com/nba/story/_/id/50796402/nuggets-nikola-jokic-trail-blazers-ja-morant-ejected-late-game-scuffle"
   },
   {
-   "sport": "NBA",
-   "t": "Celtics 134, Wizards 103",
-   "s": "Baylor Scheierman had 25 points and 14 rebounds as the NBA Cup champions won their sixth straight game.",
-   "link": "https://www.espn.com/nba/recap?gameId=401910107"
-  },
-  {
-   "sport": "Premier League",
-   "t": "Hull City 2, Tottenham 0",
-   "s": "Hull climbed to sixth and stayed unbeaten at home; Arsenal lead the table by six points over Manchester City.",
-   "link": "https://www.espn.com/soccer/story/_/id/50783751/de-zerbi-hull-city-tottenham-premier-league"
+   "sport": "Carabao Cup",
+   "t": "Manchester City 5, Bradford City 0",
+   "s": "Rayan Cherki had a goal and three assists as the holders reached the semifinals.",
+   "link": "https://www.espn.com/soccer/story/_/id/50793269/man-city-enzo-maresca-rayan-cherki-bradford-carabao-cup"
   },
   {
    "sport": "College football",
-   "t": "QB Dante Moore returns to Oregon for 2027",
-   "s": "He passes on the NFL draft for a second straight year and reunites with Chip Kelly, his former UCLA coach.",
-   "link": "https://www.espn.com/college-football/story/_/id/50784427/qb-dante-moore-returning-oregon-ducks-2027-season"
+   "t": "Texas Tech's QB in doubt days before the playoff",
+   "s": "A court ruling Tuesday overturned an order that kept 38 college athletes eligible, including Thomas Castellanos, ahead of Saturday's game at Miami.",
+   "link": "https://www.espn.com/college-football/story/_/id/50791213/court-ruling-puts-status-texas-tech-qb-castellanos-question"
   },
   {
-   "sport": "UFC",
-   "t": "UFC heads back to Japan in March 2027",
-   "s": "A Fight Night in Nagoya will be its first event in Japan since 2017.",
-   "link": "https://www.espn.com/mma/ufc/story/_/id/50784413/ufc-returning-japan"
+   "sport": "College sports",
+   "t": "House passes the Protect College Sports Act, 218-205",
+   "s": "The bill gives the NCAA legal protection to enforce its rules; it now goes back to the Senate.",
+   "link": "https://www.espn.com/college-sports/story/_/id/50794272/house-passes-protect-college-sports-act-bid-restore-stability"
+  },
+  {
+   "sport": "NHL",
+   "t": "Capitals 3, Stars 1",
+   "s": "Alex Ovechkin scored his third goal of the season as Washington won its fifth straight game.",
+   "link": "https://www.espn.com/nhl/game/_/gameId/401892941/capitals-stars"
   }
  ],
  "calendar": [
   {
-   "when": "Tue 7:30 AM",
-   "t": "US producer price inflation (PPI) for November"
-  },
-  {
-   "when": "Tue",
-   "t": "Trump-Xi meeting as the G20 summit ends in Miami"
-  },
-  {
    "when": "Wed 7:30 AM",
-   "t": "US retail sales for November"
+   "t": "US retail sales for November; economists expect no growth"
+  },
+  {
+   "when": "Wed 2:00 PM",
+   "t": "Carabao Cup quarterfinal: Liverpool vs Bournemouth"
   },
   {
    "when": "Thu 6:00 AM",
@@ -269,7 +271,7 @@
   },
   {
    "when": "Thu",
-   "t": "Micron and Nike earnings, after the market closes"
+   "t": "Commerce Secretary Lutnick testifies to the Senate about Nvidia; Micron and Nike report earnings"
   },
   {
    "when": "Thu 7:15 PM",
@@ -278,109 +280,113 @@
   {
    "when": "Fri 7:00 PM",
    "t": "College Football Playoff first round: Indiana at BYU"
+  },
+  {
+   "when": "Sat 11:00 AM",
+   "t": "Playoff triple-header: Iowa at Tennessee, Boise State at Texas (2:30 PM), Texas Tech at Miami (6:30 PM)"
   }
  ],
  "number": {
-  "n": "$9.6B",
-  "s": "Crypto stolen in 2026, a record and up 149% from last year, according to CertiK; the Binance hack made up about two-thirds of it."
+  "n": "50,000+",
+  "s": "IT assets that Trend Micro found could be open to the NemesIIS flaw across its group; attackers stole data from just one server."
  },
  "learn": {
-  "term": "Market correction",
-  "text": "A correction is when a stock index falls at least 10% from a recent high. A fall of 20% is called a bear market. Corrections are fairly common and do not always lead to a recession, so long-term investors often use them to check what they own rather than rush to sell."
+  "term": "Machine key",
+  "text": "A machine key is a secret that an ASP.NET website uses to sign and lock data, such as login cookies, so it can trust that data later. If attackers steal it, they can forge trusted data and get back in even after the server is patched. That is why NemesIIS cleanup means patching, restarting and then replacing the keys."
  },
  "focus": {
-  "title": "NemesIIS now spreads on its own",
-  "text": "Attackers already used AI tools to hit IIS servers fast. Now a worm scans for vulnerable IIS servers and infects them by itself, so one forgotten machine can become the way in. Your lesson: know every internet-facing server you own, patch the exposed ones first, and limit which machines can reach each other so a worm has nowhere to go.",
-  "link": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html"
+  "title": "AI is calling in old security debt",
+  "text": "Krebs on Security reports that easy AI attack tools are behind a burst of breaches and outages at US companies and agencies in recent weeks. Old servers and late patches used to be a slow risk, and now they get found fast. Build the basics that beat speed: know what is exposed, patch that first, and practice checking whether someone got in before the patch.",
+  "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"
  },
  "plan": [
   {
    "time": "7:00",
    "title": "Morning news",
-   "detail": "Up First on the Trump-Xi meeting, the Comey case and the Ten Commandments ruling",
-   "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/83bfd95b-b427-4171-aca2-1ecda38b6599/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=83bfd95b-b427-4171-aca2-1ecda38b6599&feed=HMwRVgVt&t=podcast&e=nx-s1-6079599&p=510318&d=838&size=13420295",
-   "epTitle": "Trump Xi Meeting At G20, Comey Prosecution Fails Again, SCOTUS Ten Commandments",
-   "show": "Up First from NPR",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/0e/35/25/0e352569-e694-81d9-ea55-5f935981c15a/mza_1788275989855583986.png/600x600bb.jpg"
+   "detail": "Global News Podcast on how the G20 ended, with splits over Ukraine and AI",
+   "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pth15r.mp3",
+   "epTitle": "G20 wraps but AI and Ukraine divisions remain",
+   "show": "Global News Podcast",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f1/4f/d1/f14fd1cf-7b5c-0bb7-683d-325c83bb089e/mza_17540730169954302156.jpg/600x600bb.jpg"
   },
   {
    "time": "7:30",
    "title": "5-minute cyber briefing",
-   "detail": "SANS Stormcast on Apple's updates, Citrix NetScaler flaws and a phishing trick",
-   "audio": "https://traffic.libsyn.com/securitypodcast/10218.mp3",
-   "epTitle": "Hidden div Phishing Lure; Apple 27.3 Updates; Citrix NetScaler Flaws; Bluetooth Fix (Dec 15 2026)",
+   "detail": "SANS Stormcast on the NemesIIS worm, Oracle's December patches and planning for holiday incidents",
+   "audio": "https://traffic.libsyn.com/securitypodcast/10220.mp3",
+   "epTitle": "Holiday IR Planning; Oracle December CSPU; iCloud Private Relay Leak; NemesIIS Worm (Dec 16 2026)",
    "show": "SANS Internet Stormcenter Daily Cyber Security Podcast (Stormcast)",
    "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d4/9c/81/d49c8165-a577-c73c-2bd9-4639ae957f61/mza_487580744484205315.jpg/600x600bb.jpg"
   },
   {
    "time": "8:30",
-   "title": "Commute: is the AI buildout in trouble?",
-   "detail": "Big Technology on the money problems behind AI data centers, a good fit for the stock sell-off",
-   "audio": "https://pdst.fm/e/tracking.swap.fm/track/t7yC0rGPUqahTF4et8YD/pscrb.fm/rss/p/traffic.megaphone.fm/AMPP3621508714.mp3",
-   "epTitle": "AI Buildout in Trouble?, Sam Altman’s Future, Dario Unleashed",
-   "show": "Big Technology Podcast",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c3/30/67/c330676b-2402-432b-0505-12490dc3ccc1/mza_4262545472677654397.jpeg/600x600bb.jpg"
+   "title": "Commute: AI and cybersecurity",
+   "detail": "Former NSA leader Rob Joyce on how AI exposes weak systems, a close match for today's focus story",
+   "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP4129868425.mp3",
+   "epTitle": "How Worried Should You Be About A.I. and Cybersecurity?",
+   "show": "The Prof G Pod with Scott Galloway",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c9/06/46/c906468e-11b3-4864-38ae-302c042c3b9b/mza_4417741141265378429.jpeg/600x600bb.jpg"
   },
   {
-   "time": "12:30",
+   "time": "12:00",
    "title": "Lunch read",
-   "detail": "MIT Technology Review on why robots can plan well but still struggle to move",
-   "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/"
+   "detail": "Krebs on Security on AI attack tools and the cost of old, unpatched systems",
+   "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"
   },
   {
    "time": "17:30",
-   "title": "Think about AI rules",
-   "detail": "Odd Lots talks to former FTC chair Lina Khan about how to regulate AI",
-   "audio": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/27b6cda6-59be-434d-a67a-b51d014ebb2d/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
-   "epTitle": "Lina Khan on the Right Way to Regulate AI",
-   "show": "Odd Lots",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f3/99/6a/f3996a52-e4a4-bf0d-b7d6-e376c4058568/mza_15550359494736224565.jpg/600x600bb.jpg"
+   "title": "Trip home: the week in security",
+   "detail": "Risky Business on the rough week for Microsoft IIS, in its final weekly show of 2026",
+   "audio": "https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB864.mp3",
+   "epTitle": "Risky Business #864 -- IIS had a bad week",
+   "show": "Risky Business",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ab/1b/98/ab1b98b1-a647-5bda-d4cd-e9937c2254de/mza_8709271612325930559.png/600x600bb.jpg"
   },
   {
    "time": "20:00",
-   "title": "Evening with Buffett",
-   "detail": "Founders goes through Warren Buffett's ideas in his own words",
-   "audio": "https://traffic.megaphone.fm/DSLLC7214983936.mp3",
-   "epTitle": "#441 The Mind of Warren Buffett",
-   "show": "Founders",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ed/71/4f/ed714f67-f095-a4ef-f38e-d8c02300666a/mza_11432355988627368701.jpg/600x600bb.jpg"
+   "title": "Evening: think like an investor",
+   "detail": "Todd Combs on 15 years of investing beside Warren Buffett, and on backing Anthropic",
+   "audio": "https://traffic.megaphone.fm/CLS2951061670.mp3",
+   "epTitle": "Todd Combs on Learning From Buffett, Backing Anthropic, and Rebuilding What America Outsourced",
+   "show": "Invest Like the Best with Patrick O'Shaughnessy",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/61/ae/be/61aebe7a-06e8-7390-3ae5-f2fc5889e36c/mza_10827489189939068066.jpg/600x600bb.jpg"
   }
  ],
  "skill": {
-  "title": "Read an email's authentication results",
-  "text": "Open three emails in your own inbox: one from a bank, one newsletter and one from spam. View the original message and find the SPF, DKIM and DMARC results. Write down which domain each check covers and whether it matches the From address. Then note one reason a 'pass' can still be a phishing email, as the Microsoft 365 flaw showed.",
-  "link": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/"
+  "title": "Hunt for a hacked web server",
+  "text": "Attackers who use NemesIIS run commands through w3wp.exe, the process behind IIS websites. Spend 20 minutes reading the hunting section of this guide. Then write one detection rule in plain words or Sigma: alert when w3wp.exe starts cmd.exe or powershell.exe. List two normal reasons it could fire and how you would rule each one out.",
+  "link": "https://blog.qualys.com/vulnerabilities-threat-research/2026/12/09/nemesiis-cve-2026-142748-find-and-fix-exploited-asp-net-servers-now"
  },
  "quiz": [
   {
-   "q": "What is new about the latest NemesIIS attacks?",
+   "q": "Why should defenders replace machine keys after patching NemesIIS?",
    "options": [
-    "They only hit Macs",
-    "They need a stolen password",
-    "They spread on their own as a worm"
-   ],
-   "a": 2,
-   "why": "ESET found malware that scans for and infects vulnerable IIS servers by itself."
-  },
-  {
-   "q": "How far must a stock index fall from its high to be in a correction?",
-   "options": [
-    "At least 10%",
-    "At least 5%",
-    "At least 30%"
-   ],
-   "a": 0,
-   "why": "A 10% drop is a correction, and a 20% drop is a bear market."
-  },
-  {
-   "q": "Which ransomware gang lost more than 300 servers and domains to a police operation?",
-   "options": [
-    "LockBit",
-    "Akira",
-    "Kazu"
+    "The patch deletes them",
+    "Stolen keys can let attackers back in",
+    "Microsoft charges for old keys"
    ],
    "a": 1,
-   "why": "Operation Dystopia hit Akira's servers and led to an arrest in Romania."
+   "why": "A stolen key keeps working until it is replaced, even on a patched server."
+  },
+  {
+   "q": "What helped push stocks lower on Tuesday?",
+   "options": [
+    "Core wholesale prices rose more than expected",
+    "Oil jumped to a record high",
+    "The Fed cut interest rates"
+   ],
+   "a": 0,
+   "why": "Core wholesale prices rose 0.4%, double the 0.2% expected, which raised the odds of a January rate hike."
+  },
+  {
+   "q": "About how many prisoners do US envoys say Russia and Ukraine will swap this week?",
+   "options": [
+    "340",
+    "1,000",
+    "3,400"
+   ],
+   "a": 2,
+   "why": "The envoys said about 1,700 from each side."
   }
  ]
 }
