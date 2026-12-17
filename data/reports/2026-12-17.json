@@ -1,0 +1,398 @@
+{
+ "date": "2026-12-17",
+ "dateLabel": "Thu, Dec 17",
+ "version": 2,
+ "readMin": 11,
+ "intro": "Good morning. Today: the House plans to vote on overriding President Trump's veto of a new Epstein files bill, Commerce Secretary Howard Lutnick faces senators over Nvidia chips that reached China, hackers broke into a Justice Department alert system, the Philippines removed its vice president, and a Cisco firewall flaw rated 10 out of 10 is under attack. In sports, Luka Doncic scored 31 points in one quarter as the Lakers beat the Timberwolves 121-118.",
+ "top": [
+  {
+   "cat": "us",
+   "t": "Trump vetoes Epstein files bill, and the House plans a vote to override him",
+   "sources": 4,
+   "what": "President Trump vetoed the Epstein Files Transparency Act II shortly before it would have become law at midnight. The bill would let victims and state attorneys general sue the Justice Department to force the release of more files on Jeffrey Epstein and Ghislaine Maxwell.",
+   "why": "The House passed it 419-4 and the Senate passed it with no objection, so Congress may have the votes to beat a veto. That is rare. It takes two-thirds of both chambers.",
+   "next": "The House override vote was set for 9:15 AM Central today; if it passes, the Senate must vote too.",
+   "link": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561",
+   "sides": {
+    "aLabel": "Trump",
+    "a": "He says the bill fails to protect witnesses who helped police, would violate victims' privacy and would not add any real transparency.",
+    "bLabel": "Supporters in both parties",
+    "b": "Republican Tom Cotton and Democrat Chuck Schumer both say Americans deserve full transparency, and Cotton urged a quick override."
+   }
+  },
+  {
+   "cat": "business",
+   "t": "Commerce Secretary Lutnick faces the Senate over Nvidia chips in China",
+   "sources": 3,
+   "what": "Howard Lutnick testifies to the Senate Banking Committee today. Senators want to know how Nvidia's advanced AI chips reached China, and when his department first knew.",
+   "why": "The US limits these chips to keep an edge in AI and defense. The hearing tests whether the rules work, and it could shape what Nvidia is allowed to sell.",
+   "next": "The hearing was set for 8:00 AM Central. Watch for any promise of tougher export checks.",
+   "link": "https://www.pbs.org/newshour/politics/watch-live-lutnick-faces-senate-questioning-on-oversight-of-nvidia-chip-exports-to-china",
+   "sides": {
+    "aLabel": "Critics in the Senate",
+    "a": "Republican John Kennedy says export controls are 'leaking like the Titanic', and Republican Bernie Moreno says Commerce may not be set up to do the job.",
+    "bLabel": "What is still open",
+    "b": "Lutnick had not yet given his account in the reports we read, and the White House had not responded to China's claim that Trump offered to export more chips."
+   }
+  },
+  {
+   "cat": "cyber",
+   "t": "Hackers break into a Justice Department emergency alert system",
+   "sources": 3,
+   "what": "The department confirmed an attack on a system that sends emergency alerts to its staff. Attackers reportedly used the NemesIIS flaw in Microsoft web servers and copied database backups that may hold employee phone numbers. The department has not confirmed any theft.",
+   "why": "Phone numbers and alert messages are useful for scams and spying. The attackers used a tool that runs AI agents to speed up their scouting, but people carried out the break-ins. NASA and the Energy Department were reportedly targeted with the same flaw.",
+   "next": "The system is offline while the department investigates.",
+   "link": "https://securityaffairs.com/205755/hacking/ai-powered-attack-reportedly-breached-us-justice-department-exploiting-nemesiis-flaw.html"
+  },
+  {
+   "cat": "world",
+   "t": "Philippines removes Vice President Sara Duterte and bars her from office",
+   "sources": 5,
+   "what": "The Senate impeachment court convicted her 15-4 today over unexplained wealth. She is the first Philippine vice president to be convicted this way.",
+   "why": "She was the front-runner to be the next president. The ruling takes her out of the 2028 race and reshapes politics in a close US ally.",
+   "next": "A separate criminal case over alleged threats against President Marcos goes on.",
+   "link": "https://newsinfo.inquirer.net/2358384/sara-duterte-ousted-disqualified-from-running-in-2028",
+   "sides": {
+    "aLabel": "Prosecutors",
+    "a": "They say about 817 million pesos in wealth was far out of line with her lawful income and was not fully declared.",
+    "bLabel": "Duterte",
+    "b": "She denies wrongdoing, disputes how the figure was calculated and calls the case political persecution."
+   }
+  },
+  {
+   "cat": "world",
+   "t": "Israeli shell kills four UN peacekeepers from Nepal in Syria",
+   "sources": 3,
+   "what": "An Israeli artillery shell hit a UN post in southern Syria on Wednesday. Israel says it was an accident and apologized. An early army review found the shell landed about 1.3 km off target.",
+   "why": "It is an early test for Israel's new prime minister, Gadi Eisenkot, who is trying to repair his country's ties abroad. UN troops watch the line between Israel and Syria.",
+   "next": "Eisenkot ordered a full investigation, and the army has set up a review committee.",
+   "link": "https://www.thejc.com/news/israel/eisenkot-orders-inquiry-idf-strike-un-syria-cby08z7a",
+   "sides": {
+    "aLabel": "Israel",
+    "a": "The army says the shell strayed from its intended target, and Eisenkot expressed deep regret.",
+    "bLabel": "Syria and Nepal",
+    "b": "Syria's foreign ministry accused Israel of targeting the site, and Nepal's prime minister called the attack unacceptable."
+   }
+  }
+ ],
+ "world": [
+  {
+   "region": "Europe",
+   "t": "Russian strikes kill eight in Ukraine as the EU adds sanctions",
+   "s": "The strikes hit the Kharkiv and Zaporizhia regions, and one child was among the dead. The EU's 22nd sanctions package adds 115 people and groups and bans Russian athletes from events on EU soil.",
+   "link": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions"
+  },
+  {
+   "region": "Americas",
+   "t": "US House extends spy powers but rejects the defense bill again",
+   "s": "The House voted 333-88 to extend the warrantless surveillance law known as FISA 702; leaders had agreed on six months. The $1.15 trillion defense bill failed for a third time, 205-216.",
+   "link": "https://thehill.com/homenews/house/6286626-house-extends-fisa-section-702/"
+  },
+  {
+   "region": "Americas",
+   "t": "Canada links Iran to attacks in Toronto",
+   "s": "Its intelligence chief accused Iran of involvement in attacks on the US consulate, synagogues and Jewish businesses. Prime Minister Mark Carney vowed to hold Iran accountable.",
+   "link": "https://www.france24.com/en/americas/20261216-canada-iran-attacks-us-consulate-jewish-sites"
+  },
+  {
+   "region": "Americas",
+   "t": "Cuba announces release of 700 prisoners under US pressure",
+   "s": "Opposition media report that only a handful have walked free so far. Some of them are political prisoners.",
+   "link": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure"
+  },
+  {
+   "region": "Africa",
+   "t": "Seven missing after fire on a tanker off Djibouti",
+   "s": "Djibouti says the cause is unknown. A British maritime agency reports that the Saudi-linked ship, the Lilac, was hit by a projectile.",
+   "link": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o"
+  },
+  {
+   "region": "Asia",
+   "t": "India and the EU sign a landmark trade deal",
+   "s": "It opens markets on both sides at a time of US tariffs. Some trade analysts doubt it will do much to strengthen ties.",
+   "link": "https://www.aljazeera.com/news/2026/12/17/will-the-mother-of-all-deals-solve-all-tensions-between-the-eu-and-india"
+  },
+  {
+   "region": "Middle East",
+   "t": "Lebanon's plan to disarm Hezbollah meets unrest",
+   "s": "The group has been rallying supporters, and clashes broke out in Beirut this week. The question is who in the country has the right to hold weapons.",
+   "link": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo"
+  }
+ ],
+ "market": "Stocks bounced Wednesday: the Nasdaq rose 1.5%, the S&P 500 1.2% and the Dow 0.4%, led by chip makers. Brent oil jumped 3.6% to about $86 after US crude supplies fell when a rise was expected, and bitcoin dipped below $43,000 before climbing back above $45,000 this morning.",
+ "business": [
+  {
+   "t": "Bank of England holds rates at 4% in a 5-4 vote",
+   "s": "Most analysts had expected a rise, but falling oil and gas prices eased inflation worries. An increase at the February 4 meeting is still possible.",
+   "link": "https://www.euronews.com/2026/12/17/the-bank-of-england-holds-4-interest-rate-in-surprise-move"
+  },
+  {
+   "t": "Micron jumps 8% on an $8.5 billion deal with Apple",
+   "s": "The deal covers memory chips made in the US. Micron reports earnings after the close today, a big test for the AI trade.",
+   "link": "https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/"
+  },
+  {
+   "t": "Moderna soars on cancer vaccine news",
+   "s": "Moderna and Merck reported encouraging mid-stage results in bladder cancer. The stock rose as much as 40% before the market opened. These are interim results, and the study goes on.",
+   "link": "https://qz.com/moderna-merck-mrna-cancer-vaccine-bladder-cancer-121726"
+  },
+  {
+   "t": "Markets fear a recession more than economists do",
+   "s": "JPMorgan strategists say stocks are pricing in almost double the recession risk that Wall Street economists see. Falling bank shares are one warning sign.",
+   "link": "https://www.marketwatch.com/story/the-stock-market-is-pricing-in-almost-double-the-recession-risk-that-wall-street-economists-see-f448220a"
+  },
+  {
+   "t": "Robinhood wants to be a national trust bank",
+   "s": "It joins crypto firms OKX and MoonPay, which have sought the same kind of US charter in recent weeks.",
+   "link": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters"
+  }
+ ],
+ "tech": [
+  {
+   "t": "Four states sue AI giants to pause risky models",
+   "s": "Rhode Island, New Mexico, Kentucky and New Hampshire call the most advanced AI 'ultrahazardous'. Their suit names OpenAI, Anthropic, Google, Meta, SpaceX and several Chinese firms, and asks a judge to stop unsafe development until standards are set.",
+   "link": "https://abc3340.com/news/nation-world/four-states-sue-top-ai-firms-calling-advanced-model-development-ultrahazardous-activity"
+  },
+  {
+   "t": "Google to pay a record $1 billion over AI and children",
+   "s": "The Federal Trade Commission says Google turned on an AI chatbot for children under 13 without consent. Schools and parents will be able to switch off AI in Search; Google says well-designed AI can help students learn.",
+   "link": "https://www.aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools"
+  },
+  {
+   "t": "EU fines TikTok 1.91 billion euros over 'addictive' design",
+   "s": "It targets endless scrolling, autoplay and personal feeds. TikTok strongly disagrees and will go to court.",
+   "link": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features"
+  },
+  {
+   "t": "Google launches Titanium, an AI model built for cybersecurity",
+   "s": "Google says it has already helped researchers find unknown flaws in critical systems.",
+   "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
+  }
+ ],
+ "cyber": [
+  {
+   "t": "Cisco firewall flaw rated 10 out of 10 is under attack",
+   "s": "CVE-2026-131524 lets attackers with no login run code as root on ASA and FTD firewalls that have certain VPN features on. Cisco learned of attacks in November.",
+   "link": "https://censys.com/advisory/cve-2026-131524/",
+   "action": "Upgrade to a fixed release; there is no workaround. Treat any exposed, unpatched device as possibly hacked, because upgrading does not remove an intruder."
+  },
+  {
+   "t": "Microsoft confirms attacks using IIS2Bleed",
+   "s": "CVE-2026-145705 leaks memory from Windows web servers. If it exposes a site's machine key, attackers may be able to run code. It is separate from NemesIIS.",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+   "action": "Install the December 8 update, then replace machine keys and other secrets in web.config on exposed servers."
+  },
+  {
+   "t": "FortiWeb attackers leave backdoors that survive patching",
+   "s": "CVE-2026-142383 is rated 9.8. Attackers are creating rogue admin accounts and stealing device settings.",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+   "action": "Patch, then review every admin account and change passwords stored in the device's settings."
+  },
+  {
+   "t": "Barracuda email gateways hijacked and logs erased",
+   "s": "Attackers used a critical flaw to gain root access, plant lasting files and delete log entries.",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+   "action": "Follow Barracuda's advisory, and look for gaps in logs. Copies sent to another server are harder to erase."
+  },
+  {
+   "t": "PHP will release a critical security fix today",
+   "s": "The PHP team gave advance notice, which is a sign to take it seriously. The release is due between 8:00 and 8:30 AM Central.",
+   "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+   "action": "List your PHP servers and versions now so you can patch as soon as it lands."
+  },
+  {
+   "t": "Abbott breach reportedly affects 14.5 million people",
+   "s": "The attack hit its cancer diagnostics business, formerly Exact Sciences. Abbott has started to notify people.",
+   "link": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
+   "action": "If you get a notice, watch for scam calls that mention medical tests."
+  }
+ ],
+ "science": [
+  {
+   "t": "Astronomers find the most pristine galaxy yet",
+   "s": "UMP-DLA-1 is the purest galaxy seen so far in the early universe, with almost nothing heavier than hydrogen and helium. It suggests stars could still form the way the very first ones did, more than a billion years after the Big Bang.",
+   "link": "https://www.mpia.de/news/science/2026-12-pristine-galaxy"
+  },
+  {
+   "t": "2026 set to be the UK's warmest year on record",
+   "s": "The Met Office expects the annual record to fall for the second year in a row.",
+   "link": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo"
+  },
+  {
+   "t": "NASA's Terra satellite takes its last picture",
+   "s": "It imaged the Mississippi River Delta, ending nearly 27 years of watching Earth's land, oceans and air.",
+   "link": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/"
+  }
+ ],
+ "sports": [
+  {
+   "t": "Lakers 121, Timberwolves 118",
+   "s": "Back from injury, Luka Doncic scored 31 points in the first quarter, a team record, and finished with 42.",
+   "link": "https://www.espn.com/nba/game/_/gameId/401910129/lakers-timberwolves",
+   "sport": "NBA"
+  },
+  {
+   "t": "Texas Tech could have to forfeit its playoff game",
+   "s": "Playoff leaders may require it if quarterback Thomas Castellanos plays at Miami on Saturday while the NCAA rules him ineligible, sources told ESPN.",
+   "link": "https://www.espn.com/college-football/story/_/id/50800050/texas-tech-forfeit-cfp-game-ineligible-castellanos-plays",
+   "sport": "College football"
+  },
+  {
+   "t": "Liverpool 4, Bournemouth 2",
+   "s": "Academy graduate James McConnell, 22, scored his first goal for the club in the quarterfinal win.",
+   "link": "https://www.espn.com/soccer/match/_/gameId/401932187/afc-bournemouth-liverpool",
+   "sport": "Carabao Cup"
+  },
+  {
+   "t": "PSG 2, Mamelodi Sundowns 0",
+   "s": "Ferran Torres and Quentin Ndjantou scored as Paris kept the trophy against the South African side.",
+   "link": "https://www.espn.com/soccer/match/_/gameId/401931554/mamelodi-sundowns-paris-saint-germain",
+   "sport": "Intercontinental Cup"
+  },
+  {
+   "t": "Nuggets trade Aaron Gordon to the Clippers",
+   "s": "Denver also sends Zeke Nnaji and two draft picks, and gets Rui Hachimura, Derrick Jones Jr. and Kris Dunn.",
+   "link": "https://www.espn.com/nba/story/_/id/50805584/sources-nuggets-trading-gordon-clippers-three-players",
+   "sport": "NBA"
+  },
+  {
+   "t": "Duke 65, UCLA 56",
+   "s": "No. 16 Duke ended UCLA's 41-game winning streak.",
+   "link": "https://www.espn.com/womens-college-basketball/story/_/id/50805154/aaliyah-crump-duke-end-ucla-41-game-winning-streak",
+   "sport": "Women's college basketball"
+  }
+ ],
+ "calendar": [
+  {
+   "when": "Thu 7:15 AM",
+   "t": "European Central Bank rate decision; economists expect a rise to 2.75%"
+  },
+  {
+   "when": "Thu 9:15 AM",
+   "t": "House vote on overriding the Epstein bill veto, after Lutnick's Senate hearing starts at 8:00 AM"
+  },
+  {
+   "when": "Thu 3:00 PM",
+   "t": "US markets close; Micron and Nike then report earnings"
+  },
+  {
+   "when": "Thu 7:15 PM",
+   "t": "NFL: San Francisco 49ers (12-1) at Los Angeles Chargers (2-11). The Bank of Japan rate decision also comes overnight"
+  },
+  {
+   "when": "Fri 7:00 PM",
+   "t": "College Football Playoff first round: No. 9 Indiana at No. 8 BYU"
+  },
+  {
+   "when": "Sat 11:00 AM",
+   "t": "Playoff triple-header: Iowa at Tennessee, Boise State at Texas (2:30 PM), Texas Tech at Miami (6:30 PM)"
+  },
+  {
+   "when": "Sun 10:30 AM",
+   "t": "Premier League: Manchester United at leaders Arsenal"
+  }
+ ],
+ "number": {
+  "n": "3 days",
+  "s": "The time the US cyber agency CISA gave federal agencies to deal with the Cisco firewall flaw: listed December 16, due December 19."
+ },
+ "learn": {
+  "term": "Out-of-bounds read",
+  "text": "Programs store data in fixed blocks of memory. An out-of-bounds read happens when a bug lets someone read past the end of a block and see what sits next to it, such as passwords or keys. IIS2Bleed works this way: it only leaks data, but a leaked key can open the door to a full takeover."
+ },
+ "focus": {
+  "title": "Patched does not mean clean",
+  "text": "The Cisco, FortiWeb and NemesIIS warnings share one lesson: a patch closes the door but does not remove someone already inside. Build the habit of asking two questions after every urgent fix: was this system exposed before we patched, and what would an intruder have left behind? Start with new admin accounts, changed files, missing logs and stolen keys.",
+  "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html"
+ },
+ "plan": [
+  {
+   "time": "7:00",
+   "title": "Morning news",
+   "detail": "The Intelligence on Israel's new leader Gadi Eisenkot and the October 7 inquiry, useful background for today's Syria story",
+   "audio": "https://sphinx.acast.com/p/acast/s/theintelligencepodcast/e/6b2114eac51cea3034d97356/media.mp3?tk=eyJ0ayI6ImRlZmF1bHQiLCJhZHMiOnRydWUsInNwb25zIjp0cnVlLCJzdGF0dXMiOiJwdWJsaWMifQ==&sig=FIXum5797eRh7-LADDNc_F31eQ678p1kUhHDep2OeR8",
+   "epTitle": "Promises land: an inquiry into October 7th",
+   "show": "The Intelligence from The Economist",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/63/dd/cf/63ddcf01-0ea9-b6da-72f0-67fe5bba6ff7/mza_9059330379365777168.jpeg/600x600bb.jpg"
+  },
+  {
+   "time": "7:30",
+   "title": "Short cyber briefing",
+   "detail": "Cybersecurity Headlines in under 7 minutes: the cost of the Woolworths hack and new health care breaches",
+   "audio": "https://traffic.libsyn.com/secure/cisoseries/CSH-2026-12-16-Wed_v2.mp3?dest-id=2260670",
+   "epTitle": "Woolworths hack costs $115M, RadNet discloses three breaches, OpenAI offers Australia help",
+   "show": "Cybersecurity Headlines",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/51/59/18/515918e0-6e89-bc97-de9c-46949332e64b/mza_16136370076935043765.jpg/600x600bb.jpg"
+  },
+  {
+   "time": "8:30",
+   "title": "Commute: the chip fight",
+   "detail": "Hard Fork on what chips are and why Nvidia wanted to sell them to China, a match for today's Senate hearing",
+   "audio": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/3e43d072-f8a5-430f-bc8e-4c70aafdf3c7/episodes/12767091-2864-498c-903e-155e8e82f38c/audio/128/default.mp3?aid=rss_feed&awCollectionId=3e43d072-f8a5-430f-bc8e-4c70aafdf3c7&awEpisodeId=12767091-2864-498c-903e-155e8e82f38c&feed=6HKOhNgS",
+   "epTitle": "The Chips at the Center of Everything",
+   "show": "Hard Fork",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/de/c5/20/dec52092-6be0-9007-875c-6aa8e690a905/mza_12490014444602578825.jpg/600x600bb.jpg"
+  },
+  {
+   "time": "12:00",
+   "title": "Lunch read",
+   "detail": "Ten charts from MIT Technology Review on what changed in AI in 2026",
+   "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/"
+  },
+  {
+   "time": "17:30",
+   "title": "Trip home: Nvidia explained",
+   "detail": "The Indicator on why Nvidia is hiring a chief compliance officer and what that person does",
+   "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/56e91e9e-950d-4f58-9fc0-a7a316df18b9/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=56e91e9e-950d-4f58-9fc0-a7a316df18b9&feed=IFy3imsg&t=podcast&e=nx-s1-6080255&p=510325&d=565&size=9042633",
+   "epTitle": "Nvidia hires a corporate babysitter",
+   "show": "The Indicator from Planet Money",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/52/43/7a/52437a60-2f82-5abd-e65a-77e1a4fc41c2/mza_16254826952631581399.jpg/600x600bb.jpg"
+  },
+  {
+   "time": "20:00",
+   "title": "Evening: think like a founder",
+   "detail": "The head of Norway's wealth fund talks with Mistral's Arthur Mensch about building a company, AI independence and cyber threats",
+   "audio": "https://sphinx.acast.com/p/open/s/622618c7057f3400120d15db/e/6b21d2b4fa006b31075de061/media.mp3",
+   "epTitle": "Arthur Mensch: Building Mistral, Europe's AI Independence and Cyber Threats",
+   "show": "In Good Company with Nicolai Tangen",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/af/15/3b/af153bc2-ac63-15c9-1c2c-eb3a18d3be41/mza_11202993549404231995.jpeg/600x600bb.jpg"
+  }
+ ],
+ "skill": {
+  "title": "Find IIS2Bleed clues in web logs",
+  "text": "Spend 20 minutes with this advisory from the EU's cyber team. Researchers say to look for 404 errors on short file names such as WEB~1.CON, followed by a 206 response to the same client. Write five made-up log lines, two of them showing that pattern, then a grep command or short Python script that flags the client. Note why 404s alone are not proof: scanners cause them all the time.",
+  "link": "https://www.cert.europa.eu/publications/security-advisories/2026-024/"
+ },
+ "quiz": [
+  {
+   "q": "What does Congress need to override the Epstein bill veto?",
+   "options": [
+    "A simple majority in the House",
+    "Two-thirds of both chambers",
+    "Approval from the Supreme Court"
+   ],
+   "a": 1,
+   "why": "Both the House and the Senate must reach two-thirds."
+  },
+  {
+   "q": "Why should you still investigate a Cisco firewall after upgrading it?",
+   "options": [
+    "Upgrading does not remove an attacker already inside",
+    "The upgrade turns off all logs",
+    "Cisco says the fix expires in three days"
+   ],
+   "a": 0,
+   "why": "The fix closes the flaw, but an intruder from before the upgrade can remain."
+  },
+  {
+   "q": "What did the Bank of England do today?",
+   "options": [
+    "Raised rates to 4.25%",
+    "Cut rates to 3.75%",
+    "Held rates at 4%"
+   ],
+   "a": 2,
+   "why": "It held rates in a 5-4 vote, although most analysts expected a rise."
+  }
+ ]
+}
