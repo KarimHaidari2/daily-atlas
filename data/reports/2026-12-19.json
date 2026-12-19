@@ -1,0 +1,391 @@
+{
+ "date": "2026-12-19",
+ "dateLabel": "Sat, Dec 19",
+ "version": 2,
+ "readMin": 9,
+ "intro": "Good morning. Today: Congress overrode President Trump's veto to force out more Epstein files, the Nvidia chip-smuggling scandal is heating up for Commerce Secretary Lutnick, and a fake job interview led to a 1Password breach. Plus Trump warns South Korea on troops, stocks closed a strong week, and BYU knocked defending champ Indiana out of the College Football Playoff.",
+ "top": [
+  {
+   "cat": "us",
+   "t": "Congress overrides Trump's veto of new Epstein files law",
+   "sources": 5,
+   "what": "The House voted 415-5 and the Senate followed, overriding the president's veto of the Epstein Files Transparency Act II, so it is now law. Trump had accused lawmakers of having the \"Epstein yips.\"",
+   "why": "Veto overrides are rare, and this one passed with near-total support from both parties. It forces the Justice Department toward releasing more records in the case.",
+   "next": "The White House and DOJ are weighing a constitutional challenge, which legal experts say could delay any new releases.",
+   "link": "https://www.npr.org/2026/12/19/nx-s1-6081057/week-in-politics-congress-overrides-trump-epstein-veto-lutnick-grilled-on-nvidia",
+   "sides": {
+    "aLabel": "Supporters of the law",
+    "a": "Lawmakers in both parties say victims and the public deserve to see what the government holds on Epstein's crimes.",
+    "bLabel": "The administration",
+    "b": "The White House and DOJ argue the law may overstep Congress's power over how the executive branch handles its own files."
+   }
+  },
+  {
+   "cat": "us",
+   "t": "Nvidia chip-smuggling scandal puts Lutnick on the hot seat",
+   "sources": 3,
+   "what": "Commerce Secretary Howard Lutnick was grilled by senators from both parties over claims that powerful Nvidia AI chips reached China through Singapore-based Megaspeed. On Friday, Commerce blacklisted dozens of foreign firms, including a Megaspeed unit.",
+   "why": "AI chips are now treated like strategic weapons, and leaks weaken US export controls. Nvidia's stock has gone from the hottest AI trade to one of the year's laggards.",
+   "next": "Senators are making a last-ditch push to pass three chip export-control bills before the year ends.",
+   "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
+   "sides": {
+    "aLabel": "Critics",
+    "a": "Several Democratic senators called on Lutnick to resign, saying lax enforcement let China get top chips.",
+    "bLabel": "Lutnick and the White House",
+    "b": "Lutnick rejected the blame and called some claims fake news, and the White House says Trump has full confidence in him."
+   }
+  },
+  {
+   "cat": "cyber",
+   "t": "Fake job interview led to the 1Password breach",
+   "sources": 3,
+   "what": "An attacker targeted a 1Password developer with a fake job interview, stole their GitHub CLI OAuth token, pushed unreviewed code to a production service and downloaded customer account records. 1Password rolled the service back.",
+   "why": "Even a security company can be breached through one person and one token. Fake recruiting is now a top way in for attackers.",
+   "next": "Expect more firms to lock down developer tokens and require review for every production change.",
+   "link": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/"
+  },
+  {
+   "cat": "world",
+   "t": "Trump threatens to pull US troops from South Korea over trade",
+   "sources": 2,
+   "what": "At Mar-a-Lago, Trump told South Korean President Lee Jae Myung that US troops would be withdrawn unless South Korea cuts its trade surplus with the US. He also said he plans to meet North Korea's Kim Jong Un sometime next year.",
+   "why": "US troops are a pillar of South Korea's defense. Linking them to trade raises questions for allies across Asia.",
+   "next": "Watch for Seoul's response and any new trade offers in the coming weeks.",
+   "link": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit",
+   "sides": {
+    "aLabel": "Supporters",
+    "a": "Backers say allies should pay more and trade more fairly, and pressure gets results.",
+    "bLabel": "Critics",
+    "b": "Critics say tying troops to trade weakens deterrence against North Korea and China."
+   }
+  },
+  {
+   "cat": "world",
+   "t": "Ukraine war: new drone strike on Kerch bridge, foreign fighters on both sides",
+   "sources": 3,
+   "what": "Ukraine launched a fresh drone strike on the Kerch bridge linking Russia to annexed Crimea. Reports also show Colombian soldiers fighting for Ukraine and Southeast Asians lured by misleading jobs onto Russia's front lines.",
+   "why": "The bridge is a key Russian supply route. Foreign recruits show both armies are short of people.",
+   "next": "Watch for Russian retaliation strikes and any movement on peace talks.",
+   "link": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia"
+  }
+ ],
+ "world": [
+  {
+   "region": "Middle East",
+   "t": "UN votes for phased peacekeeper exit from Lebanon",
+   "s": "The Security Council backed French terms for UNIFIL to withdraw from Lebanon during 2027, ending a nearly 50-year mission.",
+   "link": "https://www.france24.com/en/un-security-council-backs-phased-unifil-exit-from-lebanon"
+  },
+  {
+   "region": "Europe",
+   "t": "France passes its 2027 budget",
+   "s": "Four no-confidence motions from the far left failed, letting the minority government push the budget through using a special constitutional tool.",
+   "link": "https://www.france24.com/en/french-parliament-passes-2027-budget-as-no-confidence-measures-fail"
+  },
+  {
+   "region": "Asia-Pacific",
+   "t": "Japan overhauls its defense strategy",
+   "s": "Citing a strong sense of crisis, Japan rewrote its national security strategy and approved sharp increases to defense spending.",
+   "link": "https://www.france24.com/en/japan-overhauls-defence-strategy-citing-strong-sense-of-crisis"
+  },
+  {
+   "region": "Asia",
+   "t": "Sara Duterte accepts impeachment conviction",
+   "s": "The former Philippine vice-president says she accepts the verdict, which also bars her from the 2028 presidential race she was leading.",
+   "link": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo"
+  },
+  {
+   "region": "Middle East",
+   "t": "Iraq moves to disarm Iran-backed Kataib Hezbollah",
+   "s": "Prime Minister Ali al-Zaidi dissolved three militia brigades tied to the group, and its fighters withdrew from their Jurf al-Sakhar stronghold.",
+   "link": "https://www.aljazeera.com/news-analysis/2026/12/19/iraq-seizes-kataib-hezbollah-weapons-inside-the-push-to-disarm-groups"
+  },
+  {
+   "region": "Americas",
+   "t": "Floods kill at least 11 in Ecuador",
+   "s": "About a dozen more people are missing in western Ecuador, and the president has declared a national emergency.",
+   "link": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador"
+  },
+  {
+   "region": "Africa",
+   "t": "Seven missing after tanker fire off Djibouti",
+   "s": "Djibouti says the cause is unknown, but India says the Saudi-linked tanker was attacked; two Indian sailors are missing.",
+   "link": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o"
+  }
+ ],
+ "market": "Stocks closed the week strong on Friday: the S&P 500 rose 1.46% to 7,301 (up 3.3% for the week), the Nasdaq gained 1.92% and the Dow added 1.23%, led by AI and cybersecurity names while Micron fell 6.2%. Oil (WTI) slipped about 0.7% to near $81, and bitcoin hovered around $45,000.",
+ "business": [
+  {
+   "t": "Anthropic's valuation tops $2 trillion",
+   "s": "A 12.8% jump on Friday pushed Anthropic past $2 trillion, a level only seven other US companies have ever reached.",
+   "link": "https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda"
+  },
+  {
+   "t": "Block agrees to $964 million penalty over Cash App",
+   "s": "Prosecutors said Block failed to address money-laundering risks tied to bitcoin transactions on Cash App.",
+   "link": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures"
+  },
+  {
+   "t": "Japan raises rates again",
+   "s": "The Bank of Japan hiked for the third time this year, its most hikes in a year since 1989, as it fights inflation.",
+   "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo"
+  },
+  {
+   "t": "Crypto thefts hit a record $9 billion this year",
+   "s": "Researchers say a large part came from an unprecedented $6.3 billion heist on the Binance exchange.",
+   "link": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o"
+  },
+  {
+   "t": "Cannabis stocks sink after DEA judge ruling",
+   "s": "A DEA judge rejected moving marijuana to Schedule 3, and one cannabis ETF fell about 25% on Friday.",
+   "link": "https://www.marketwatch.com/story/marijuana-stocks-plunge-after-judge-recommends-against-rescheduling-for-recreational-weed-4737e6f1"
+  }
+ ],
+ "tech": [
+  {
+   "t": "Senate makes last-ditch push on chip export bills",
+   "s": "After the defense bill stalled, senators are trying to pass three chip export-control measures on their own before the year ends.",
+   "link": "https://thehill.com/policy/technology/6292094-senate-pushes-chip-export-bills/"
+  },
+  {
+   "t": "FTC and DOJ target reverse acquihires",
+   "s": "Regulators say deals where a tech giant hires a startup's team and licenses its tech must go through antitrust review.",
+   "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
+  },
+  {
+   "t": "ChatGPT's Skydive voice control comes to Windows",
+   "s": "OpenAI's voice mode for controlling your computer launched on Mac earlier this week and is now on Windows.",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+  },
+  {
+   "t": "Cybersecurity leaders say AI attacks are overwhelming them",
+   "s": "CISOs report a massive rise in AI-driven attacks from criminals and governments, while a16z's Martin Casado argues defenders will keep up.",
+   "link": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/"
+  }
+ ],
+ "cyber": [
+  {
+   "t": "SonicWall SMA1000 flaw under attack (CVE-2026-152654)",
+   "s": "SonicWall patched a critical 9.8-rated bug in SMA 1000 appliances that is believed to be exploited in the wild.",
+   "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+   "action": "Patch SMA 1000 now and review appliance logs for odd logins."
+  },
+  {
+   "t": "Critical Ping Identity bug exploited",
+   "s": "An improper validation flaw in default, unhardened self-hosted PingAM installs can give attackers elevated access.",
+   "link": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
+   "action": "Update self-hosted PingAM and apply hardening guidance."
+  },
+  {
+   "t": "CISA adds 10 exploited bugs to its KEV list",
+   "s": "The new entries include Mitel MiCollab flaws; Mitel says eight of its bugs, including critical RCEs, are being exploited.",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+   "action": "Check the new KEV entries against your asset list and patch first."
+  },
+  {
+   "t": "Polish energy giants Orlen and Tauron hit by cyberattacks",
+   "s": "The attacks disrupted gas station sales and may have exposed data, a sign of rising attacks on critical infrastructure.",
+   "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/"
+  },
+  {
+   "t": "Quest Diagnostics breach hits 2.45 million patients",
+   "s": "The lab giant confirmed personal and medical data was exposed in a breach first disclosed in October.",
+   "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+   "action": "If notified, watch for health-themed phishing and freeze your credit."
+  },
+  {
+   "t": "Critical LiteLLM proxy flaws allow admin takeover",
+   "s": "Any caller with a valid key could take control of the AI gateway and steal stored AI provider API keys.",
+   "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+   "action": "Upgrade LiteLLM and rotate any provider keys it stored."
+  }
+ ],
+ "science": [
+  {
+   "t": "20-year sky survey finds something missing",
+   "s": "The results of a long cosmological survey do not fit a central theory of cosmology, puzzling experts.",
+   "link": "https://www.wired.com/story/the-biggest-finding-of-a-20-year-cosmological-survey-is-that-something-is-missing/"
+  },
+  {
+   "t": "Chemists turn CO2 from the air into recyclable plastic",
+   "s": "When the plastic is recycled, the carbon dioxide gets locked into a mineral.",
+   "link": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/"
+  },
+  {
+   "t": "NASA sends quantum signals between a plane and the ground",
+   "s": "In a US first, NASA passed single particles of light between an aircraft and a ground station, a step toward ultra-secure communications.",
+   "link": "https://www.nasa.gov/aeronautics/quantum-communications-first/"
+  }
+ ],
+ "sports": [
+  {
+   "sport": "College football",
+   "t": "BYU 31, Indiana 21",
+   "s": "BYU ended defending champion Indiana's title run with help from a 100-yard pick-six and now faces Georgia in the Peach Bowl quarterfinal.",
+   "link": "https://www.espn.com/college-football/story/_/id/50824248/byu-muzzles-indiana-secures-berth-cfp-quarterfinals"
+  },
+  {
+   "sport": "MLS",
+   "t": "Vancouver 1, New England 0: Whitecaps win first MLS Cup",
+   "s": "Thomas Muller helped Vancouver to its first title, while New England lost its sixth straight final.",
+   "link": "https://www.espn.com/soccer/story/_/id/50823158/mls-cup-2026-vancouver-whitecaps-new-england-revolution"
+  },
+  {
+   "sport": "NBA",
+   "t": "Hornets 121, Thunder 109",
+   "s": "Charlotte hit 23 threes for a fourth straight win, and OKC lost guard Ajay Mitchell to an apparent leg injury.",
+   "link": "https://www.espn.com/nba/game/_/gameId/401910133/thunder-hornets"
+  },
+  {
+   "sport": "NBA",
+   "t": "Magic 101, Nets 97: Suggs scores career-high 45",
+   "s": "Also, the Bulls snapped the Spurs' streak 111-107 and the Lakers beat Minnesota 131-116 behind 77 points from Doncic and Reaves.",
+   "link": "https://www.espn.com/nba/game/_/gameId/401910137/magic-nets"
+  },
+  {
+   "sport": "NFL",
+   "t": "49ers 31, Chargers 21",
+   "s": "San Francisco won Thursday night; Saturday has Seahawks-Eagles and Bears-Bills, with DJ Moore facing his old team.",
+   "link": "https://www.espn.com/nfl/game/_/gameId/401873124/49ers-chargers"
+  },
+  {
+   "sport": "College football",
+   "t": "Court lets Texas Tech QB Castellanos play in CFP",
+   "s": "A Texas appeals court denied the NCAA's emergency request, so he is cleared for tonight's game at Miami.",
+   "link": "https://www.espn.com/college-football/story/_/id/50819983/ncaa-files-emergency-request-keep-castellanos-playing"
+  }
+ ],
+ "calendar": [
+  {
+   "when": "Sat 11:00 AM",
+   "t": "CFP first round: Iowa at Tennessee"
+  },
+  {
+   "when": "Sat 11:30 AM",
+   "t": "Premier League: Tottenham at Liverpool"
+  },
+  {
+   "when": "Sat 2:30 PM",
+   "t": "CFP first round: Boise State at Texas"
+  },
+  {
+   "when": "Sat 4:00 PM",
+   "t": "NFL: Seahawks at Eagles"
+  },
+  {
+   "when": "Sat 6:30 PM",
+   "t": "CFP first round: Texas Tech at Miami"
+  },
+  {
+   "when": "Sat 7:20 PM",
+   "t": "NFL: Bears at Bills"
+  },
+  {
+   "when": "Mon 7:15 PM",
+   "t": "Monday Night Football: Patriots at Chiefs"
+  }
+ ],
+ "number": {
+  "n": "415-5",
+  "s": "The House vote to override the president's veto of the Epstein files law, with near-unanimous support from both parties."
+ },
+ "learn": {
+  "term": "OAuth token theft",
+  "text": "An OAuth token is a digital pass that lets an app act for you without your password. If an attacker steals one, like the GitHub CLI token in the 1Password breach, they can skip passwords and multi-factor checks entirely. Defenders limit token scopes, make them expire fast and watch for tokens used from new places."
+ },
+ "focus": {
+  "title": "AI-driven hacking wave hits the US government",
+  "text": "The Justice Department confirmed a breach tied to NemesIIS, a Microsoft IIS flaw that attackers are exploiting with self-spreading, AI-assisted malware. It joins this week's 1Password, FreshBooks and Polish energy attacks in what the BBC calls an unprecedented surge. Learn how IIS logs and web shells look, because finding them fast is a skill every SOC is hiring for.",
+  "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"
+ },
+ "plan": [
+  {
+   "time": "7:00",
+   "title": "Morning news",
+   "detail": "The BBC on Congress defying the Epstein veto and the day's world news.",
+   "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ptxqvn.mp3",
+   "epTitle": "Intelligence failures not to blame for Bondi Beach shootings",
+   "show": "Global News Podcast",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f1/4f/d1/f14fd1cf-7b5c-0bb7-683d-325c83bb089e/mza_17540730169954302156.jpg/600x600bb.jpg"
+  },
+  {
+   "time": "7:35",
+   "title": "5-minute cyber briefing",
+   "detail": "SANS Stormcast covers MCP scanning, a PHP update and the exploited Barracuda flaw.",
+   "audio": "https://traffic.libsyn.com/securitypodcast/10224.mp3",
+   "epTitle": "MCP Scans and AI-Named SSH Logins; PHP Security Update; Exploited Barracuda ESG Flaw (Dec 18 2026)",
+   "show": "SANS Internet Stormcenter Daily Cyber Security Podcast (Stormcast)",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d4/9c/81/d49c8165-a577-c73c-2bd9-4639ae957f61/mza_487580744484205315.jpg/600x600bb.jpg"
+  },
+  {
+   "time": "8:30",
+   "title": "Commute: the Nvidia story",
+   "detail": "How Nvidia's slide dragged on the market, today's biggest business theme.",
+   "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP1310027592.mp3",
+   "epTitle": "Mark Zandi: The Fed Is Playing With Fire In 2027",
+   "show": "Prof G Markets",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/7a/23/3b/7a233bad-e655-5d9a-e9a4-532b2ad03f2f/mza_14391801209796191046.jpg/600x600bb.jpg"
+  },
+  {
+   "time": "12:30",
+   "title": "Lunch read",
+   "detail": "The BBC explains why cyberattacks have exploded in the last two months.",
+   "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o"
+  },
+  {
+   "time": "17:30",
+   "title": "Cyber wrap",
+   "detail": "CyberWire on AI-powered hackers hitting the Justice Department.",
+   "audio": "https://pdst.fm/e/pdrl.fm/85df76/traffic.megaphone.fm/CYBW9851653617.mp3",
+   "epTitle": "An open door in Washington.",
+   "show": "CyberWire Daily",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/1d/66/6e/1d666ea1-3a60-2f08-5f33-289a9fd2c615/mza_12772964251805831040.jpeg/600x600bb.jpg"
+  },
+  {
+   "time": "20:30",
+   "title": "Think like an investor",
+   "detail": "Todd Combs on 15 years with Buffett, backing Anthropic and rebuilding US industry.",
+   "audio": "https://traffic.megaphone.fm/CLS2951061670.mp3",
+   "epTitle": "Todd Combs on Learning From Buffett, Backing Anthropic, and Rebuilding What America Outsourced",
+   "show": "Invest Like the Best with Patrick O'Shaughnessy",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/61/ae/be/61aebe7a-06e8-7390-3ae5-f2fc5889e36c/mza_10827489189939068066.jpg/600x600bb.jpg"
+  }
+ ],
+ "skill": {
+  "title": "Triage this week's KEV additions",
+  "text": "Open CISA's alert, list the 10 new CVEs, and for each write the vendor, product, whether it faces the internet and a patch deadline. Then rank them as if you ran a small company with Mitel phones and a SonicWall VPN. 20 minutes.",
+  "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
+ },
+ "quiz": [
+  {
+   "q": "How did the attacker get into 1Password?",
+   "options": [
+    "A phishing text to customers",
+    "A fake job interview that stole a developer's token",
+    "A zero-day in its browser extension"
+   ],
+   "a": 1,
+   "why": "The attacker stole a developer's GitHub CLI OAuth token through a fake job interview."
+  },
+  {
+   "q": "Which team ended Indiana's College Football Playoff run?",
+   "options": [
+    "Georgia",
+    "Texas Tech",
+    "BYU"
+   ],
+   "a": 2,
+   "why": "BYU beat Indiana 31-21 and now faces Georgia."
+  },
+  {
+   "q": "Which company did Commerce add to the blacklist over Nvidia chips?",
+   "options": [
+    "A Megaspeed unit",
+    "CoreWeave",
+    "Micron"
+   ],
+   "a": 0,
+   "why": "An Indonesian unit of Singapore's Megaspeed was among dozens of firms blacklisted."
+  }
+ ]
+}
