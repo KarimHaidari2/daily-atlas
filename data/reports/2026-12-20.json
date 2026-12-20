@@ -1,0 +1,379 @@
+{
+ "date": "2026-12-20",
+ "dateLabel": "Sun, Dec 20",
+ "version": 2,
+ "readMin": 10,
+ "intro": "Good morning. Today: Congress wrapped its session overnight as the Senate sank the $1.15 trillion defense bill and passed a landmark college sports bill, while the fight over the Epstein files splits Republicans. A wave of cyberattacks hit Australia's Home Affairs Department, the US suspects Russia in a deadly Serbian factory blast, and Miami stunned Texas Tech in double overtime to reach the College Football Playoff quarterfinals.",
+ "top": [
+  {
+   "cat": "us",
+   "t": "Senate ends its session: defense bill fails, college sports bill passes",
+   "sources": 2,
+   "what": "In votes that ran into early Sunday, the Senate voted 56-42 against advancing the $1.15 trillion defense policy bill (NDAA), likely killing it for this year. It passed the Protect College Sports Act 71-27, a bipartisan health package and a short-term renewal of FISA spy powers.",
+   "why": "The NDAA normally passes every year and sets military pay and policy, so its failure is rare. The college sports bill, now headed to President Trump, would set national rules for a fast-growing business.",
+   "next": "The defense bill must start over in the new Congress next year, and Trump decides whether to sign the college sports bill.",
+   "link": "https://thehill.com/homenews/senate/6293035-senate-ndaa-defense-bill-vote-fails/"
+  },
+  {
+   "cat": "us",
+   "t": "Epstein files split Republicans after veto override",
+   "sources": 3,
+   "what": "Congress overrode President Trump's veto of a second bill forcing the release of more Justice Department files on Jeffrey Epstein. On Saturday, First Lady Melania Trump demanded an apology from Rep. Thomas Massie after he suggested the files hold embarrassing information about her.",
+   "why": "Veto overrides need two-thirds of both chambers and are rare, so this is a clear break between Trump and many in his party.",
+   "next": "Watch how and when the Justice Department releases the new records.",
+   "link": "https://www.npr.org/2026/12/20/nx-s1-6085578/politics-chat-republicans-break-with-trump-on-the-epstein-files",
+   "sides": {
+    "aLabel": "Backers of release",
+    "a": "Lawmakers in both parties say the public deserves to see the files and that full transparency is overdue.",
+    "bLabel": "The White House",
+    "b": "Trump vetoed the bill and says the fight has not changed his influence in the GOP, while the First Lady pushed back on Massie and demanded an apology."
+   }
+  },
+  {
+   "cat": "cyber",
+   "t": "Cyberattack hits Australia's Home Affairs Department",
+   "sources": 3,
+   "what": "Australia's Home Affairs Department, plus retailers Aldi and Kmart, are among the latest victims of a string of cyberattacks across the country in recent weeks. Banks, retailers, health firms and government bodies have all been hit.",
+   "why": "When the department in charge of national security is itself breached, it shows how broad and fast this wave is.",
+   "next": "Australia is bracing for more attacks in the coming weeks.",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more"
+  },
+  {
+   "cat": "world",
+   "t": "US suspects Russia behind deadly Serbia factory blast",
+   "sources": 3,
+   "what": "US intelligence suspects Russia's military spy agency caused the Dec. 12 explosion at the Prva Iskra explosives plant near Belgrade, The New York Times reported. At least 16 people died and more than 1,700 were hurt.",
+   "why": "Serbia is a traditional Moscow ally, so a Russian link could shake its ties with Russia and fits a pattern of suspected sabotage in Europe.",
+   "next": "Watch for Belgrade's response as it seeks international help with the investigation.",
+   "link": "https://www.france24.com/en/europe/20261220-us-suspects-russia-was-behind-deadly-serbia-factory-explosion-nyt-reports"
+  },
+  {
+   "cat": "us",
+   "t": "JD Vance booed and heckled at Turning Point's AmericaFest",
+   "sources": 3,
+   "what": "Vice President JD Vance was booed and heckled while speaking at Turning Point USA's AmericaFest in Arizona. The same weekend, commentator Tucker Carlson said Trump and aide Stephen Miller had betrayed voters.",
+   "why": "The scene puts a spotlight on divisions on the right as Vance weighs a 2028 run.",
+   "next": "Watch whether the split shows up in early 2028 positioning and endorsements.",
+   "link": "https://www.politico.com/news/2026/12/19/jd-vance-booed-hecklers-turning-point-01222004"
+  }
+ ],
+ "world": [
+  {
+   "region": "Middle East",
+   "t": "Israel's new PM vows 'no surrender' as protests turn violent",
+   "s": "Thousands protested in Tel Aviv after calls from former PM Benjamin Netanyahu, and PM Gadi Eisenkot said his government would not give in. France's foreign minister visits Sunday to reset ties.",
+   "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "region": "Americas",
+   "t": "Ecuador searches for missing after El Niño rains",
+   "s": "Rescuers searched for survivors in a coastal town hit by heavy rains fueled by a strong El Niño. In Peru, a mudslide in the Andes killed at least 21 people.",
+   "link": "https://www.france24.com/en/video/20261220-ecuador-searches-for-the-missing-after-heavy-rains-turbocharged-by-el-ni%C3%B1o"
+  },
+  {
+   "region": "Europe",
+   "t": "73,000 rally across France under heavy policing",
+   "s": "France deployed 70,000 police and banned some demonstrations as unions and students protested the cost of living.",
+   "link": "https://www.france24.com/en/73-000-people-rallied-across-france-amid-heavy-police-presence"
+  },
+  {
+   "region": "Europe",
+   "t": "Ukraine charges man over Kyiv car bomb",
+   "s": "Ukraine's security service charged a 66-year-old Russian-born man with organizing a car bombing that killed a decorated commander, saying he acted on Russia's orders.",
+   "link": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander"
+  },
+  {
+   "region": "Asia",
+   "t": "Bangladesh deploys troops after protest deaths",
+   "s": "Eight people were killed in clashes involving supporters of ousted PM Sheikh Hasina ahead of her possible return from exile.",
+   "link": "https://www.france24.com/en/bangladesh-deploys-thousands-of-security-personnel-after-protest-deaths"
+  },
+  {
+   "region": "Asia-Pacific",
+   "t": "Japan approves big defense spending boost",
+   "s": "Japan's plan calls China its 'greatest strategic challenge,' and Beijing accused Tokyo of threatening regional peace.",
+   "link": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "region": "Africa",
+   "t": "Drone strike in Sudan kills 13 civilians",
+   "s": "A rights group blamed Sudan's army for a drone attack on a football field in a displacement camp in Nyala.",
+   "link": "https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says?traffic_source=rss"
+  }
+ ],
+ "market": "US stocks rose Friday for a third straight day: the S&P 500 gained 1.46% to 7,301, the Nasdaq 1.92% and the Dow 601 points, with cybersecurity stocks like CrowdStrike and Zscaler up over 5% on hacking news while Micron fell 6% on a weak outlook. Oil (WTI) settled near $81.50, up 4.5% for the week on Middle East tanker attacks, and bitcoin hovered around $45,000 after Japan raised rates.",
+ "business": [
+  {
+   "t": "Japan raises rates again, most hikes since 1989",
+   "s": "The Bank of Japan lifted borrowing costs for the third time this year to fight inflation, taking rates to their highest level since 1995.",
+   "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "t": "Block agrees to $964 million penalty over Cash App",
+   "s": "Prosecutors said Block failed to address money-laundering risks tied to Bitcoin transactions on Cash App despite knowing criminals used it.",
+   "link": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "t": "Lutnick faces calls to quit over Nvidia chip smuggling",
+   "s": "In a heated Senate hearing, the commerce secretary rejected blame for AI chip smuggling and called some claims 'fake news'; one Republican told him he was hurting the country.",
+   "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "t": "Crypto thefts hit a record of more than $9 billion",
+   "s": "A large share came from an unprecedented $6.3 billion heist on the Binance exchange, researchers say.",
+   "link": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "t": "BofA calls cybersecurity stocks a 'contra-AI trade'",
+   "s": "An analyst argues security demand holds whether AI spending speeds up or slows, because attackers also have capable models.",
+   "link": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4eb"
+  }
+ ],
+ "tech": [
+  {
+   "t": "OpenAI claims another Millennium Prize math problem",
+   "s": "OpenAI says it solved one of math's hardest open problems; if verified, it would be a major milestone for AI in research.",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+  },
+  {
+   "t": "Microsoft speeds up its post-quantum encryption shift",
+   "s": "Microsoft moved its target for hybrid quantum-safe cryptography to the end of 2027, two years earlier than its 2029 plan, Reuters reported.",
+   "link": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "t": "FAA whistleblower says AI tool confuses air traffic controllers",
+   "s": "A controller says the 'hasty integration' of an AI system called SMART has left colleagues 'confused and frustrated.'",
+   "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+  },
+  {
+   "t": "Debate over Anthropic limiting AI research access",
+   "s": "Critics ask whether Anthropic's new restrictions are about safety or hurting rivals; the company said it expects the approach to be unpopular.",
+   "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+  }
+ ],
+ "cyber": [
+  {
+   "t": "Eight Mitel MiCollab and MiVoice flaws exploited",
+   "s": "Mitel confirmed attackers are exploiting eight bugs, including critical command injection (CVE-2026-146888) and file upload (CVE-2026-146868) flaws; CISA added all eight to its KEV list with a Dec. 21 federal deadline.",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+   "action": "Update to MiCollab 10.3 HF1 or MiVB SVI R2.1.0.9-6 and check the AWC slides folder for unexpected .php or .sh files."
+  },
+  {
+   "t": "Acronis cPanel backup plugin flaws under attack",
+   "s": "CISA added two high-severity privilege escalation bugs in the Acronis Backup plugin for cPanel/WHM to its KEV catalog after limited targeted attacks.",
+   "link": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+   "action": "Hosting providers should update the plugin now and review servers for signs of root access."
+  },
+  {
+   "t": "Max-severity Cisco and Barracuda edge flaws exploited",
+   "s": "Bugs in edge devices from Cisco and Barracuda are now in CISA's KEV catalog and under active attack.",
+   "link": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
+   "action": "Patch or replace exposed edge devices quickly."
+  },
+  {
+   "t": "Fake 'fixes' in Codex and Claude Code GitHub issues spread malware",
+   "s": "Attackers reply to bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware.",
+   "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+   "action": "Never paste commands from issue comments; verify fixes against official releases."
+  },
+  {
+   "t": "Fake job interview led to 1Password breach",
+   "s": "A threat actor targeted a 1Password developer, stole a GitHub CLI OAuth token and used it to download data and push malicious code.",
+   "link": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
+   "action": "Scope and rotate developer tokens; treat unsolicited interview tasks as a threat."
+  },
+  {
+   "t": "Cyberattacks disrupt Polish energy giants",
+   "s": "Orlen and Tauron were hit by attacks that disrupted operations, including gas station sales, and may have exposed data.",
+   "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/"
+  }
+ ],
+ "science": [
+  {
+   "t": "NASA sends single photons between a plane and the ground",
+   "s": "In a first for US researchers, NASA passed individual particles of light between an aircraft and a ground station, a step toward secure quantum communications.",
+   "link": "https://www.nasa.gov/aeronautics/quantum-communications-first/"
+  },
+  {
+   "t": "Honeybee semen fights a deadly parasite",
+   "s": "UC Riverside researchers found a natural defense in male bees that could help protect colonies from a fungal parasite.",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm"
+  },
+  {
+   "t": "Forces near Japan helped tear Baja California from Mexico",
+   "s": "Simulations suggest two interacting subduction zones helped pull Baja away from mainland Mexico about 12 million years ago.",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261214215233.htm"
+  }
+ ],
+ "sports": [
+  {
+   "sport": "College football",
+   "t": "Miami 35, Texas Tech 33 (2OT)",
+   "s": "With a 3.3% win chance in the final minute, Miami rallied behind Darian Mensah and now faces Utah in a CFP quarterfinal.",
+   "link": "https://www.espn.com/college-football/story/_/id/50835070/mensah-miami-complete-comeback-stun-texas-tech-2ot"
+  },
+  {
+   "sport": "NFL",
+   "t": "Bills 34, Bears 28",
+   "s": "Josh Allen threw four TD passes as 12-2 Buffalo clinched the AFC East; Seattle also won 25-17 at Philadelphia.",
+   "link": "https://www.espn.com/nfl/story/_/id/50832416/bears-bills-josh-allen-caleb-williams"
+  },
+  {
+   "sport": "Premier League",
+   "t": "Liverpool 2, Tottenham 1",
+   "s": "Cody Gakpo scored twice to lift Liverpool back to third; Newcastle won 4-1 at Brentford.",
+   "link": "https://www.espn.com/soccer/story/_/id/50828949/liverpool-tottenham-premier-league-cody-gakpo"
+  },
+  {
+   "sport": "NBA",
+   "t": "NBA strips Bucks of two first-round picks",
+   "s": "The league fined Milwaukee $15 million and suspended its GM for salary cap circumvention in the Gary Trent Jr. deal.",
+   "link": "https://www.espn.com/nba/story/_/id/50832236/the-bucks-gary-trent-jr-cap-circumvention-faq"
+  },
+  {
+   "sport": "Women's college basketball",
+   "t": "No. 4 USC 86, No. 5 Notre Dame 75",
+   "s": "Notre Dame suffered its first loss of the season despite a big game from Hannah Hidalgo.",
+   "link": "https://www.espn.com/womens-college-basketball/story/_/id/50836666/notre-dame-loses-usc-hannah-hidalgo-heroics"
+  },
+  {
+   "sport": "Boxing",
+   "t": "Cacace beats Ball to keep world title",
+   "s": "Anthony Cacace retained his WBA super-featherweight title on points in Belfast and wants O'Shaquie Foster next.",
+   "link": "https://www.bbc.co.uk/sport/boxing/articles/cme393g545n1o?at_medium=RSS&at_campaign=rss"
+  }
+ ],
+ "calendar": [
+  {
+   "when": "Sun 10:30 AM",
+   "t": "Premier League: Manchester United at Arsenal"
+  },
+  {
+   "when": "Sun 12:00 PM",
+   "t": "NFL: Ravens at Steelers, Dolphins at Packers and six more early games"
+  },
+  {
+   "when": "Sun 7:00 PM",
+   "t": "NBA: Warriors at Bucks, Milwaukee's first game since its penalty"
+  },
+  {
+   "when": "Sun 7:20 PM",
+   "t": "NFL Sunday night: Lions at Vikings"
+  },
+  {
+   "when": "Mon 7:15 PM",
+   "t": "NFL Monday night: Patriots at Chiefs"
+  },
+  {
+   "when": "Wed AM",
+   "t": "US data: November PCE inflation, final Q3 GDP (expected 4.3%), durable goods, new home sales"
+  },
+  {
+   "when": "Thu-Fri",
+   "t": "US markets close early Christmas Eve and are closed Christmas Day"
+  }
+ ],
+ "number": {
+  "n": "$9 billion+",
+  "s": "Crypto stolen this year hit a record above $9 billion, with $6.3 billion from a single Binance heist."
+ },
+ "learn": {
+  "term": "KEV catalog",
+  "text": "CISA's Known Exploited Vulnerabilities catalog lists security bugs that attackers are already using in the real world. US federal agencies must patch them by a set deadline, and many companies use the list to decide what to fix first. This week it added eight Mitel flaws and two Acronis flaws."
+ },
+ "focus": {
+  "title": "Patch what attackers already use: the Mitel flaws",
+  "text": "Eight Mitel MiCollab and MiVoice bugs are being exploited, with attackers planting web shells to steal domain credentials, and federal agencies must patch by Dec. 21. Read the advisory summary, note how attackers chained command injection with file uploads, and practice turning a KEV entry into a short patch-and-hunt plan.",
+  "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+ },
+ "plan": [
+  {
+   "time": "7:00",
+   "title": "Morning world news",
+   "detail": "BBC Global News Podcast for the big picture abroad.",
+   "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ptxqvn.mp3",
+   "epTitle": "Intelligence failures not to blame for Bondi Beach shootings",
+   "show": "Global News Podcast",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f1/4f/d1/f14fd1cf-7b5c-0bb7-683d-325c83bb089e/mza_17540730169954302156.jpg/600x600bb.jpg"
+  },
+  {
+   "time": "7:30",
+   "title": "Cyber briefing",
+   "detail": "SANS Stormcast: a short daily look at new threats, including an exploited Barracuda flaw.",
+   "audio": "https://traffic.libsyn.com/securitypodcast/10224.mp3",
+   "epTitle": "MCP Scans and AI-Named SSH Logins; PHP Security Update; Exploited Barracuda ESG Flaw (Dec 18 2026)",
+   "show": "SANS Internet Stormcenter Daily Cyber Security Podcast (Stormcast)",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d4/9c/81/d49c8165-a577-c73c-2bd9-4639ae957f61/mza_487580744484205315.jpg/600x600bb.jpg"
+  },
+  {
+   "time": "8:15",
+   "title": "Commute",
+   "detail": "Up First covers the Epstein veto fight and Lutnick on Capitol Hill, today's top US theme.",
+   "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/dde2a839-7b61-4a59-b947-b8b05ccc7d2c/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=dde2a839-7b61-4a59-b947-b8b05ccc7d2c&feed=HMwRVgVt&t=podcast&e=nx-s1-6082276&p=510318&d=764&size=12233709",
+   "epTitle": "Lutnick Testifies On Capitol Hill, Trump Vetoes Epstein Bill, SCOTUS E. Jean Carroll",
+   "show": "Up First from NPR",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/0e/35/25/0e352569-e694-81d9-ea55-5f935981c15a/mza_1788275989855583986.png/600x600bb.jpg"
+  },
+  {
+   "time": "12:30",
+   "title": "Lunch read",
+   "detail": "BBC explainer: why cyberattacks have exploded in the last two months.",
+   "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "time": "6:30",
+   "title": "Evening: think like an investor",
+   "detail": "Todd Combs on learning from Buffett and backing AI companies.",
+   "audio": "https://traffic.megaphone.fm/CLS2951061670.mp3",
+   "epTitle": "Todd Combs on Learning From Buffett, Backing Anthropic, and Rebuilding What America Outsourced",
+   "show": "Invest Like the Best with Patrick O'Shaughnessy",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/61/ae/be/61aebe7a-06e8-7390-3ae5-f2fc5889e36c/mza_10827489189939068066.jpg/600x600bb.jpg"
+  },
+  {
+   "time": "9:00",
+   "title": "Night: 2027 outlook",
+   "detail": "Goldman economists on where stocks and the economy may head next year.",
+   "audio": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/de3959e2-dacd-4f20-8a58-b524002a39d6/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
+   "epTitle": "Goldman's Hatzius and Snider on What Stocks and the Economy Will Do in 2027",
+   "show": "Odd Lots",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f3/99/6a/f3996a52-e4a4-bf0d-b7d6-e376c4058568/mza_15550359494736224565.jpg/600x600bb.jpg"
+  }
+ ],
+ "skill": {
+  "title": "Spot a ClickFix attack",
+  "text": "Read about the SUOMIRAT backdoor spread by ClickFix lures. In 20 minutes, list each step of the attack, map two steps to MITRE ATT&CK techniques, and write one simple detection idea, such as PowerShell launched from the Windows Run dialog by a browser user.",
+  "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html"
+ },
+ "quiz": [
+  {
+   "q": "What was the Senate vote on advancing the $1.15 trillion defense bill?",
+   "options": [
+    "71-27 in favor",
+    "56-42 against",
+    "50-50 tie"
+   ],
+   "a": 1,
+   "why": "The procedural vote failed 56-42, likely killing the NDAA for this year."
+  },
+  {
+   "q": "Which country does US intelligence suspect in the Serbian factory explosion?",
+   "options": [
+    "Russia",
+    "China",
+    "Iran"
+   ],
+   "a": 0,
+   "why": "The New York Times reported US intelligence suspects Russia's military spy agency."
+  },
+  {
+   "q": "How many exploited Mitel flaws did CISA add to its KEV catalog?",
+   "options": [
+    "Two",
+    "Five",
+    "Eight"
+   ],
+   "a": 2,
+   "why": "All eight exploited MiCollab and MiVoice flaws were added, with a Dec. 21 deadline."
+  }
+ ]
+}
