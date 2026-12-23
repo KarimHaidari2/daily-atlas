@@ -1,0 +1,391 @@
+{
+ "date": "2026-12-23",
+ "dateLabel": "Wed, Dec 23",
+ "version": 2,
+ "readMin": 11,
+ "intro": "Good morning. Today: Russian strikes killed at least 10 people in Ukraine hours before a Christmas ceasefire, and a plan to sell the Red Cross headquarters to Trump's library foundation drew backlash. Trump told Israel's new prime minister there is no immediate plan to strike Iran, Trump warned a chip-export bill could spark a trade war, Clint Eastwood died at 96, and Washington won the Independence Bowl 41-23.",
+ "top": [
+  {
+   "cat": "world",
+   "t": "Russian strikes kill at least 10 in Ukraine before Christmas truce",
+   "sources": 4,
+   "what": "Russia hit Ukraine with missiles and drones overnight, killing at least 10 people, including a mother and her two daughters in Zaporizhzhia. A long attack on Kyiv cut power to thousands.",
+   "why": "The strikes came hours before the first of three planned holiday ceasefires between Moscow and Kyiv. Heavy attacks right before a pause raise doubts about how well the truce will hold.",
+   "next": "Watch whether the ceasefires actually stop the fighting over the holidays, or break down within days.",
+   "link": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
+  },
+  {
+   "cat": "us",
+   "t": "Plan to sell Red Cross HQ to Trump's library foundation sparks backlash",
+   "sources": 4,
+   "what": "The General Services Administration agreed to sell the historic Red Cross headquarters complex near the White House to the Trump Library Foundation for $25 million. Trump confirmed the deal.",
+   "why": "Critics say the price is a fraction of the site's value and question selling public property to a foundation tied to the sitting president. It is part of a wider push to remake parts of Washington.",
+   "next": "Democrats, who take control of Congress next year, are weighing ways to block or review the sale.",
+   "link": "https://www.npr.org/2026/12/23/nx-s1-6088918/groups-raise-concerns-about-trumps-plan-to-sell-red-cross-building-to-his-foundation",
+   "sides": {
+    "aLabel": "Administration",
+    "a": "The administration says the sale followed the law and is a cost-saving move that takes an underused property off the government's books.",
+    "bLabel": "Critics",
+    "b": "Critics say $25 million undervalues the site and that selling it to the president's own foundation is a conflict of interest."
+   }
+  },
+  {
+   "cat": "world",
+   "t": "Trump and Israel's new PM Eisenkot: no immediate plan to hit Iran",
+   "sources": 3,
+   "what": "Trump met new Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago for their first summit. Trump said the US and Israel are not planning new military action against Iran right now, and the US backed Israel on Hamas.",
+   "why": "Former leader Benjamin Netanyahu had called for renewed strikes on Iran, so this signals a new, more cautious approach. Eisenkot is also trying to rebuild Israel's support among Americans, which has fallen sharply.",
+   "next": "Watch Gaza, where Israeli strikes killed at least seven people after the meeting, and whether talk of restraint on Iran lasts.",
+   "link": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot",
+   "sides": {
+    "aLabel": "Favor restraint",
+    "a": "Supporters of the new approach say pausing strikes lowers the risk of a wider war and gives diplomacy room.",
+    "bLabel": "Favor pressure",
+    "b": "Hawks, including Netanyahu, argue Iran should be hit again before it can rebuild its military and nuclear programs."
+   }
+  },
+  {
+   "cat": "business",
+   "t": "Trump warns chip-export bill could spark a 'large-scale trade war'",
+   "sources": 2,
+   "what": "Congress passed a package of bills that sharply limits exports of advanced AI chips to China, with unanimous support. Trump warned the bills could trigger a large-scale trade war and has not said if he will sign them.",
+   "why": "Chips are central to the US-China tech race and to Nvidia's sales. Congress calls it the strongest export-control package ever, while China calls it coercion, which puts the brittle trade truce at risk.",
+   "next": "Watch whether Trump signs, vetoes or delays the bills, and how Beijing responds.",
+   "link": "https://thehill.com/homenews/administration/6298447-trump-chip-export-bill-china/",
+   "sides": {
+    "aLabel": "Bill backers",
+    "a": "Lawmakers in both parties say tight limits are needed to slow China's military and AI progress.",
+    "bLabel": "Skeptics",
+    "b": "The White House and some experts warn the rules could start a trade war, hurt US chipmakers, and be hard to enforce anyway."
+   }
+  },
+  {
+   "cat": "us",
+   "t": "Clint Eastwood dies at 96",
+   "sources": 4,
+   "what": "Clint Eastwood, the Oscar-winning actor and director known for tough cowboy and cop roles, has died at 96. Stars including Arnold Schwarzenegger paid tribute.",
+   "why": "Eastwood shaped Hollywood for about 70 years, both in front of and behind the camera. He also served two years as mayor of Carmel, California, in the 1980s.",
+   "next": "Expect tributes and retrospectives of his films over the holidays.",
+   "link": "https://www.dw.com/en/clint-eastwood-oscar-winning-director-and-actor-dies-at-96/a-80283027?maca=en-rss-en-world-4025-rdf"
+  }
+ ],
+ "world": [
+  {
+   "region": "Middle East",
+   "t": "Hezbollah supporters block roads across Beirut",
+   "s": "Supporters of the armed group stepped up protests against Lebanon's government, which is trying to disarm it. It is the worst clash between Hezbollah and the state in almost two decades.",
+   "link": "https://www.france24.com/en/middle-east/20261223-hezbollah-supporters-block-roads-in-escalated-anti-government-protests-in-beirut"
+  },
+  {
+   "region": "Middle East",
+   "t": "Ship attacks in Hormuz hit a weekly record",
+   "s": "Thirteen vessels, mostly oil tankers, were reportedly struck in the Strait of Hormuz and northern Gulf between Dec 14 and 20. The strait is a key route for the world's oil.",
+   "link": "https://www.bbc.co.uk/news/articles/cmn002vzxyg9o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "region": "Africa",
+   "t": "Kenya declares itself free of Ebola",
+   "s": "Kenya passed 42 days with no new cases. The outbreak had nine cases and two deaths, all linked to the first infection.",
+   "link": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "region": "Africa",
+   "t": "Nigeria shuts border crossings after Niger expels Arab migrants",
+   "s": "Nigeria closed crossings after an influx of people expelled from Niger. It is in talks with Chad about relocating nearly 13,000 of them.",
+   "link": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "region": "Americas",
+   "t": "El Nino floods kill 19 in Ecuador and trap miners in Bolivia",
+   "s": "A flash flood killed 19 people, including five children, in Ecuador's San Vicente. In Bolivia, dozens of miners are trapped at a gold mine after floods blocked its entrance.",
+   "link": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "region": "Europe",
+   "t": "Spain boycotts Eurovision 2027 over Israel",
+   "s": "Spain's state broadcaster said it will skip next year's contest to protest Israel's participation. It is the second year in a row Spain has pulled out.",
+   "link": "https://www.theguardian.com/tv-and-radio/2026/dec/23/spain-boycotts-2027-eurovision-song-contest-over-israel-participation"
+  },
+  {
+   "region": "Asia",
+   "t": "Jailed Hong Kong publisher Jimmy Lai reportedly in hospital",
+   "s": "Campaigners say they fear for the life of Lai, who is serving a 20-year sentence under Beijing's national security law. UK politicians are urging action.",
+   "link": "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital"
+  }
+ ],
+ "market": "The S&P 500's winning streak was snapped Tuesday as chip stocks fell on worries about new US limits on chip sales to China. Bitcoin briefly topped $49,000 after a quantum-security review before pulling back toward $45,000, with December bitcoin ETF outflows near $2 billion as investors wait for US inflation data.",
+ "business": [
+  {
+   "t": "SpaceX reportedly buying $250 billion of Nvidia chips",
+   "s": "The reported order would move a big chunk of Nvidia's revenue to a US buyer as chip exports to Asia face new limits. Wall Street is waiting for details before cheering.",
+   "link": "https://www.marketwatch.com/story/elon-musks-spacex-is-reportedly-buying-250-billion-of-nvidia-chips-wall-street-isnt-celebrating-yet-72a75639?mod=mw_rss_topstories"
+  },
+  {
+   "t": "AI power demand outruns supply 2-to-1 at the biggest US grid",
+   "s": "PJM Interconnection's capacity auction for 2029-2030 came in 16.3 gigawatts below target. Power is becoming a key limit on AI growth.",
+   "link": "https://www.marketwatch.com/story/largest-u-s-grid-operator-misses-power-target-again-as-ai-demand-outpaces-new-supply-2-to-1-e491d5d5?mod=mw_rss_topstories"
+  },
+  {
+   "t": "Moderna leads the S&P 500 in 2026",
+   "s": "Moderna's stock is up about 745% this year on hopes for its personalized cancer vaccine. US regulators are expected to decide on it by June.",
+   "link": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories"
+  },
+  {
+   "t": "Bitcoin jumps then fades on quantum-security review",
+   "s": "Bitcoin topped $49,000 after Anthropic published an AI-assisted review of a plan to add quantum-resistant backup signatures to wallets, then gave back gains.",
+   "link": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "t": "SoftBank's Son defends $200 billion OpenAI bet",
+   "s": "Masayoshi Son says AI plus robotics could make up 40% of world GDP by 2040 and rejects comparisons to the dot-com bubble.",
+   "link": "https://www.marketwatch.com/story/softbanks-200-billion-openai-bet-why-masayoshi-son-isnt-worried-about-a-dot-com-repeat-21b2e73a?mod=mw_rss_topstories"
+  }
+ ],
+ "tech": [
+  {
+   "t": "FTC sues Roblox over child safety claims",
+   "s": "The FTC says Roblox misled parents about child safety and put revenue first. It is one of the biggest federal actions against a kids' gaming platform.",
+   "link": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/"
+  },
+  {
+   "t": "Grammarly settles authors' lawsuit over AI 'expert review'",
+   "s": "Parent company Superhuman will pay $3 million to $3.5 million over a feature that used real writers' names without permission.",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"
+  },
+  {
+   "t": "Kids online safety bill stalls again in Congress",
+   "s": "Lawmakers ended the year without passing kids online safety rules, frustrating parents and advocates.",
+   "link": "https://thehill.com/policy/technology/6298383-kosa-legislation-stalls-again/"
+  },
+  {
+   "t": "Meta and Google AI agents go head to head on smart glasses",
+   "s": "Both companies' latest glasses now run their AI agents, and a Wired test found mixed results.",
+   "link": "https://www.wired.com/story/meta-and-google-ai-agents-smart-glasses-face-off/"
+  }
+ ],
+ "cyber": [
+  {
+   "t": "ServiceNow AI Platform zero-day exploited; CISA urges patching",
+   "s": "A sandbox escape flaw (CVE-2026-138442) can let remote, unauthenticated attackers run code on affected instances, and it was exploited before a fix.",
+   "link": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
+   "action": "Patch self-hosted ServiceNow now and review instance logs for unusual script activity."
+  },
+  {
+   "t": "Sompo vendor breach may expose 27.57 million records",
+   "s": "Hackers breached i-entry, a customer survey system run by third-party provider Scala Communications for Japan's Sompo insurance.",
+   "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+   "action": "List which vendors hold your customer data and check their breach notice terms."
+  },
+  {
+   "t": "Scylla attacker got back in with credentials already deleted from Jenkins",
+   "s": "The intruder used stolen credentials ScyllaDB had removed from its build server but had not fully revoked.",
+   "link": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+   "action": "After a breach, rotate and revoke every secret, not just delete it from the server."
+  },
+  {
+   "t": "Ivanti breach hackers created their own app secrets in Microsoft tenants",
+   "s": "Using credentials stolen from Ivanti's cloud service desk, attackers added new secrets to other apps in customers' Microsoft environments to keep access.",
+   "link": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+   "action": "Audit Entra ID app registrations for recently added secrets or certificates."
+  },
+  {
+   "t": "DarkSword exploit chain on news sites targets iPhones",
+   "s": "Nine news sites in countries including the UAE, Turkey and Nigeria served exploit chains that steal iPhone passwords, messages and crypto wallets.",
+   "link": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+   "action": "Keep iOS fully updated and consider Lockdown Mode for high-risk users."
+  },
+  {
+   "t": "Alleged ShinyHunters members and BreachForums founders indicted",
+   "s": "Two French nationals will face trial over alleged roles in ShinyHunters extortion and running the BreachForums marketplace.",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted"
+  }
+ ],
+ "science": [
+  {
+   "t": "SpaceX recovers both Starship stages for the first time",
+   "s": "SpaceX caught Starship Flight 16's upper stage as well as its booster, the first time both stages of an orbital rocket were recovered.",
+   "link": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/"
+  },
+  {
+   "t": "Mistletoe sets record for biggest sequenced genome",
+   "s": "European mistletoe has the largest genome of any organism ever sequenced and assembled in order.",
+   "link": "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "t": "NASA readies Artemis III rocket for tanking test",
+   "s": "NASA is rolling its SLS rocket to Launch Pad 39B for a fueling test, a step toward the next Artemis Moon mission.",
+   "link": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/"
+  }
+ ],
+ "sports": [
+  {
+   "sport": "College football",
+   "t": "No. 19 Washington beats Arizona State 41-23 in Independence Bowl",
+   "s": "Demond Williams Jr. threw for 275 yards and a touchdown and ran for another score.",
+   "link": "https://www.espn.com/ncf/recap?gameId=401874411"
+  },
+  {
+   "sport": "NBA",
+   "t": "Pistons win at Thunder 127-117; Mavericks top Warriors 128-118",
+   "s": "Duncan Robinson scored 22 for Detroit despite 31 from Shai Gilgeous-Alexander, and Cooper Flagg had 29 for Dallas.",
+   "link": "https://www.espn.com/nba/game/_/gameId/401910170/pistons-thunder"
+  },
+  {
+   "sport": "NBA",
+   "t": "NBA owners approve Las Vegas expansion team",
+   "s": "The board of governors voted unanimously to award a Las Vegas team to Nancy Walton Laurie and Bill Laurie; separately, the Bucks fired GM Jon Horst.",
+   "link": "https://www.espn.com/nba/story/_/id/50862104/nba-owners-unanimously-approve-las-vegas-expansion-team"
+  },
+  {
+   "sport": "NHL",
+   "t": "Gauthier scores 30th and 31st as Ducks beat Golden Knights 3-1",
+   "s": "Elsewhere the Kings routed the Wild 9-3, and the Sharks beat the Kraken 5-2 as Macklin Celebrini stretched his scoring streak to 13 games.",
+   "link": "https://www.espn.com/nhl/recap?gameId=401892993"
+  },
+  {
+   "sport": "Premier League",
+   "t": "League leaders Arsenal give Hincapie a new long-term deal",
+   "s": "Arsenal sit top of the Premier League at Christmas ahead of the Boxing Day fixtures.",
+   "link": "https://www.espn.com/soccer/story/_/id/50865819/piero-hincapie-arsenal-contract"
+  },
+  {
+   "sport": "UFC",
+   "t": "Dana White buys online crypto casino and sportsbook",
+   "s": "The UFC chief announced he bought Goated.com, an international crypto casino and sportsbook.",
+   "link": "https://www.espn.com/mma/story/_/id/50853372/ufc-ceo-dana-white-announces-purchased-online-casino"
+  }
+ ],
+ "calendar": [
+  {
+   "when": "Wed 1:00 PM",
+   "t": "College bowls: New Orleans Bowl (Louisiana vs Jacksonville State), then Armed Forces Bowl 4:30 PM, Poinsettia Bowl 6:30 PM, Frisco Bowl 8:00 PM"
+  },
+  {
+   "when": "Wed 6:00 PM",
+   "t": "Full NBA slate of 15 games, including Rockets at 76ers and Nuggets at Lakers (9:00 PM)"
+  },
+  {
+   "when": "Thu 12:00 PM",
+   "t": "US stock markets close early for Christmas Eve; closed Friday"
+  },
+  {
+   "when": "Thu 7:15 PM",
+   "t": "NFL: Texans at Eagles on Christmas Eve"
+  },
+  {
+   "when": "Fri 11:00 AM",
+   "t": "NBA Christmas: Spurs at Knicks, Heat at Celtics, 76ers at Lakers, Thunder at Timberwolves, Nuggets at Warriors"
+  },
+  {
+   "when": "Fri 12:00 PM",
+   "t": "NFL Christmas: Packers at Bears, then Bills at Broncos 3:30 PM and Rams at Seahawks 7:15 PM"
+  },
+  {
+   "when": "Sat 11:30 AM",
+   "t": "Premier League Boxing Day: Liverpool at Hull City; Man City at Newcastle at 2:00 PM"
+  }
+ ],
+ "number": {
+  "n": "745%",
+  "s": "That is roughly how much Moderna's stock has gained in 2026, making it the S&P 500's best performer this year."
+ },
+ "learn": {
+  "term": "Post-quantum cryptography",
+  "text": "Post-quantum cryptography means encryption and signatures built to resist future quantum computers, which could break today's common math like RSA and elliptic curves. A 'hybrid' setup, like the one WhatsApp is rolling out, uses an old and a new algorithm together so you stay safe if either one fails. That is why bitcoin, Ethereum, banks and US lawmakers are all talking about it this week."
+ },
+ "focus": {
+  "title": "Deleting a secret is not revoking it",
+  "text": "ScyllaDB's attacker got back in using credentials the company had already deleted from its Jenkins server, because the keys themselves still worked. In the Ivanti case, attackers made their own new app secrets to keep access. Practice the rule: after any breach, rotate every key, revoke old tokens and hunt for new ones attackers may have planted.",
+  "link": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html"
+ },
+ "plan": [
+  {
+   "time": "7:00",
+   "title": "Morning news",
+   "detail": "NPR's Up First: the top US and world stories in about 15 minutes.",
+   "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/4c0a3405-6b6e-4973-b6f5-d5a7b761cf3a/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=4c0a3405-6b6e-4973-b6f5-d5a7b761cf3a&feed=HMwRVgVt&t=podcast&e=nx-s1-6087669&p=510318&d=861&size=13792698",
+   "epTitle": "Trump Lame-Duck President, Senate Wraps Up The Year, Violent Protests In Israel",
+   "show": "Up First from NPR",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/0e/35/25/0e352569-e694-81d9-ea55-5f935981c15a/mza_1788275989855583986.png/600x600bb.jpg"
+  },
+  {
+   "time": "7:30",
+   "title": "Cyber briefing",
+   "detail": "CyberWire Daily on the chip export fight and the latest breaches.",
+   "audio": "https://pdst.fm/e/pdrl.fm/85df76/traffic.megaphone.fm/CYBW7574171470.mp3",
+   "epTitle": "The chips are down for Nvidia.",
+   "show": "CyberWire Daily",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/1d/66/6e/1d666ea1-3a60-2f08-5f33-289a9fd2c615/mza_12772964251805831040.jpeg/600x600bb.jpg"
+  },
+  {
+   "time": "8:15",
+   "title": "Commute: markets and chips",
+   "detail": "Prof G Markets on a choppy stock market as the chip war heats up.",
+   "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8101113780.mp3",
+   "epTitle": "The Stock Market’s Wild Ride To Nowhere",
+   "show": "Prof G Markets",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/7a/23/3b/7a233bad-e655-5d9a-e9a4-532b2ad03f2f/mza_14391801209796191046.jpg/600x600bb.jpg"
+  },
+  {
+   "time": "12:30",
+   "title": "Lunch read",
+   "detail": "Wired on how 2026 turned all-out cyber conflict into a present reality.",
+   "link": "https://www.wired.com/story/expired-tired-wired-clockwork-orange-internet/"
+  },
+  {
+   "time": "18:30",
+   "title": "Evening: how investors see it",
+   "detail": "All-In on Nvidia, the China relationship and the market rally.",
+   "audio": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/ALLIN-E301_Ch.mp3?dest-id=1928300",
+   "epTitle": "Lutnick Testifies, Market Rallies, RSI Potential, Buffett's Leaked Will",
+   "show": "All-In with Chamath, Jason, Sacks & Friedberg",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts124/v4/c7/d2/92/c7d292ea-44b3-47ff-2f5e-74fa5b23db6c/mza_7005270671777648882.png/600x600bb.jpg"
+  },
+  {
+   "time": "21:30",
+   "title": "Wind down",
+   "detail": "Darknet Diaries holiday special: someone is still inside the servers.",
+   "audio": "https://www.podtrac.com/pts/redirect.mp3/dovetail.prxu.org/7057/c7eef31c-f204-4e77-9dda-b16e7208f6f5/darknet-diaries-ep184-noirnet-2.mp3",
+   "epTitle": "NoirNet 2",
+   "show": "Darknet Diaries",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/3a/80/a7/3a80a7db-5620-f77b-9935-016e61cc2fbc/mza_9399859904175514567.jpg/600x600bb.jpg"
+  }
+ ],
+ "skill": {
+  "title": "Hunt for planted cloud app secrets",
+  "text": "In a free Microsoft Entra ID test tenant (or a lab), create two app registrations and add a client secret to one. Then use the portal audit logs or Microsoft Graph PowerShell (Get-MgApplication with PasswordCredentials) to list every app's secrets and their creation dates, and write a one-paragraph rule for flagging new secrets added outside change windows. This mirrors how the Ivanti attackers kept access.",
+  "link": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html"
+ },
+ "quiz": [
+  {
+   "q": "How did the Scylla attacker get back into Scylla Cloud?",
+   "options": [
+    "A new zero-day in Jenkins",
+    "Stolen credentials that had been deleted but still worked",
+    "A phishing email to an engineer"
+   ],
+   "a": 1,
+   "why": "ScyllaDB deleted the credentials from its Jenkins server, but the stolen copies still worked."
+  },
+  {
+   "q": "What price was set for selling the Red Cross headquarters to the Trump Library Foundation?",
+   "options": [
+    "$25 million",
+    "$111 million",
+    "$250 million"
+   ],
+   "a": 0,
+   "why": "The GSA deal is for $25 million, which critics call a fraction of the site's value."
+  },
+  {
+   "q": "Which team won the Independence Bowl?",
+   "options": [
+    "Arizona State",
+    "Washington",
+    "UCLA"
+   ],
+   "a": 1,
+   "why": "No. 19 Washington beat Arizona State 41-23."
+  }
+ ]
+}
