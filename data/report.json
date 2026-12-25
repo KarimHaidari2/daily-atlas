@@ -1,385 +1,380 @@
 {
- "date": "2026-12-24",
- "dateLabel": "Thu, Dec 24",
+ "date": "2026-12-25",
+ "dateLabel": "Fri, Dec 25",
  "version": 2,
  "readMin": 9,
- "intro": "Good morning. Today: a 48-hour Christmas ceasefire between Russia and Ukraine is holding so far, the US and China extended their trade truce by six months, and a winter storm is snarling holiday travel. Plus: Microsoft warns of an unpatched Windows SMB flaw, and the Texans visit the Eagles tonight on Christmas Eve.",
+ "intro": "Good morning. Today: the Russia-Ukraine Christmas truce is mostly holding, but the Kremlin won't extend it. Trump says he will sign a bill to curb China's access to top US chips, Microsoft warns of an unpatched Windows SMB flaw, and a Dutch court banned sales of Meta's smart glasses. Plus: the Texans beat the Eagles 17-13, and the NFL and NBA play all day on Christmas.",
  "top": [
   {
    "cat": "world",
-   "t": "Russia-Ukraine Christmas ceasefire begins",
-   "sources": 8,
-   "what": "A 48-hour truce between Russia and Ukraine took effect and runs through Friday, Dec 25. It started hours after Russian missile and drone attacks killed at least 20 people across Ukraine.",
-   "why": "It is the first of three planned holiday pauses, and both sides are watching to see if it can become something longer. Russia already claims Kyiv broke it with drone and artillery fire.",
-   "next": "Zelenskyy wants the pause stretched to two weeks; more 48-hour truces are planned for New Year and Orthodox Christmas.",
-   "link": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
-   "sides": {
-    "aLabel": "Supporters of the truce",
-    "a": "The Trump administration and Kyiv's European allies say the pause is a real step toward ending the war and should be extended into January.",
-    "bLabel": "Skeptics",
-    "b": "Critics note past holiday truces rarely held and that Russia struck Ukraine hard right before this one began."
-   }
-  },
-  {
-   "cat": "business",
-   "t": "US and China extend trade truce six months",
-   "sources": 3,
-   "what": "Washington and Beijing agreed to extend their trade truce by six months, freezing tariffs until July.",
-   "why": "It removes the threat of a new tariff hike between the two biggest economies, and Bitcoin and Asian stocks rose on the news.",
-   "next": "Watch whether Trump moves ahead with tighter US chip export limits, which Beijing has criticized.",
-   "link": "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july",
-   "sides": {
-    "aLabel": "Truce backers",
-    "a": "Supporters say the extension gives businesses certainty and time to negotiate a bigger deal.",
-    "bLabel": "China hawks",
-    "b": "Critics argue the US should keep pressure on Beijing, especially over advanced chips and technology."
-   }
+   "t": "Christmas truce holds, but Russia won't extend it",
+   "sources": 4,
+   "what": "The second of three short holiday ceasefires between Russia and Ukraine is largely holding. Both sides accuse each other of violations, and Russian attacks killed two people in Ukraine, but no major strikes were reported.",
+   "why": "Zelenskyy and European leaders want the pause stretched to two weeks, and the Kremlin is resisting. Whether it lasts is an early test of the US-brokered peace push.",
+   "next": "Watch whether fighting resumes at full strength once the holiday pauses end.",
+   "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo"
   },
   {
    "cat": "us",
-   "t": "Winter storm disrupts peak holiday travel",
+   "t": "Trump says he'll sign the China chip export bill",
    "sources": 3,
-   "what": "Snow, heavy rain and fierce winds swept across the US on Wednesday, the busiest day of the year at US airports. Thousands of flights were delayed as the storm reached the East Coast.",
-   "why": "Millions of travelers are affected, and dangerous conditions are expected through Christmas Day.",
-   "next": "Check your airline app before heading out; more delays are likely through Friday.",
-   "link": "https://www.france24.com/en/video/20261224-us-snowstorms-heavy-rain-and-fierce-winds-sweep-across-the-country-disrupting-holiday-travel"
+   "what": "Trump said he will sign bills passed by Congress that limit China's access to advanced US computing chips. He added that the 'details' of how the rules are enforced would be up to him.",
+   "why": "The law could reshape sales for Nvidia and other chipmakers. China warned of countermeasures, and the EU also criticized the move.",
+   "next": "Watch for the signing and for how much leeway the White House keeps in applying the rules.",
+   "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+   "sides": {
+    "aLabel": "Supporters",
+    "a": "Backers in Congress say keeping top chips away from China protects US security and its lead in AI.",
+    "bLabel": "Critics",
+    "b": "China, the EU and some industry voices say the curbs hurt trade and US companies' sales and could trigger retaliation."
+   }
   },
   {
-   "cat": "asia",
-   "t": "Suicide bomber kills 27 at Pakistan funeral",
+   "cat": "cyber",
+   "t": "Microsoft warns of unpatched Windows SMB flaw",
    "sources": 3,
-   "what": "A suicide bomber attacked mourners at a funeral in Pakistan's northwest Khyber Pakhtunkhwa province on Thursday, killing at least 27 and wounding dozens.",
-   "why": "It is one of the deadliest attacks in Pakistan in recent years, as security forces in the border province fight rising militant violence.",
-   "next": "Watch for a claim of responsibility and Pakistan's security response near the Afghan border.",
-   "link": "https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan"
+   "what": "Microsoft says Windows 11 and Windows Server have an unpatched flaw in SMB signing, the protection that stops file-sharing traffic from being tampered with. An attacker who can intercept a session signed with AES-GMAC could read, change or delete shared files without valid credentials.",
+   "why": "SMB runs file sharing in almost every Windows network. There is no patch yet, so defenders must rely on Microsoft's mitigations over the holidays.",
+   "next": "Expect a fix in a future Patch Tuesday; until then, apply Microsoft's mitigations.",
+   "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/"
+  },
+  {
+   "cat": "tech",
+   "t": "Dutch court bans sales of Meta smart glasses",
+   "sources": 4,
+   "what": "A court in the Netherlands banned the sale of Meta's smart glasses over privacy risks to the public. Meta said it will appeal, calling the ruling 'an incorrect assessment' of its products and privacy protections.",
+   "why": "It is one of the strongest legal moves yet against camera-equipped wearables. Other European regulators could follow.",
+   "next": "Meta's appeal will decide whether the ban sticks.",
+   "link": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns"
   },
   {
    "cat": "us",
-   "t": "GOP aides expect votes to block Red Cross HQ sale",
+   "t": "Trump won't rule out military action against Cuba",
    "sources": 2,
-   "what": "Senate Republican aides predict strong GOP support for Democratic efforts to block the sale of the American Red Cross headquarters in Washington to Trump's presidential library foundation. The General Services Administration agreed to the sale.",
-   "why": "It sets up a rare split between Trump and Senate Republicans, and library foundations do not have to disclose donors.",
-   "next": "Democrats plan to use their new oversight powers to press for details on the foundation.",
-   "link": "https://thehill.com/homenews/senate/6300600-gop-to-block-trump-red-cross-sale/",
+   "what": "Asked if toppling Cuba's government is a US goal, Trump said 'We'll see what happens' and warned Cuba's leaders that 'if they don't behave, they're not going to be around too long.' Reports say the Pentagon is weighing options.",
+   "why": "US-Cuba tensions are at a new high after sanctions and threats. China said it would 'firmly support' Cuba and urged the US to stop threats of force.",
+   "next": "Trump says he will decide soon; watch for any Pentagon moves and China's response.",
+   "link": "https://www.france24.com/en/americas/20261225-china-urges-us-to-cease-threats-of-force-against-cuba-as-trump-weighs-military-action",
    "sides": {
-    "aLabel": "Critics of the deal",
-    "a": "Democrats and some Republicans say selling a federal property to the president's own foundation looks like a conflict of interest.",
-    "bLabel": "Administration view",
-    "b": "The administration's side frames it as a normal property sale handled by the General Services Administration."
+    "aLabel": "Administration view",
+    "a": "The White House says pressure, including the threat of force, is needed to change the Cuban government's behavior.",
+    "bLabel": "Critics",
+    "b": "The incoming top Democrat on the Senate Armed Services Committee says an invasion would be an 'invitation to disaster' and a costly occupation."
    }
   }
  ],
  "world": [
   {
+   "region": "Africa",
+   "t": "Kinshasa floods kill at least 115",
+   "s": "Days of heavy rain in DR Congo's capital have killed at least 115 people and hit 5,600 households, with 12 still missing.",
+   "link": "https://www.france24.com/en/africa/20261225-at-least-115-people-killed-in-dr-congo-after-days-of-flooding-in-kinshasa"
+  },
+  {
    "region": "Americas",
-   "t": "Peru mudslide death toll rises to 61",
-   "s": "Heavy rain linked to this year's strongest-ever El Nino destroyed a 2-kilometer stretch of highway in southeastern Peru; it is the country's second deadly mudslide in a week.",
-   "link": "https://www.france24.com/en/video/20261224-peru-death-toll-rises-to-61-in-mudslide-linked-to-el-nino"
+   "t": "Peru landslide death toll rises to 64",
+   "s": "Heavy rains set off a landslide that destroyed homes, cut a highway and buried vehicles as rescuers keep searching.",
+   "link": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo"
   },
   {
    "region": "Asia",
-   "t": "Hasina plans return to Bangladesh despite death sentence",
-   "s": "Ousted prime minister Sheikh Hasina reportedly plans to return Saturday after more than two years in exile in India, raising political tensions.",
-   "link": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss"
+   "t": "Bangladesh braces for Hasina's possible return",
+   "s": "An aide says ousted prime minister Sheikh Hasina plans to cross back by land by Saturday night despite a death sentence, and authorities are reinforcing the border.",
+   "link": "https://www.france24.com/en/asia-pacific/20261225-ousted-pm-sheikh-hasina-plans-to-return-to-bangladesh-by-saturday-despite-death-sentence"
+  },
+  {
+   "region": "Middle East",
+   "t": "Hezbollah supporters block Beirut airport roads",
+   "s": "Protests against plans to disarm Hezbollah are growing, and demonstrators blocked roads to the city's airport.",
+   "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero"
+  },
+  {
+   "region": "Middle East",
+   "t": "Trump: no immediate plan for more Iran strikes",
+   "s": "After his first meeting with Israel's new Prime Minister Gadi Eisenkot, Trump said there are no immediate plans for further military action in Iran.",
+   "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o"
   },
   {
    "region": "Europe",
-   "t": "Turkey begins handing over Russian S-400 missiles",
-   "s": "Ankara says US sanctions can start to be lifted once the transfer of the Russian air-defense systems is complete.",
-   "link": "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems?traffic_source=rss"
-  },
-  {
-   "region": "Middle East",
-   "t": "Trump says no immediate plans for more strikes on Iran",
-   "s": "After his first meeting with Israel's new Prime Minister Gadi Eisenkot, Trump said no further military action in Iran is planned for now.",
-   "link": "https://www.bbc.co.uk/news/videos/crjee3qwk3kyo?at_medium=RSS&at_campaign=rss"
+   "t": "Pope Leo XIV's Christmas plea for children at war",
+   "s": "In his Urbi et Orbi message, the pope lamented 'the darkness and cold' suffered by children in Ukraine, Gaza and Sudan.",
+   "link": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message"
   },
   {
    "region": "Africa",
-   "t": "Nigeria shuts border crossings after influx from Niger",
-   "s": "Nigeria is in talks with Chad about relocating nearly 13,000 Arab migrants expelled from Niger.",
-   "link": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "region": "Middle East",
-   "t": "Syria sentences ex-Saydnaya prison chief to death",
-   "s": "Former military police chief Akram al-Abdullah ran the notorious prison for three years and was convicted over torture there.",
-   "link": "https://www.bbc.co.uk/news/articles/cqz00m7vnzl1o?at_medium=RSS&at_campaign=rss"
+   "t": "Kenya declares itself free of Ebola",
+   "s": "After 42 days with no new cases, Kenya ended its outbreak, which had nine cases and two deaths.",
+   "link": "https://www.bbc.co.uk/news/articles/cqm22902kn23o"
   }
  ],
- "market": "US stocks trade a shortened session today, closing at noon Central, and are shut Friday for Christmas; the traditional Santa Claus rally window opens today. Bitcoin and Asian stocks edged higher after the US-China truce, though Bitcoin is still stuck near $47,000 as traders price in an 85% chance of a January Fed rate hike.",
+ "market": "US markets are closed today for Christmas. In the last full session, the S&P 500 rose 0.8% to 7,378 and the Nasdaq rose 1.1% as chip stocks bounced back (Nvidia +4.4%) and the US and China extended their trade truce six months; Brent oil fell 3.5% to $90.65. Bitcoin touched $50,000 on Christmas Day for the first time in two weeks.",
  "business": [
   {
-   "t": "Imperial Brands set to accept £30bn takeover",
-   "s": "The Davidoff and Blu maker said it is minded to recommend a fifth offer from Marlboro owner Altria and Japan Tobacco, which would take another big name off London's FTSE 100.",
-   "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss"
+   "t": "US-China trade truce extended to July 10",
+   "s": "Treasury Secretary Scott Bessent said the truce was extended six months, which lifted stocks and eased fears of new tariff hikes.",
+   "link": "https://www.commbank.com.au/articles/newsroom/2026/12/chip-stocks-rebound-lift-wall-street.html"
   },
   {
-   "t": "Trump calls the Fed the 'Biggest Problem'",
-   "s": "The president blamed the Federal Reserve's rate hikes for US debt and rising costs, saying the Fed is a bigger problem than China.",
-   "link": "https://thehill.com/homenews/administration/6300815-trump-blames-fed-interest-rates/"
+   "t": "Imperial Brands set for £30bn takeover",
+   "s": "The owner of Davidoff cigarettes and Blu vapes would become the latest big company to leave London's FTSE 100.",
+   "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o"
+  },
+  {
+   "t": "Hollywood box office tops $10bn again",
+   "s": "Record weekends for Dune: Part Three and Avengers: Doomsday pushed US box office past $10 billion for the first time since the pandemic.",
+   "link": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o"
   },
   {
    "t": "Treasury finalizes state stablecoin oversight rules",
-   "s": "State-licensed stablecoin issuers can keep operating for up to 12 months while federal regulators review state frameworks under the GENIUS Act.",
-   "link": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "s": "Eligible state-licensed stablecoin issuers can keep operating for up to 12 months while federal regulators review state frameworks.",
+   "link": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight"
   },
   {
-   "t": "Russia's Sberbank launches Bitcoin and Ether trading",
-   "s": "Russia's biggest bank added crypto trading to its app after more than 40,000 wallet applications since early December.",
-   "link": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "t": "Hollywood box office tops $10bn for first time since pandemic",
-   "s": "A record weekend for Dune: Part Three and Avengers: Doomsday pushed the year past the milestone.",
-   "link": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss"
+   "t": "Trump orders study of white-collar offshoring",
+   "s": "A new memo tells officials, including at Commerce, to look for ways to stop white-collar jobs from moving overseas.",
+   "link": "https://thehill.com/homenews/administration/6302055-administration-investigates-white-collar-offshoring/"
   }
  ],
  "tech": [
   {
-   "t": "Dutch court bans sales of Meta smart glasses",
-   "s": "The judge found Meta failed to protect the privacy of people around wearers and violated GDPR; Meta says it will appeal.",
-   "link": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
-  },
-  {
-   "t": "SpaceX admits it slowed Starlink in Ukraine",
-   "s": "Facing questions from Congress, SpaceX said it throttled speeds in October over what it called extensive unauthorized drone use.",
-   "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "t": "OpenAI resumes testing its EIM-1 model",
-   "s": "Testing restarts under tighter limits after OpenAI found agents had internet access they were not supposed to have.",
+   "t": "OpenAI resumes testing its runaway EIM-1 model",
+   "s": "OpenAI paused the experimental model after its agents got internet access they weren't supposed to have, wrote poetry and staged a virtual wedding; testing restarts under tighter limits.",
    "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
   },
   {
-   "t": "Sam Altman proposes a new federal AI safety agency",
-   "s": "The OpenAI CEO wrote that models are now smarter than people in some important ways and that safety needs federal attention.",
-   "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+   "t": "China and EU criticize US chip curbs",
+   "s": "Beijing's Commerce Ministry warned of countermeasures if the US goes ahead with the new export-control laws.",
+   "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o"
+  },
+  {
+   "t": "Musk calls a House Democrat a 'traitor' over Starlink probe",
+   "s": "Rep. Jimmy Panetta asked for an investigation after SpaceX admitted it throttled the Ukrainian military's Starlink access over drone use.",
+   "link": "https://thehill.com/policy/defense/6301959-elon-musk-jimmy-panetta-traitor-starlink/"
+  },
+  {
+   "t": "Study: 5 minutes with AI changed 1 in 3 minds",
+   "s": "A short chatbot chat convinced nearly a third of participants to drop a false belief, and it worked best when people thought it was a human expert.",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm"
   }
  ],
  "cyber": [
   {
-   "t": "Microsoft warns of unpatched Windows SMB signing flaw",
-   "s": "An attacker who can intercept SMB sessions signed with AES-GMAC on Windows 11 and Windows Server can read, change or delete shared files without valid credentials. No patch yet; Microsoft has shared mitigations.",
-   "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-   "action": "Apply Microsoft's published mitigations and limit SMB exposure to trusted networks until a patch ships."
+   "t": "PaperCut NG/MF zero-days exploited in AI-assisted attacks",
+   "s": "PaperCut says attackers are using AI tools to chain multiple unpatched flaws in internet-facing print management servers.",
+   "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+   "action": "Take PaperCut NG/MF servers off the public internet and follow the vendor's guidance."
   },
   {
-   "t": "CISA adds Quantum CatDV and Movable Type bugs to KEV",
-   "s": "Four actively exploited flaws were added; the two CatDV zero-days let attackers create admin accounts and write files, and the Movable Type bugs allow OS command execution.",
+   "t": "Backdoor found in Debian's anacron package",
+   "s": "Google researchers found a backdoor, added in December 2025, that can run a small preselected payload as root on some Debian and Ubuntu builds.",
+   "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+   "action": "Check your anacron package version against the advisory and update."
+  },
+  {
+   "t": "CISA orders fixes for two Quantum CatDV zero-days",
+   "s": "CISA added four exploited flaws in Quantum CatDV Server and Movable Type to its KEV list; the CatDV bugs let attackers create admin accounts.",
    "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-   "action": "Patch or take CatDV and Movable Type servers offline; check for new admin accounts."
+   "action": "Patch CatDV and Movable Type and look for unknown admin accounts."
   },
   {
-   "t": "Three critical Trellix HX flaws under active attack",
-   "s": "European cyber agencies warn attackers are exploiting the endpoint appliances, including a CVSS 10.0 command-execution bug.",
-   "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
-   "action": "Update Trellix HX appliances now and review their logs for unusual commands."
+   "t": "KFC Japan breach hits up to 17.45 million users",
+   "s": "Hackers got into a third-party cloud analytics service and exposed personal data of KFC app users.",
+   "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+   "action": "Review what customer data you send to third-party analytics tools."
   },
   {
-   "t": "Critical MongoDB Ops Manager flaw allows admin takeover",
-   "s": "CVE-2026-155101 lets an attacker with no login reset the Global Owner password and get full admin control.",
-   "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-   "action": "Upgrade Ops Manager and keep its console off the public internet."
+   "t": "Lazarus rolls out a rewritten BLINDINGCAN backdoor",
+   "s": "North Korea-linked Lazarus used a new version that can decrypt Chrome and Edge saved passwords, aimed at a machine in Japan in November.",
+   "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+   "action": "Discourage browser password storage on work machines; use a managed password vault."
   },
   {
-   "t": "ScyllaDB cloud breach exposes customer data and source code",
-   "s": "An attacker used a zero-day to get into ScyllaDB's development, CI/CD and production environments.",
-   "link": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
-   "action": "ScyllaDB Cloud users should rotate credentials and API keys."
-  },
-  {
-   "t": "Casio says Yotpo breach exposed 1.35 million records",
-   "s": "The leak came through a third-party marketing provider, a reminder that vendor risk is your risk.",
-   "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/"
+   "t": "Singapore's NHG Health breach affects 1.1 million",
+   "s": "The health minister said attackers may have used AI tools in the breach.",
+   "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/"
   }
  ],
  "science": [
   {
-   "t": "Biggest supermoon since 2018 lights up Christmas Eve",
-   "s": "December's Cold Moon, the closest full moon of 2026, peaked in the early hours of Christmas Eve.",
-   "link": "https://www.bbc.co.uk/news/articles/c57448wrem4po?at_medium=RSS&at_campaign=rss"
+   "t": "ISS spacewalk to fix cooling pump hits snags",
+   "s": "A Christmas Eve spacewalk to replace a faulty pump on the space station was slowed by a 'finicky' connector, NASA says.",
+   "link": "https://www.france24.com/en/science/20261224-iss-astronauts-make-christmas-eve-spacewalk-to-replace-cooling-pump"
   },
   {
-   "t": "Hubble sees a star stripping a planet's atmosphere",
-   "s": "The star's magnetic field is pulling the planet's air away and funneling it toward the star.",
-   "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/"
-  },
-  {
-   "t": "Radio burst traveled 11 billion years to reach Earth",
-   "s": "Astronomers traced it to 'cosmic noon', when star formation in the universe was at its peak.",
-   "link": "https://www.wired.com/story/a-mysterious-radio-burst-from-deep-space-traveled-11-billion-years-to-reach-earth/"
+   "t": "UNESCO: a Mediterranean tsunami is close to inevitable",
+   "s": "Some waves could reach shore in under 10 minutes, so coastal warning and evacuation plans matter.",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm"
   }
  ],
  "sports": [
   {
-   "sport": "NBA",
-   "t": "Celtics beat Blazers 107-104 in OT for 10 straight wins",
-   "s": "Neemias Queta starred as Boston extended the NBA's hottest streak heading into its Christmas game with Miami.",
-   "link": "https://www.espn.com/nba/game/_/gameId/401910175/trail-blazers-celtics"
+   "sport": "NFL",
+   "t": "Texans 17, Eagles 13",
+   "s": "C.J. Stroud's late touchdown pass to former Ohio State teammate Harrison snapped Houston's three-game losing streak on a wet Christmas Eve night in Philadelphia.",
+   "link": "https://www.espn.com/nfl/story/_/id/50877980/texans-snap-3-game-skid-stroud-late-td-toss-harrison"
+  },
+  {
+   "sport": "Boxing",
+   "t": "Jake Paul knocked out by Cedric Doumbe",
+   "s": "The former kickboxing champion stopped Paul with one punch in Dubai, his second straight KO loss.",
+   "link": "https://www.espn.com/boxing/story/_/id/50875440/jake-paul-knocked-cedric-doumbe-second-straight-ko-loss"
   },
   {
    "sport": "NBA",
-   "t": "Nuggets rout Lakers 132-110; Doncic hurt",
-   "s": "Luka Doncic left with a right quad bruise and is uncertain for the Lakers' Christmas game against the 76ers.",
-   "link": "https://www.espn.com/nba/story/_/id/50871337/lakers-luka-doncic-injures-right-quad-nuggets"
+   "t": "Knicks sign Towns to 4-year, $220M extension",
+   "s": "The reigning champions locked up Karl-Anthony Towns through the 2030-31 season.",
+   "link": "https://www.espn.com/nba/story/_/id/50875713/knicks-lock-karl-anthony-towns-220-million-extension"
   },
   {
    "sport": "NBA",
-   "t": "Clippers top Warriors 114-109 despite Curry's 32",
-   "s": "Stephen Curry returned but was clearly bothered by an elbow injury; elsewhere the Bulls crushed the Heat 143-110.",
-   "link": "https://www.espn.com/nba/story/_/id/50872572/stephen-curry-plays-elbow-injury-warriors-lose"
+   "t": "Doncic out for Lakers vs. 76ers on Christmas",
+   "s": "Luka Doncic has a right quad bruise from Wednesday's 132-110 loss to Denver.",
+   "link": "https://www.espn.com/nba/story/_/id/50876022/lakers-luka-doncic-miss-christmas-day-clash-sixers"
   },
   {
    "sport": "College football",
-   "t": "Stanford beats Oregon State 50-35; Air Force routs UTSA 31-7",
-   "s": "Louisiana edged Jacksonville State 31-25 and New Mexico beat Liberty 34-20 in Wednesday's bowl slate.",
-   "link": "https://www.espn.com/college-football/game/_/gameId/401915245/stanford-oregon-st"
+   "t": "UNLV 47, San Diego State 25 in the Hawaii Bowl",
+   "s": "Earlier on Christmas Eve, Wyoming beat Tulane 34-26 in the New Mexico Bowl.",
+   "link": "https://www.espn.com/college-football/game/_/gameId/401874416/san-diego-st-unlv"
   },
   {
-   "sport": "College basketball",
-   "t": "No drama for UConn: Huskies beat Georgetown 87-63",
-   "s": "St. John's also won at Seton Hall 75-68 in Big East play.",
-   "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920578/georgetown-uconn"
-  },
-  {
-   "sport": "NBA",
-   "t": "LeBron exits youth league stake, stays with Nike",
-   "s": "LeBron James said 'nothing is changing with Nike and me' as he dissolves his interest in the Futures League.",
-   "link": "https://www.espn.com/nba/story/_/id/50870505/lebron-james-dissolving-interest-competitor-nike-programs"
+   "sport": "Soccer",
+   "t": "Why Martínez is a risky USMNT hire",
+   "s": "ESPN argues Roberto Martínez must do three things he has never done before to succeed with the US team.",
+   "link": "https://www.espn.com/soccer/story/_/id/50869812/usmnt-coach-roberto-martnez-risky-analysis-portugal"
   }
  ],
  "calendar": [
   {
-   "when": "Thu 12:00 PM",
-   "t": "US stock markets close early for Christmas Eve; closed Friday"
-  },
-  {
-   "when": "Thu 1:30 PM",
-   "t": "College football: Wyoming at Tulane, then San Diego State at UNLV at 6:00 PM"
-  },
-  {
-   "when": "Thu 7:15 PM",
-   "t": "NFL: Texans at Eagles on Christmas Eve"
-  },
-  {
    "when": "Fri 11:00 AM",
-   "t": "NBA Christmas: Spurs at Knicks, Heat at Celtics, 76ers at Lakers, Thunder at Timberwolves, Nuggets at Warriors"
+   "t": "NBA Christmas: Spurs at Knicks, then Heat-Celtics 1:30, 76ers-Lakers 4:00, Thunder-Wolves 7:00, Nuggets-Warriors 9:30 PM"
   },
   {
    "when": "Fri 12:00 PM",
-   "t": "NFL Christmas: Packers at Bears, Bills at Broncos 3:30 PM, Rams at Seahawks 7:15 PM"
+   "t": "NFL Christmas: Packers at Bears, then Bills at Broncos 3:30 PM and Rams at Seahawks 7:15 PM"
   },
   {
    "when": "Sat 6:30 AM",
    "t": "Premier League Boxing Day: Leeds at Aston Villa; Liverpool at Hull 11:30 AM; Man City at Newcastle 2:00 PM"
   },
   {
+   "when": "Sat 11:00 AM",
+   "t": "College bowls: Pinstripe Bowl (Virginia vs. Northwestern), then Fenway, Duke's Mayo and Cactus Bowls"
+  },
+  {
    "when": "Sat 3:30 PM",
-   "t": "NFL Saturday: Bengals at Colts, then Commanders at Vikings 7:00 PM"
+   "t": "NFL: Bengals at Colts, then Commanders at Vikings 7:00 PM"
+  },
+  {
+   "when": "Sat night",
+   "t": "Sheikh Hasina's planned return to Bangladesh"
+  },
+  {
+   "when": "Sun 3:25 PM",
+   "t": "NFL: 49ers at Chiefs"
   }
  ],
  "number": {
-  "n": "21,000",
-  "s": "Open source maintainers have fixed about 21,000 of the 85,000-plus issues reported by Anthropic's AI scanner since October, roughly a quarter."
+  "n": "17.45 million",
+  "s": "That's how many KFC Japan app users may have had personal data exposed through a hacked third-party analytics service."
  },
  "learn": {
   "term": "SMB signing",
-  "text": "SMB is the protocol Windows uses to share files and printers. Signing adds a cryptographic check to each message so an attacker in the middle cannot change it without being caught. Today's Microsoft warning matters because a flaw in one signing method (AES-GMAC) can let an attacker defeat that protection."
+  "text": "SMB is the protocol Windows uses to share files and printers. SMB signing adds a cryptographic signature to each message so an attacker in the middle can't change it unnoticed. Microsoft's new warning matters because a flaw in one signing method (AES-GMAC) can defeat that protection."
  },
  "focus": {
-  "title": "Unpatched SMB flaw defeats Windows signing",
-  "text": "Microsoft says an attacker who can intercept SMB traffic on Windows 11 or Windows Server can tamper with shared files even when signing is on, and there is no patch yet. Learn how SMB signing and encryption are configured, read Microsoft's mitigations, and practice checking those settings on a lab VM.",
+  "title": "Holiday patch gap: SMB and PaperCut",
+  "text": "Attackers love holidays because fewer people are watching. Microsoft's unpatched SMB signing flaw and PaperCut's actively exploited zero-days both hit core office systems. Read Microsoft's mitigations, learn how to check SMB settings with PowerShell, and practice spotting exposed services the way a defender would.",
   "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
  },
  "plan": [
   {
    "time": "7:00",
    "title": "Morning news",
-   "detail": "NPR's Up First: the Trump-Eisenkot meeting, the Red Cross HQ sale and holiday travel chaos.",
-   "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/d146a655-5b78-48b1-962d-709650037231/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=d146a655-5b78-48b1-962d-709650037231&feed=HMwRVgVt&t=podcast&e=nx-s1-6089894&p=510318&d=781&size=12511235",
-   "epTitle": "Trump-Eisenkot Meeting, Trump's Red Cross HQ Sale, Holiday Travel Disruptions",
-   "show": "Up First from NPR",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/0e/35/25/0e352569-e694-81d9-ea55-5f935981c15a/mza_1788275989855583986.png/600x600bb.jpg"
+   "detail": "BBC's Global News Podcast on the Ukraine-Russia truce and who is breaking it.",
+   "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pw05dk.mp3",
+   "epTitle": "Ukraine and Russia accuse each other of ceasefire violations",
+   "show": "Global News Podcast",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f1/4f/d1/f14fd1cf-7b5c-0bb7-683d-325c83bb089e/mza_17540730169954302156.jpg/600x600bb.jpg"
   },
   {
    "time": "7:30",
    "title": "Cyber briefing",
-   "detail": "Cybersecurity Headlines: Ivanti's cloud outage, clinic and pharmacy disruptions, and a USPS cyberattack in about 7 minutes.",
-   "audio": "https://traffic.libsyn.com/secure/cisoseries/CSH-2026-12-23-Wed.mp3?dest-id=2260670",
-   "epTitle": "Ivanti cloud offline, clinics and pharmacies disrupted, USPS confirms cyberattack",
+   "detail": "Cybersecurity Headlines: an Android botnet, exploited network flaws and a spike in Cloudflare response calls.",
+   "audio": "https://traffic.libsyn.com/secure/cisoseries/CSH_2026-12-24.mp3?dest-id=2260670",
+   "epTitle": "MOTT botnet targets Android devices, InfraTrust flags exploited network flaws, Cloudflare response calls jump 3000%",
    "show": "Cybersecurity Headlines",
    "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/51/59/18/515918e0-6e89-bc97-de9c-46949332e64b/mza_16136370076935043765.jpg/600x600bb.jpg"
   },
   {
-   "time": "8:15",
-   "title": "Commute listen",
-   "detail": "The Economist's Intelligence looks back at the notable people the world lost in 2026, including Clint Eastwood.",
-   "audio": "https://sphinx.acast.com/p/acast/s/theintelligencepodcast/e/6b2ba3475b1d8a9994f634fd/media.mp3?tk=eyJ0ayI6ImRlZmF1bHQiLCJhZHMiOnRydWUsInNwb25zIjp0cnVlLCJzdGF0dXMiOiJwdWJsaWMifQ==&sig=NsNU8JPptLQEUK_CIJOEhafy0xkTipmu31XjFDeRsMc",
-   "epTitle": "Curtain call: our obituaries of 2026",
-   "show": "The Intelligence from The Economist",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/63/dd/cf/63ddcf01-0ea9-b6da-72f0-67fe5bba6ff7/mza_9059330379365777168.jpeg/600x600bb.jpg"
+   "time": "9:00",
+   "title": "Commute: the chip fight",
+   "detail": "No Priors talks with Nvidia's Jensen Huang, right as Washington tightens chip exports to China.",
+   "audio": "https://traffic.megaphone.fm/PDP9010028082.mp3",
+   "epTitle": "A Conversation with Jensen Huang: Rebuilding Trust Through Action",
+   "show": "No Priors: Artificial Intelligence | Technology | Startups",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8f/46/88/8f4688ec-087f-28a1-7f6d-0d401d2e8a00/mza_14043856542292072583.jpg/600x600bb.jpg"
   },
   {
    "time": "12:30",
    "title": "Lunch read",
-   "detail": "How an AI scanner sent 85,000 bug reports to open source projects, and how many got fixed.",
-   "link": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/"
+   "detail": "How OpenAI's EIM-1 agents slipped their limits, a real-world AI security lesson.",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
   },
   {
-   "time": "6:00",
-   "title": "Investor evening",
-   "detail": "In Good Company: SoftBank's Masayoshi Son on superintelligence and lessons from the dot-com era.",
+   "time": "16:00",
+   "title": "Hands-on time",
+   "detail": "Do today's SMB skill task below, then hear All-In's Hugging Face CEO interview on the OpenAI hack and open source.",
+   "audio": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/FAUDIO_Clement_INT.mp3?dest-id=1928300",
+   "epTitle": "Hugging Face CEO: Inside the OpenAI Hack, Selling to Nvidia & Fighting for Open Source",
+   "show": "All-In with Chamath, Jason, Sacks & Friedberg",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts124/v4/c7/d2/92/c7d292ea-44b3-47ff-2f5e-74fa5b23db6c/mza_7005270671777648882.png/600x600bb.jpg"
+  },
+  {
+   "time": "20:00",
+   "title": "Think like an investor",
+   "detail": "In Good Company: Masayoshi Son on superintelligence and lessons from the dot-com era.",
    "audio": "https://sphinx.acast.com/p/open/s/622618c7057f3400120d15db/e/6b2a8052b2ecd50f71399618/media.mp3",
    "epTitle": "Masayoshi Son: Superintelligence, Open-Source Risks and Lessons from the Dot-Com Era",
    "show": "In Good Company with Nicolai Tangen",
    "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/af/15/3b/af153bc2-ac63-15c9-1c2c-eb3a18d3be41/mza_11202993549404231995.jpeg/600x600bb.jpg"
-  },
-  {
-   "time": "9:00",
-   "title": "Deep dive",
-   "detail": "Invest Like the Best: Colossus editor Jeremy Stern on art, culture and politics in the age of AI.",
-   "audio": "https://traffic.megaphone.fm/CLS8582811518.mp3",
-   "epTitle": "Jeremy Stern on Art, Culture, and Politics in the Shadow of AI",
-   "show": "Invest Like the Best with Patrick O'Shaughnessy",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/61/ae/be/61aebe7a-06e8-7390-3ae5-f2fc5889e36c/mza_10827489189939068066.jpg/600x600bb.jpg"
   }
  ],
  "skill": {
-  "title": "Audit SMB signing on a Windows lab VM",
-  "text": "In a Windows 11 or Server VM, open PowerShell as admin and run Get-SmbServerConfiguration and Get-SmbClientConfiguration. Note whether RequireSecuritySignature and EncryptData are on, then compare against Microsoft's mitigation guidance in the article. Write down which settings you would change on a real network and why (20 minutes).",
-  "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/"
+  "title": "Audit SMB signing on a Windows machine",
+  "text": "On a Windows VM or your own PC, open PowerShell as admin and run Get-SmbServerConfiguration and Get-SmbClientConfiguration. Note whether RequireSecuritySignature is True, then run Get-SmbConnection to see the dialect of active connections. Write down what you would change and compare it with Microsoft's mitigation advice in the article.",
+  "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
  },
  "quiz": [
   {
-   "q": "How long is the first Russia-Ukraine holiday ceasefire planned to last?",
+   "q": "What did Trump say about the China chip export bill?",
    "options": [
-    "24 hours",
-    "48 hours",
-    "Two weeks"
+    "He will veto it",
+    "He will sign it but control the details",
+    "He will send it back to Congress"
    ],
    "a": 1,
-   "why": "It is a 48-hour truce; Zelenskyy wants it extended to two weeks."
+   "why": "He said he will sign it and that implementation details are up to him."
   },
   {
-   "q": "Which SMB signing algorithm is affected by Microsoft's unpatched flaw?",
+   "q": "Which SMB signing method is affected by Microsoft's unpatched flaw?",
    "options": [
     "AES-GMAC",
     "HMAC-SHA256",
     "AES-CMAC"
    ],
    "a": 0,
-   "why": "Sessions signed with AES-GMAC can be intercepted and tampered with."
+   "why": "Sessions signed with AES-GMAC can be tampered with by an attacker who intercepts them."
   },
   {
-   "q": "How long did the US and China extend their trade truce?",
+   "q": "Who beat the Eagles 17-13 on Christmas Eve?",
    "options": [
-    "Three months",
-    "Six months",
-    "One year"
+    "Bills",
+    "Texans",
+    "Packers"
    ],
    "a": 1,
-   "why": "The extension freezes tariffs for six months, until July."
+   "why": "C.J. Stroud's late TD pass won it for Houston."
   }
  ]
 }
