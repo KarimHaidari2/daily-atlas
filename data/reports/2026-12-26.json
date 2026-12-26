@@ -1,0 +1,379 @@
+{
+ "date": "2026-12-26",
+ "dateLabel": "Sat, Dec 26",
+ "version": 2,
+ "readMin": 9,
+ "intro": "Good morning. Today: a US warship off Cuba raises fears of military action, and Russia hit Kyiv with missiles right after the Christmas ceasefire ended. Boko Haram killed 56 Chadian soldiers, Congo's Ebola deaths passed 7,000, and Google found a year-old backdoor in Linux's anacron package. Plus: Bronny James outdueled LeBron in the NBA's first father-son game, and the Bears clinched a playoff spot.",
+ "top": [
+  {
+   "cat": "world",
+   "t": "Boko Haram attack kills 56 Chadian soldiers",
+   "sources": 5,
+   "what": "Chad's army says 56 soldiers on patrol were killed in a Boko Haram attack in the Lake Chad region. It says 200 militants were also killed.",
+   "why": "It is one of the deadliest hits on Chad's army in years and fits a wider rise in jihadist violence across West Africa and the Sahel.",
+   "next": "Watch for a Chadian counter-offensive and whether neighbors step up joint border patrols.",
+   "link": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss"
+  },
+  {
+   "cat": "us",
+   "t": "US warship spotted off Cuba as strike talk grows",
+   "sources": 4,
+   "what": "Cruise passengers spotted the USS Hershel 'Woody' Williams about 12 km off Cuba over Christmas, days after US drills near Guantanamo Bay. WSJ reports President Trump is weighing strikes, while top advisers urge caution.",
+   "why": "A US military move on Cuba would be a major escalation in the Americas and could shake markets, migration and relations with China, which told the US to stop threatening Cuba.",
+   "next": "Watch for any White House decision and for diplomacy at the UN, where Cuba is pushing for talks.",
+   "link": "https://www.france24.com/en/americas/20261226-us-warship-spotted-off-the-coast-of-cuba-amid-mounting-tensions",
+   "sides": {
+    "aLabel": "Supporters of pressure",
+    "a": "They say a show of force can push Havana's communist government toward change, and some Cuban exiles in Miami back tougher action.",
+    "bLabel": "Critics",
+    "b": "Cuba's UN ambassador and others warn a strike would be easy to start but hard to end, and urge negotiations instead."
+   }
+  },
+  {
+   "cat": "world",
+   "t": "Russia strikes Kyiv right after Christmas ceasefire ends",
+   "sources": 4,
+   "what": "Russian missiles hit Kyiv shortly after a 48-hour Christmas ceasefire ended, killing one person and injuring at least 12. Strikes cut water supply in large parts of the city, and attacks were also reported in Zaporizhzhia and Odesa.",
+   "why": "The quick return to strikes shows how fragile the holiday truces are as the US pushes a peace deal.",
+   "next": "Watch whether the remaining holiday truces hold and if peace talks resume in the new year.",
+   "link": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
+  },
+  {
+   "cat": "world",
+   "t": "Ebola deaths in Congo pass 7,000",
+   "sources": 3,
+   "what": "Government data released Saturday show Ebola has killed more than 7,000 people in DR Congo, with a death rate above 50%. It is the country's 17th and worst outbreak, declared on May 15.",
+   "why": "The strain has no approved vaccine yet, and the WHO says fighting in the east is blocking containment.",
+   "next": "Watch for spread beyond North Kivu and new pledges of international aid.",
+   "link": "https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows"
+  },
+  {
+   "cat": "cyber",
+   "t": "Google finds a year-old backdoor in Linux's anacron",
+   "sources": 2,
+   "what": "Google researchers found a backdoor planted in December 2025 in Debian's anacron package, which also ships in Ubuntu and Kali. It lets someone with limited access run a payload as root.",
+   "why": "It is a software supply-chain attack that sat unnoticed for a year in tools millions of servers and security labs use.",
+   "next": "Expect patched packages across distros and hunts for signs it was used.",
+   "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
+  }
+ ],
+ "world": [
+  {
+   "region": "Americas",
+   "t": "14 elderly people die in Brazil retirement home fire",
+   "s": "The fire hit a care home in southern Santa Catarina state; others were rescued, officials say.",
+   "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "region": "Americas",
+   "t": "El Nino rains kill dozens in Ecuador and Peru",
+   "s": "Landslides killed at least 17 in Ecuador's Esmeraldas region, and the toll from a mudslide in southeastern Peru rose to 73.",
+   "link": "https://www.france24.com/en/americas/20261226-el-nino-linked-landslides-kill-at-least-17-in-ecuador"
+  },
+  {
+   "region": "Asia",
+   "t": "Bangladesh braces for ousted PM Hasina's return Monday",
+   "s": "Police say 15,000 supporters rallied, some throwing Molotov cocktails; Hasina faces a death sentence at home after two years in exile in India.",
+   "link": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss"
+  },
+  {
+   "region": "Africa",
+   "t": "Sudan's war spills toward Ethiopia",
+   "s": "Sudan's army and the RSF clashed near the Ethiopian border, both claiming victory, and artillery fire injured dozens in Ethiopian towns.",
+   "link": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-world-4025-rdf"
+  },
+  {
+   "region": "Europe",
+   "t": "Finland accuses Russia of second airspace breach in a week",
+   "s": "A Russian military plane was detected over the Gulf of Finland near the city of Porvoo.",
+   "link": "https://www.france24.com/en/suspected-russian-plane-near-porvoo"
+  },
+  {
+   "region": "Europe",
+   "t": "Serbia votes for president Sunday",
+   "s": "About 6.4 million Serbians can vote weeks after a deadly arms factory blast; President Vucic's SNS party is boycotting, and a reformist chemistry professor leads.",
+   "link": "https://www.france24.com/en/vucic-s-sns-boycotting-presidential-vote"
+  },
+  {
+   "region": "Middle East",
+   "t": "Hezbollah backers block roads to Beirut airport",
+   "s": "Protests against plans to disarm Hezbollah are intensifying in Lebanon's capital.",
+   "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss"
+  }
+ ],
+ "market": "US stocks rose in a short Christmas Eve session: the Dow gained 0.86% to 50,538, the S&P 500 0.71% to 7,431 and the Nasdaq 0.63%, helped by the extended US-China trade truce. Bitcoin topped $50,000 on Christmas Day for the first time in two weeks, and US diesel fell below $5 a gallon for the first time in months.",
+ "business": [
+  {
+   "t": "US and China extend trade truce by six months",
+   "s": "The two sides agreed to keep tariffs low and ease export limits, including on China's rare earths, even as Washington weighs tighter chip rules.",
+   "link": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce"
+  },
+  {
+   "t": "Trump and the Fed head for a 2027 clash",
+   "s": "The Fed is likely to keep raising interest rates next year despite the president's opposition; traders price a high chance of a January hike.",
+   "link": "https://thehill.com/business/6297114-trump-fed-interest-rate-collision/"
+  },
+  {
+   "t": "Imperial Brands set to leave London market in £30bn takeover",
+   "s": "The owner of Davidoff and Blu would be the latest big company to exit the FTSE 100.",
+   "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "t": "Bitcoin ETFs pull in $282 million on Christmas Eve",
+   "s": "The inflow flipped the holiday week to a small net gain after $294 million left on Monday and Tuesday.",
+   "link": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "t": "Treasury finalizes state stablecoin oversight rules",
+   "s": "State-licensed issuers can keep operating for up to 12 months while federal regulators review state frameworks, ahead of the GENIUS Act's January rollout.",
+   "link": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  }
+ ],
+ "tech": [
+  {
+   "t": "Congress unanimously passes chip export bill",
+   "s": "The 119th Congress ended by passing a bill to limit China's access to advanced US chips, a big deal for Nvidia and other chipmakers.",
+   "link": "https://www.npr.org/2026/12/26/nx-s1-6088738/week-in-politics-congress-passes-chips-export-bill-pelosi-and-mcconnell-retire"
+  },
+  {
+   "t": "SpaceX says it slowed Starlink in Ukraine",
+   "s": "The company says it restricted satellite speeds because of 'extensive' unauthorized drone use.",
+   "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "t": "AI bug-hunting means more phone updates",
+   "s": "Apple, Google and others are changing how they ship updates because AI tools are finding flaws faster.",
+   "link": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/"
+  },
+  {
+   "t": "Europe minted 57 new unicorns in 2026",
+   "s": "That is more than one new billion-dollar startup a week.",
+   "link": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/"
+  }
+ ],
+ "cyber": [
+  {
+   "t": "PaperCut servers hit by AI-assisted zero-day chains",
+   "s": "PaperCut warns attackers are chaining several unpatched flaws in internet-facing NG and MF print servers using AI-generated, multi-step attacks.",
+   "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+   "action": "Take PaperCut NG/MF off the public internet and follow the vendor's advisory."
+  },
+  {
+   "t": "Three critical Trellix HX flaws under active attack",
+   "s": "European agencies warn the bugs in Trellix HX appliances, one rated CVSS 10.0, are being exploited.",
+   "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+   "action": "Patch HX appliances now and review them for signs of compromise."
+  },
+  {
+   "t": "Microsoft shares fixes for unpatched Windows SMB flaw",
+   "s": "The bug can let attackers read, change or delete shared files without valid credentials.",
+   "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+   "action": "Apply Microsoft's mitigations and block SMB (port 445) at the edge."
+  },
+  {
+   "t": "Coinbase loses corporate cash to deposit bug",
+   "s": "Attackers abused a deposit-processing bug on Christmas Day to steal 'a small amount' of Coinbase's own money; it says user funds are safe and the bug is patched.",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
+  },
+  {
+   "t": "KFC Japan breach may hit 17.45 million customers",
+   "s": "Hackers breached a third-party cloud analytics service and exposed KFC app users' personal data.",
+   "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+   "action": "Audit what customer data your vendors hold and how they protect it."
+  },
+  {
+   "t": "Critical MongoDB Ops Manager flaw allows admin takeover",
+   "s": "Attackers could reset the Global Owner password and gain full admin rights.",
+   "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+   "action": "Update Ops Manager and restrict access to its interface."
+  }
+ ],
+ "science": [
+  {
+   "t": "Five minutes with an AI changed 1 in 3 minds",
+   "s": "A short chatbot chat got nearly a third of people to drop a false belief, and it worked best when they thought it was a human expert.",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm"
+  },
+  {
+   "t": "Hubble watches a star strip a planet's air",
+   "s": "The star's magnetic field is pulling the planet's atmosphere away and funneling it toward the star.",
+   "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/"
+  },
+  {
+   "t": "UNESCO says a Mediterranean tsunami is nearly inevitable",
+   "s": "Some waves could reach shore in under 10 minutes, leaving little time to warn people.",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm"
+  }
+ ],
+ "sports": [
+  {
+   "sport": "NBA",
+   "t": "76ers 126, Lakers 104: Bronny vs. LeBron makes history",
+   "s": "In the first NBA game with a father and son on opposite teams, Bronny stopped a LeBron fadeaway, but LeBron's 76ers won easily in his return to L.A.",
+   "link": "https://www.espn.com/nba/story/_/id/50881751/bronny-guards-lebron-bests-dad-nba-1st-father-son-duel"
+  },
+  {
+   "sport": "NBA",
+   "t": "Nuggets 116, Warriors 108; Spurs edge Knicks 93-91",
+   "s": "Nikola Jokic had his 205th career triple-double (22 points, 14 rebounds, 14 assists); the Celtics crushed the Heat 131-85 and the Thunder beat the Wolves 114-107.",
+   "link": "https://www.espn.com/nba/game/_/gameId/401909101/nuggets-warriors"
+  },
+  {
+   "sport": "NFL",
+   "t": "Bills 24, Broncos 20",
+   "s": "DJ Moore caught the winning TD on a 46-yard Josh Allen heave; Buffalo needs one win or a Denver loss to clinch the AFC's top seed.",
+   "link": "https://www.espn.com/nfl/story/_/id/50880329/broncos-bills-christmas-day-afc-top-seed"
+  },
+  {
+   "sport": "NFL",
+   "t": "Bears 21, Packers 19: Chicago clinches a playoff spot",
+   "s": "The Bears held on by stopping a late two-point try.",
+   "link": "https://www.espn.com/nfl/story/_/id/50878714/bears-caleb-williams-packers-jordan-love"
+  },
+  {
+   "sport": "NFL",
+   "t": "Seahawks 20, Rams 13",
+   "s": "Jaxon Smith-Njigba had 121 yards and the go-ahead TD to stay on pace for the single-season receiving record.",
+   "link": "https://www.espn.com/nfl/story/_/id/50882736/jsn-torches-all-pro-mcduffie-keeps-pace-all-record"
+  },
+  {
+   "sport": "Premier League",
+   "t": "Boxing Day: Liverpool at Hull, Man City at Newcastle",
+   "s": "A full slate today, with Spurs hosting Bournemouth and Villa facing Leeds.",
+   "link": "https://www.espn.com/soccer/story/_/id/50851055/premier-league-live-updates-spurs-liverpool-boxing-day"
+  }
+ ],
+ "calendar": [
+  {
+   "when": "Sat 11:00 AM",
+   "t": "College football: Duke's Mayo Bowl, Virginia vs. Northwestern"
+  },
+  {
+   "when": "Sat 11:30 AM",
+   "t": "Premier League: Liverpool at Hull City (Man City at Newcastle at 2:00 PM)"
+  },
+  {
+   "when": "Sat 3:30 PM",
+   "t": "NFL: Bengals at Colts (Commanders at Vikings 7:00 PM)"
+  },
+  {
+   "when": "Sun",
+   "t": "Serbia's presidential election"
+  },
+  {
+   "when": "Sun 3:25 PM",
+   "t": "NFL: 49ers at Chiefs (Jaguars at Cowboys 7:20 PM)"
+  },
+  {
+   "when": "Mon",
+   "t": "Sheikh Hasina plans to return to Bangladesh; US markets reopen at 8:30 AM"
+  },
+  {
+   "when": "Mon 7:15 PM",
+   "t": "NFL Monday night: Giants at Lions"
+  }
+ ],
+ "number": {
+  "n": "17.45 million",
+  "s": "KFC Japan customers whose personal data may have been exposed through a breached third-party analytics service."
+ },
+ "learn": {
+  "term": "Supply-chain backdoor",
+  "text": "A supply-chain backdoor is hidden code slipped into trusted software before it reaches you, so you install it yourself during a normal update. The anacron case shows why: the change sat in official packages for a year. Defenders fight this with package signing, reproducible builds and checking installed files against known-good hashes."
+ },
+ "focus": {
+  "title": "Check your Linux boxes for the anacron backdoor",
+  "text": "Google found a backdoor in Debian's anacron package, also shipped in Ubuntu and Kali, that can turn limited access into root. If you run any of these in a lab, VM or server, update the anacron package today and look for unexpected root jobs. It is also a textbook supply-chain case worth studying for interviews.",
+  "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
+ },
+ "plan": [
+  {
+   "time": "7:00",
+   "title": "Morning news",
+   "detail": "NPR's Up First on holiday travel, spending and the Ukraine Christmas ceasefire.",
+   "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/2d486652-f6bd-4a4d-a244-277929e41478/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=2d486652-f6bd-4a4d-a244-277929e41478&feed=HMwRVgVt&t=podcast&e=nx-s1-6091106&p=510318&d=735&size=11769775",
+   "epTitle": "Christmas Eve Travel Challenges, 2026 Holiday Spending, Ukraine Christmas Ceasefire",
+   "show": "Up First from NPR",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/0e/35/25/0e352569-e694-81d9-ea55-5f935981c15a/mza_1788275989855583986.png/600x600bb.jpg"
+  },
+  {
+   "time": "7:30",
+   "title": "Cyber briefing",
+   "detail": "CyberWire Daily looks at what 2026 tells us about AI security in 2027, the theme behind the PaperCut attacks.",
+   "audio": "https://pdst.fm/e/pdrl.fm/85df76/traffic.megaphone.fm/CYBW2205674257.mp3",
+   "epTitle": "What can 2026 tell us about AI security in 2027? [Encore]",
+   "show": "CyberWire Daily",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/1d/66/6e/1d666ea1-3a60-2f08-5f33-289a9fd2c615/mza_12772964251805831040.jpeg/600x600bb.jpg"
+  },
+  {
+   "time": "9:00",
+   "title": "Commute: the Cuba question",
+   "detail": "WSJ What's News on why Trump is weighing strikes on Cuba and why advisers urge caution.",
+   "audio": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/e8915bca-55ac-4be5-bcdd-1d599b200caa/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=e8915bca-55ac-4be5-bcdd-1d599b200caa&feed=BA5QWI2p",
+   "epTitle": "Trump Is Weighing Strikes on Cuba",
+   "show": "WSJ What’s News",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/1d/24/b0/1d24b0c2-4412-a301-bc4f-71bb99a8b0de/mza_17463252986028945340.jpg/600x600bb.jpg"
+  },
+  {
+   "time": "12:30",
+   "title": "Lunch read",
+   "detail": "Wired on why AI-found bugs mean you'll update your phone more often.",
+   "link": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/"
+  },
+  {
+   "time": "16:00",
+   "title": "Hands-on time",
+   "detail": "Do today's anacron skill task below, then hear Security Now on AI tools racing to find code flaws.",
+   "audio": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/294/clrtpod.com/m/cdn.twit.tv/cap/sn_1110/924b4a14-0394-4ed8-98ec-914bfcdd2684.mp3",
+   "epTitle": "Gemini Titanium - When Malware Warns You",
+   "show": "Security Now (Audio)",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/a1/be/2b/a1be2b5b-416d-eb8b-f008-dbf8f4dad378/mza_13520720204623959175.jpg/600x600bb.jpg"
+  },
+  {
+   "time": "19:30",
+   "title": "Think like an investor",
+   "detail": "In Good Company: SoftBank's Masayoshi Son on superintelligence and lessons from the dot-com era.",
+   "audio": "https://sphinx.acast.com/p/open/s/622618c7057f3400120d15db/e/6b2a8052b2ecd50f71399618/media.mp3",
+   "epTitle": "Masayoshi Son: Superintelligence, Open-Source Risks and Lessons from the Dot-Com Era",
+   "show": "In Good Company with Nicolai Tangen",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/af/15/3b/af153bc2-ac63-15c9-1c2c-eb3a18d3be41/mza_11202993549404231995.jpeg/600x600bb.jpg"
+  }
+ ],
+ "skill": {
+  "title": "Verify a Linux package hasn't been tampered with",
+  "text": "In an Ubuntu or Kali VM, run 'apt policy anacron' to see your version, then 'sudo apt update && sudo apt install --only-upgrade anacron'. Next run 'dpkg --verify anacron' (or install debsums and run 'debsums anacron') to check files against package hashes. Finally read /etc/anacrontab and /etc/cron.daily for anything you did not expect, and write down what normal looks like.",
+  "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
+ },
+ "quiz": [
+  {
+   "q": "Which Linux package did Google find a year-old backdoor in?",
+   "options": [
+    "sudo",
+    "anacron",
+    "openssh"
+   ],
+   "a": 1,
+   "why": "The backdoor was planted in Debian's anacron package in December 2025."
+  },
+  {
+   "q": "How many Ebola deaths has DR Congo now recorded in this outbreak?",
+   "options": [
+    "More than 700",
+    "More than 7,000",
+    "More than 70,000"
+   ],
+   "a": 1,
+   "why": "Government data show more than 7,000 deaths in Congo's worst outbreak."
+  },
+  {
+   "q": "Who won the NBA's first father-son matchup on Christmas?",
+   "options": [
+    "LeBron's 76ers",
+    "Bronny's Lakers",
+    "It went to overtime"
+   ],
+   "a": 0,
+   "why": "The 76ers beat the Lakers 126-104, though Bronny won a key defensive play."
+  }
+ ]
+}
