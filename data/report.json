@@ -1,304 +1,297 @@
 {
- "date": "2026-12-28",
- "dateLabel": "Mon, Dec 28",
+ "date": "2026-12-29",
+ "dateLabel": "Tue, Dec 29",
  "version": 2,
  "readMin": 9,
- "intro": "Good morning. Today: the US bombed military sites at the port of Havana, Cuba, and markets slipped. Trump says he won't sign a chip export bill but will let it become law. A student-backed professor won Serbia's presidency, PaperCut servers are under attack, and the Chiefs beat the 49ers 20-9.",
+ "intro": "Good morning. Today: the world reacts to US airstrikes on Havana as the UN Security Council meets in an emergency session, and Democrats plan to limit further strikes once they take Congress on Jan. 3. Putin owned up to a missile entering Finland, hackers are hitting HaloPSA servers a day after a zero-day went public, and the Lions beat the Giants 17-10.",
  "top": [
   {
    "cat": "world",
-   "t": "US bombs military sites in Havana, Cuba",
-   "sources": 8,
-   "what": "President Trump said US forces hit military facilities and a naval shipyard at the port of Havana overnight, in what he called a precision strike on Cuba's drone and missile program. He said 32 precision-guided bombs were dropped and warned of a much bigger attack if Cuba makes any offensive move.",
-   "why": "It is a major escalation after months of US threats, sanctions and an oil blockade on the island. Russia and Iran condemned it, and the FAA barred US airlines from Cuban airspace until 1 PM Central today.",
-   "next": "Watch whether Cuba responds and whether Congress demands a vote on war powers.",
-   "link": "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908",
+   "t": "Cuba stays defiant after US strikes on Havana",
+   "sources": 5,
+   "what": "US airstrikes hit a naval shipyard in Havana on Monday. Trump said they destroyed drones, missiles and torpedoes that threatened Americans and US shipping. Cuba denies having weapons that can reach the US, has cut diplomatic ties, and its leader said nobody there surrenders.",
+   "why": "It is the biggest known US military action against Cuba since the 1961 Bay of Pigs invasion. Mexico, Brazil, Russia and China condemned it, and Britain said it cannot support it.",
+   "next": "The UN Security Council holds emergency talks on the strikes today, and Trump has threatened further attacks.",
+   "link": "https://www.wired.com/story/everything-we-know-about-the-us-attack-on-cuba/",
    "sides": {
     "aLabel": "Supporters",
-    "a": "Secretary of State Rubio called the strike targeted and successful, and several Florida Republicans backed it as pressure on Cuba's communist government.",
+    "a": "The White House and Republicans such as Rep. Nicole Malliotakis say Cuba's drones and missiles were a real threat close to US shores and had to be removed.",
     "bLabel": "Critics",
-    "b": "Democrats including Rep. Pramila Jayapal called it an illegal, dangerous escalation, and Sen. Mike Lee asked why Congress was not asked to authorize force."
+    "b": "Democrats, some legal experts and US allies say the White House has shown no evidence of an imminent threat, and some drone experts doubt the drones could hit the US."
    }
   },
   {
-   "cat": "tech",
-   "t": "Trump won't sign AI chip export bill, but lets it become law",
-   "sources": 4,
-   "what": "Trump said he will not sign the Export Controls Modernization Act, which Congress passed unanimously, but he will let it move forward. The bill bans Nvidia Blackwell chip sales to China and requires exported chips to carry location-checking technology.",
-   "why": "It locks in tougher limits on US AI chips going to China, a big deal for Nvidia and the chip trade. China warned of global economic chaos over the law.",
-   "next": "The bill is set to become law on Jan. 1 without his signature.",
-   "link": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him",
+   "cat": "us",
+   "t": "Democrats plan to rein in Trump on Cuba",
+   "sources": 3,
+   "what": "Congressional Democrats are pushing a war powers measure to stop further military action in Cuba. They take control of Congress on Jan. 3 and plan hearings on the White House's reasons for the strikes.",
+   "why": "It sets up an early clash between the president and the new Democratic majority over who decides on war. Republicans are split too, and former Rep. Marjorie Taylor Greene criticized the strikes.",
+   "next": "Watch for a war powers vote soon after the new Congress is sworn in on Sunday.",
+   "link": "https://thehill.com/homenews/6305054-democrats-limit-trump-cuba-strikes/",
    "sides": {
-    "aLabel": "Backers in Congress",
-    "a": "Lawmakers from both parties say tighter rules are needed to stop advanced AI chips from being smuggled or diverted to China.",
-    "bLabel": "The White House",
-    "b": "Trump says the bill is not necessary and would do serious damage to the US relationship with China."
+    "aLabel": "Democrats",
+    "a": "They say the Constitution gives Congress the power to declare war and that the president must get approval before more strikes.",
+    "bLabel": "Administration",
+    "b": "The White House says the president acted within his power to protect Americans and US shipping from an urgent threat."
    }
-  },
-  {
-   "cat": "world",
-   "t": "Student-backed professor wins Serbia's presidency",
-   "sources": 5,
-   "what": "Chemistry professor and political newcomer Radomir Saicic declared victory in Serbia's presidential election. Preliminary data from pollster CRTA gave him 83.7% of the vote.",
-   "why": "It caps a historic change of power driven by a student-led protest movement that won elections in October.",
-   "next": "Official results are next, then a handover of the presidency.",
-   "link": "https://www.aljazeera.com/news/2026/12/28/who-is-radomir-saicic-serbias-new-president?traffic_source=rss"
   },
   {
    "cat": "asia",
-   "t": "Sheikh Hasina's planned return divides Bangladesh",
-   "sources": 3,
-   "what": "Former Prime Minister Sheikh Hasina is trying to return to Bangladesh, where she faces a death sentence. Her supporters put up barricades in a border town as police increased security.",
-   "why": "Her return could set off unrest in a country still split over her rule and fall.",
-   "next": "Watch whether she tries to cross the border and how police respond.",
-   "link": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
-   "sides": {
-    "aLabel": "Her supporters",
-    "a": "Awami League activists say she should be allowed home, and they are rallying in the border town ahead of her return.",
-    "bLabel": "The authorities",
-    "b": "Bangladesh has barred her from returning, and she faces a death sentence there."
-   }
+   "t": "Hasina's failed return strains Bangladesh and India",
+   "sources": 4,
+   "what": "Ousted Bangladeshi leader Sheikh Hasina tried to cross back into Bangladesh from India by land and failed. Bangladesh said it has grave concerns that Indian officials helped her.",
+   "why": "Hasina faces a death sentence at home, and the episode deepens the rift between Dhaka and New Delhi. She says she will try again.",
+   "next": "Watch how India answers Bangladesh's accusation.",
+   "link": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o"
   },
   {
-   "cat": "sports",
-   "t": "Arsenal held 1-1 at Crystal Palace as title lead shrinks",
-   "sources": 2,
-   "what": "Arsenal went ahead in the 71st minute but Crystal Palace came back to draw 1-1 on Sunday. It was another dropped result for the Premier League leaders.",
-   "why": "Their lead at the top keeps shrinking, and critics say their attack is too dull to win the title.",
-   "next": "Arteta's side has little time to recover with festive fixtures coming fast, and pundits want January signings.",
-   "link": "https://www.espn.com/soccer/story/_/id/50899323/arsenal-premier-league-crystal-palace-title-bid"
+   "cat": "world",
+   "t": "Putin takes responsibility for missile over Finland",
+   "sources": 3,
+   "what": "Putin said a Russian cruise missile that entered Finnish airspace last week was caused by a technical malfunction, and he took responsibility for it.",
+   "why": "A near-apology to a NATO country is very rare for Putin. Some analysts question whether it was really an accident.",
+   "next": "Watch whether Finland and NATO accept the explanation or demand more.",
+   "link": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile"
+  },
+  {
+   "cat": "cyber",
+   "t": "HaloPSA zero-day exploited one day after disclosure",
+   "sources": 3,
+   "what": "Hackers are exploiting Halo2Shell, a critical flaw in the HaloPSA platform that IT service providers use, after exploit code went public. Halo patched its hosted servers and told self-hosted customers to go offline until they patch.",
+   "why": "IT service providers hold keys to many client networks, so one hacked server can lead to many victims. The gap between disclosure and attack is now about one day.",
+   "next": "Expect more attacks on unpatched self-hosted servers this week.",
+   "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"
   }
  ],
  "world": [
   {
-   "region": "Africa",
-   "t": "Sudan recalls its ambassador to Ethiopia",
-   "s": "Sudan accuses Ethiopia of backing the paramilitary RSF in its civil war as fighting grows along their border.",
-   "link": "https://www.bbc.co.uk/news/articles/crwyywj9gn5lo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "region": "Africa",
-   "t": "Boko Haram kills 56 Chad soldiers",
-   "s": "The attack near the Niger border in the Lake Chad region comes amid a rise in jihadist violence in West Africa.",
-   "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "region": "Middle East",
-   "t": "Gaza hospitals lose power as fuel runs out",
-   "s": "Generators failed at two of Gaza's main hospitals for lack of fuel, and an Israeli attack killed one person.",
-   "link": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail?traffic_source=rss"
-  },
-  {
-   "region": "Middle East",
-   "t": "Beirut flights to resume after protests",
-   "s": "Street protests in the worst showdown between Hezbollah and Lebanon's government in years had stopped air travel, forcing travelers to walk with their bags.",
-   "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "region": "Asia",
-   "t": "Pakistan bans Al Jazeera",
-   "s": "Pakistan banned the network partly over its coverage of a militant attack, and Al Jazeera says the move hurts press freedom.",
-   "link": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss"
-  },
-  {
    "region": "Americas",
-   "t": "Landslides kill at least 17 in Ecuador",
-   "s": "Torrential rain set off landslides in Esmeraldas province, and rescuers are searching for survivors.",
-   "link": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss"
+   "t": "Cuba strikes split Latin America",
+   "s": "Mexico and Brazil joined Russia and China in calling the US attack a breach of international law, while other governments in the region took a softer line.",
+   "link": "https://www.france24.com/en/video/20261229-us-strikes-on-cuba-divide-latin-america"
   },
   {
    "region": "Europe",
-   "t": "Paris landmark store BHV closes for good",
-   "s": "The historic department store in central Paris shut its doors on Sunday after generations of business.",
-   "link": "https://www.france24.com/en/video/20261228-bazar-no-more-historic-paris-department-store-bhv-shuts-for-good"
+   "t": "Britain says it cannot support the Cuba strikes",
+   "s": "The UK government said it has seen no evidence to justify the attack and is pushing for de-escalation and diplomacy.",
+   "link": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband"
+  },
+  {
+   "region": "Middle East",
+   "t": "US destroys Iranian sea drone near Hormuz",
+   "s": "The US military said it struck an Iranian sea drone that may have been trying to lay mines in the Strait of Hormuz, a key route for the world's oil.",
+   "link": "https://thehill.com/policy/defense/6305194-us-military-destroys-iranian-sea-drone/"
+  },
+  {
+   "region": "Middle East",
+   "t": "Storm floods tents in Gaza",
+   "s": "Gaza officials warned that 230,000 families are at risk of flooding as heavy rain soaks tent camps.",
+   "link": "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger"
+  },
+  {
+   "region": "Africa",
+   "t": "Sudan accuses Ethiopia of backing the RSF",
+   "s": "Sudan's army says the RSF paramilitary has gathered fighters and weapons on the Ethiopian border, and the UN warned of alarming reports as fighting spreads.",
+   "link": "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf"
+  },
+  {
+   "region": "Asia",
+   "t": "Kashmir gets its heaviest snow in a decade",
+   "s": "Snowfall in Indian-administered Kashmir has passed the total of any winter in the past ten years, the weather department says.",
+   "link": "https://www.bbc.co.uk/news/videos/cqj9914kk88ko"
   }
  ],
- "market": "US stock futures slipped on the Cuba strike, with chip stocks leading losses after the export bill news, while oil prices rose. Bitcoin fell back to about $48,500 as traders also watched $1.66 billion in coins move from Mt. Gox-linked wallets.",
+ "market": "Wall Street mostly took the Cuba strikes in stride on Monday, though the news weighed on stocks. The 10-year Treasury yield is above 5%, the dollar is near a 21-month high, and bitcoin is holding near $48,500.",
  "business": [
   {
-   "t": "Chip stocks slide as export limits look permanent",
-   "s": "MarketWatch says tech stocks were already falling before the Cuba strike, as US chip restrictions now look here to stay going into the year's final trading week.",
-   "link": "https://www.marketwatch.com/story/u-s-strikes-cuba-why-tech-stocks-were-already-falling-04261818?mod=mw_rss_topstories"
+   "t": "Weak Treasury auctions drag bond markets",
+   "s": "Soft demand at US government debt sales is pulling global bond prices lower, as heavy AI spending, record deficits and inflation worries push yields up.",
+   "link": "https://www.marketwatch.com/story/how-weak-u-s-treasury-auctions-are-leading-global-bond-markets-lower-7288639a"
   },
   {
-   "t": "China warns of global economic chaos over US chip law",
-   "s": "Beijing pushed back on the bill, and Trump has said the law would likely cause a large-scale trade war.",
-   "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+   "t": "OpenAI could lead a 2027 IPO wave",
+   "s": "After a big year for listings, OpenAI, Databricks, Lambda AI and Nscale are seen as possible IPO candidates next year.",
+   "link": "https://www.marketwatch.com/story/openai-may-lead-the-next-big-wave-of-ipos-after-a-historic-2026-on-wall-street-f078a2d0"
   },
   {
-   "t": "Bitcoin slips to $48.5K as the holiday rally fades",
-   "s": "Bitcoin has fallen between Christmas and New Year's Eve in seven of the past 10 years.",
-   "link": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "t": "Singapore charges Megaspeed in Nvidia chip case",
+   "s": "Singapore charged the firm over the alleged illegal transfer of about $162 million in servers with Nvidia chips, a case separate from the US export probe.",
+   "link": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/"
   },
   {
-   "t": "Nomura sells crypto arm Laser Digital to Marex",
-   "s": "The Japanese bank says it will keep growing its digital asset business despite the sale of the unit, which had trading losses in late 2025.",
-   "link": "https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "t": "Bitcoin ETFs see $449 million in three days",
+   "s": "US spot bitcoin funds extended a Christmas recovery, even as they head for their first year of net outflows.",
+   "link": "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day"
   },
   {
-   "t": "UK Boxing Day shopper traffic down 11%",
-   "s": "MRI Software data show foot traffic at UK retail spots fell 11% from last year.",
-   "link": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss"
+   "t": "$1.66 billion in bitcoin moves from Mt. Gox wallets",
+   "s": "Bitcoin slipped from two-week highs as traders weighed the Cuba strikes and a large transfer from wallets tied to the failed Mt. Gox exchange.",
+   "link": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week"
   }
  ],
  "tech": [
   {
-   "t": "Google adds guardrails so Gemini won't weaken cryptography",
-   "s": "Google says it is limiting Gemini from helping weaken encryption, a rare case of a tech firm restricting a model's skills for safety.",
-   "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+   "t": "Trump lets AI chip export bill become law unsigned",
+   "s": "Trump called the bill limiting China's access to advanced AI chips misguided but said he will let it become law without his signature.",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
   },
   {
-   "t": "Google's surprise AI comeback",
-   "s": "After missed deadlines and a selloff in Alphabet shares, MarketWatch says Gemini models are back in the AI race, for now.",
-   "link": "https://www.marketwatch.com/story/google-just-pulled-off-a-surprising-ai-comeback-heres-how-67907b40?mod=mw_rss_topstories"
+   "t": "Anthropic pulls device-scanning module from Claude Desktop",
+   "s": "After critics called it spyware, Anthropic removed an undisclosed module that gathered information about some users' devices.",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
   },
   {
-   "t": "Sanders pushes for immediate AI rules",
-   "s": "Sen. Bernie Sanders renewed calls for Congress to pass AI guardrails right away, citing the urgency of the moment.",
-   "link": "https://thehill.com/homenews/senate/6303393-bernie-sanders-immediate-ai-regulation/"
+   "t": "Google blocks Gemini from cracking encryption",
+   "s": "Google is adding safeguards so its newest Gemini models cannot be used to break widely used encryption, following similar moves by OpenAI and Anthropic.",
+   "link": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html"
   },
   {
-   "t": "Dutch court bans sales of Meta's camera glasses",
-   "s": "The court said smart glasses with built-in cameras can lead to large-scale privacy breaches.",
-   "link": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/"
+   "t": "Experts doubt Cuba's 'dangerous' drones",
+   "s": "Images shared by the administration show drones with limited range, including what looks like a $200 hobby drone from China, experts told Wired.",
+   "link": "https://www.wired.com/story/the-truth-about-cubas-dangerous-drone-program/"
   }
  ],
  "cyber": [
   {
-   "t": "PaperCut NG/MF zero-days exploited in AI-assisted attacks",
-   "s": "Attackers are exploiting unpatched flaws in PaperCut print management servers, and the vendor says patches arrive Dec. 28.",
-   "link": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
-   "action": "Take PaperCut servers off the internet until patched, then patch today and check logs."
+   "t": "Citrix cloud breach exposes credentials and API keys",
+   "s": "An attacker used a known Apache Axis flaw to break into Citrix Endpoint Management cloud on Christmas Eve and stole customer data.",
+   "link": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+   "action": "All Citrix Endpoint Management customers should rotate API keys, tokens and credentials now."
   },
   {
-   "t": "Critical Apache ActiveMQ flaw allows no-login code execution",
-   "s": "Any ActiveMQ Classic broker that keeps a WebSocket connector enabled can be taken over without credentials.",
-   "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
-   "action": "Disable unused WebSocket transports and apply the fixed release."
+   "t": "CISA adds SonicWall, Movable Type and Rocket flaws to KEV",
+   "s": "CISA confirmed active attacks on a SonicWall SMA 1000 auth bypass and two other flaws, and gave federal agencies until Thursday to fix them.",
+   "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+   "action": "Patch SMA 1000 appliances and check logs for unusual logins."
   },
   {
-   "t": "Halo pulls hosted HaloPSA offline after public exploit",
-   "s": "A published exploit chain with working proof-of-concept code lets attackers run code on HaloPSA servers without signing in.",
-   "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
-   "action": "Self-hosted HaloPSA users should restrict access and watch for vendor fixes."
+   "t": "PaperCut patches zero-days chained for code execution",
+   "s": "Attackers chained up to four flaws in PaperCut NG and MF print servers; fixes are in versions 26.0.8 and 25.0.15.",
+   "link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+   "action": "Update PaperCut and take print servers off the open internet."
   },
   {
-   "t": "Intruder breached Mistral AI's Vibe sandboxes",
-   "s": "An attacker reached some Vibe sandboxes in early November, possibly exposing customer source code, files and session histories.",
-   "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
-   "action": "Affected users should rotate any secrets or API keys stored in sandboxes."
+   "t": "Ansible Galaxy breached to steal GitHub tokens",
+   "s": "Attackers uploaded malicious collections to the Ansible Galaxy registry to steal credentials, and Red Hat took the hub offline.",
+   "link": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+   "action": "Review recent Galaxy installs and revoke GitHub OAuth tokens used in automation."
   },
   {
-   "t": "Vodafone breach exposes bank details of some UK customers",
-   "s": "Vodafone says fewer than 25,000 UK customers may have had personal data, bank account details and partial payment data exposed.",
-   "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
-   "action": "Expect phishing that cites the breach; verify any 'Vodafone' contact."
+   "t": "Blackboard confirms breach behind LMS outage",
+   "s": "Blackboard took its learning system offline after a breach that hit some customer environments.",
+   "link": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+   "action": "Students and staff should watch for phishing that uses the outage as bait."
   },
   {
-   "t": "Springer Nature takes systems offline after cyberattack",
-   "s": "The academic publisher detected the attack on Christmas Eve and shut some platforms while it investigates.",
-   "link": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/"
+   "t": "Mistral AI warns Vibe users to rotate credentials",
+   "s": "Attackers got into customers' Vibe sandboxes in early November, the AI company said.",
+   "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+   "action": "Rotate any secrets stored in or used by Vibe sandboxes."
   }
  ],
  "science": [
   {
-   "t": "Astronauts finish six-hour spacewalk to fix ISS pump",
-   "s": "Anil Menon and Joshua Kutryk worked outside the space station for hours on a faulty pump.",
-   "link": "https://www.bbc.co.uk/news/videos/cmx22pryr93yo?at_medium=RSS&at_campaign=rss"
+   "t": "Third spacewalk to fix broken ISS pump",
+   "s": "NASA's Anil Menon and Canada's Joshua Kutryk went outside the space station Tuesday for a third try at repairing a pump.",
+   "link": "https://www.france24.com/en/science/20261229-two-astronauts-complete-third-spacewalk-to-fix-broken-iss-pump"
   },
   {
-   "t": "Invisible far-UVC light could make indoor air safer",
-   "s": "MIT Technology Review looks at a type of ultraviolet light that can kill airborne viruses like flu indoors.",
-   "link": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/"
+   "t": "First Denisovan forearm bone found",
+   "s": "Scientists found a 140,000-year-old forearm bone from the mysterious human relative in a cave in southwest China.",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm"
   },
   {
-   "t": "Blocking one protein boosts the immune attack on cancer",
-   "s": "Scientists found that blocking a single protein can reprogram immune cells to better find and kill cancer.",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261222011858.htm"
+   "t": "Quadrantid meteor shower peaks Jan. 3-4",
+   "s": "Sky watchers can expect bright fireball meteors to start the new year.",
+   "link": "https://www.bbc.co.uk/news/videos/c6qxx005l8xlo"
   }
  ],
  "sports": [
   {
    "sport": "NFL",
-   "t": "Chiefs 20, 49ers 9",
-   "s": "Patrick Mahomes led Kansas City to a home win over San Francisco.",
-   "link": "https://www.espn.com/nfl/game/_/gameId/401873153/49ers-chiefs"
-  },
-  {
-   "sport": "NFL",
-   "t": "Jets 34, Patriots 0; Jaguars beat Cowboys 30-24",
-   "s": "The Jets shut out New England, and Jacksonville won in Dallas on Sunday night.",
-   "link": "https://www.espn.com/nfl/game/_/gameId/401873151/patriots-jets"
-  },
-  {
-   "sport": "Premier League",
-   "t": "Man United 2, Nottingham Forest 0; Chelsea win 3-1 at Coventry",
-   "s": "United's win eases relegation fears, and coach Mauricio Pochettino told players to stay calm.",
-   "link": "https://www.espn.com/soccer/story/_/id/50899140/man-united-nottingham-forest-win-mauricio-pochettino"
+   "t": "Lions 17, Giants 10",
+   "s": "Gibbs scored two touchdowns as Detroit (12-3) held on Monday night, setting up a game with the Bears.",
+   "link": "https://www.espn.com/nfl/game/_/gameId/401873155/giants-lions"
   },
   {
    "sport": "NBA",
-   "t": "76ers 119, Clippers 117",
-   "s": "Tyrese Maxey broke out of a slump with a season-high 39 points and seven 3-pointers.",
-   "link": "https://www.espn.com/nba/story/_/id/50898632/tyrese-maxey-scores-season-high-39-points-76ers-win-vs-clippers"
+   "t": "Celtics 134, Cavaliers 120",
+   "s": "Payton Pritchard hit seven 3-pointers for 28 points as Boston won its 12th straight.",
+   "link": "https://www.espn.com/nba/game/_/gameId/401910208/cavaliers-celtics"
+  },
+  {
+   "sport": "NHL",
+   "t": "Ovechkin reaches 1,700 points as Capitals beat Oilers 4-2",
+   "s": "Chychrun scored in his return for Washington.",
+   "link": "https://www.espn.com/nhl/game/_/gameId/401893015/oilers-capitals"
   },
   {
    "sport": "College football",
-   "t": "UCF 24, Minnesota 3 in the Cactus Bowl",
-   "s": "UCF ended Minnesota's nine-game bowl winning streak.",
-   "link": "https://www.espn.com/college-football/game/_/gameId/401874422/minnesota-ucf"
+   "t": "Arizona 24, Duke 14 in the Holiday Bowl",
+   "s": "Noah Fifita finished his career with a win for No. 14 Arizona.",
+   "link": "https://www.espn.com/college-football/game/_/gameId/401915453/duke-arizona"
   },
   {
-   "sport": "UFC",
-   "t": "Dustin Poirier says he has 'irreversible' brain damage",
-   "s": "The retired UFC star said his fighting career caused lasting harm to his brain.",
-   "link": "https://www.espn.com/mma/story/_/id/50867706/ex-ufc-star-poirier-says-irreversible-brain-damage"
+   "sport": "College football",
+   "t": "CFP quarterfinals start Wednesday",
+   "s": "Miami plays Utah in the Fiesta Bowl, and Rose Bowl organizers say safety comes first with heavy rain expected for Texas vs Wake Forest.",
+   "link": "https://www.espn.com/college-football/story/_/id/50902331/playoff-quarterfinal-megapreview"
+  },
+  {
+   "sport": "Premier League",
+   "t": "Arsenal draw 1-1 at Palace, Man City lead by 4",
+   "s": "A late Crystal Palace goal cost Arsenal, and City visit Everton tonight.",
+   "link": "https://www.espn.com/soccer/match/_/gameId/401878735/arsenal-crystal-palace"
   }
  ],
  "calendar": [
   {
-   "when": "Mon 1:00 PM",
-   "t": "FAA ban on US flights over Cuba set to expire; Military Bowl: Army vs. Virginia Tech"
-  },
-  {
-   "when": "Mon 4:00 PM",
-   "t": "Holiday Bowl: Duke vs. Arizona (Duke QB Walker Eget out)"
-  },
-  {
-   "when": "Mon 7:15 PM",
-   "t": "Monday Night Football: Giants at Lions"
+   "when": "Tue (time TBA)",
+   "t": "UN Security Council emergency meeting on the US strikes on Cuba"
   },
   {
    "when": "Tue 2:15 PM",
-   "t": "Premier League: Man City at Everton"
+   "t": "Premier League: Everton vs Man City"
   },
   {
-   "when": "Tue 8:00 PM",
-   "t": "Alamo Bowl: Houston vs. Oregon"
+   "when": "Wed 6:30 PM",
+   "t": "CFP quarterfinal, Fiesta Bowl: Miami vs Utah"
   },
   {
-   "when": "Thu Jan 1",
-   "t": "AI chip export bill becomes law without Trump's signature"
+   "when": "Thu",
+   "t": "Guterres's last day as UN chief; CISA deadline for agencies to fix the SonicWall flaw"
+  },
+  {
+   "when": "Thu 7:15 PM",
+   "t": "NFL: Ravens at Bengals"
+  },
+  {
+   "when": "Fri 11:00 AM",
+   "t": "CFP quarterfinals: Iowa vs Notre Dame (Cotton), 3 PM BYU vs Georgia (Peach), 7 PM Texas vs Wake Forest (Rose)"
+  },
+  {
+   "when": "Sun",
+   "t": "New Congress sworn in; Democrats take control"
   }
  ],
  "number": {
-  "n": "32",
-  "s": "Precision-guided bombs Trump said US forces dropped on military targets at the port of Havana."
+  "n": "1961",
+  "s": "Monday's strikes were the biggest known US military action against Cuba since the Bay of Pigs invasion that year."
  },
  "learn": {
-  "term": "Becoming law without a signature",
-  "text": "Normally a bill becomes law if a president does not sign it within 10 days, not counting Sundays, while Congress is in session. Trump is using that path for the chip bill: he won't sign it, but he won't veto it either. AP says it is only the third bill to become law without his signature across his two terms."
+  "term": "KEV catalog",
+  "text": "CISA's Known Exploited Vulnerabilities catalog lists flaws that attackers are actually using, not just ones that could be used. When a bug is added, federal agencies get a hard deadline to fix it. Many companies use the list to decide what to patch first."
  },
  "focus": {
-  "title": "Patch PaperCut today",
-  "text": "Attackers are using AI-assisted tools to exploit zero-day flaws in PaperCut NG/MF, print software common on college campuses and in offices. PaperCut says to cut servers off the internet until patches land on Dec. 28. If your school or job runs PaperCut, tell IT, and learn to spot exposed print servers before attackers do.",
-  "link": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/"
+  "title": "Patch windows are now one day",
+  "text": "HaloPSA's Halo2Shell flaw was under attack a day after it went public, and PaperCut and SonicWall bugs were exploited too. The lesson: know what you run that faces the internet, and be ready to patch or pull it offline within hours, not weeks. Practice by listing every exposed service on a lab or home network.",
+  "link": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/"
  },
  "plan": [
   {
    "time": "7:00",
    "title": "Morning news",
-   "detail": "NPR's Up First weekend episode to start your day; check the Cuba headlines above first.",
+   "detail": "Start with NPR's quick morning briefing.",
    "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/e211d0f7-3485-4711-ba54-7121f2b2898d/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=e211d0f7-3485-4711-ba54-7121f2b2898d&feed=HMwRVgVt&t=podcast&e=nx-s1-6090060&p=510318&d=1488&size=23822506",
    "epTitle": "Why trying an old goal may be the secret to success",
    "show": "Up First from NPR",
@@ -307,7 +300,7 @@
   {
    "time": "7:30",
    "title": "Cyber briefing",
-   "detail": "CyberWire Daily's holiday encore on the hidden risks of system integration.",
+   "detail": "A short security episode before class or work.",
    "audio": "https://pdst.fm/e/pdrl.fm/85df76/traffic.megaphone.fm/CYBW3945570314.mp3",
    "epTitle": "The hidden risks of system integration. [Encore] [T-Minus: Space-Cyber Briefing]",
    "show": "CyberWire Daily",
@@ -315,73 +308,73 @@
   },
   {
    "time": "8:15",
-   "title": "Commute: the chip fight",
-   "detail": "No Priors talks with Nvidia's Jensen Huang, the CEO at the center of today's chip export law.",
-   "audio": "https://traffic.megaphone.fm/PDP9010028082.mp3",
-   "epTitle": "A Conversation with Jensen Huang: Rebuilding Trust Through Action",
-   "show": "No Priors: Artificial Intelligence | Technology | Startups",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8f/46/88/8f4688ec-087f-28a1-7f6d-0d401d2e8a00/mza_14043856542292072583.jpg/600x600bb.jpg"
+   "title": "Commute: geopolitics",
+   "detail": "Big-power strategy, useful context for a week of US strikes and Russian missile scares.",
+   "audio": "https://mcdn.podbean.com/mf/web/udd5cdhtm2gctbmn/261221_FAI_Kevin_Rudd_v270l5b.mp3",
+   "epTitle": "The World Xi Wants: A Conversation with Kevin Rudd",
+   "show": "The Foreign Affairs Interview",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/d3/47/d6/d347d6a6-6732-2349-0801-f1c76c9e3e69/mza_13598977958412175792.jpg/600x600bb.jpg"
   },
   {
-   "time": "12:30",
+   "time": "12:00",
    "title": "Lunch read",
-   "detail": "The Guardian on why the US attacked Cuba and what might happen next.",
-   "link": "https://www.theguardian.com/world/2026/dec/28/why-has-the-us-attacked-cuba-and-what-might-happen-next"
+   "detail": "What experts see in the Cuba drone images the White House shared.",
+   "link": "https://www.wired.com/story/the-truth-about-cubas-dangerous-drone-program/"
   },
   {
-   "time": "6:00 PM",
-   "title": "Investor evening",
-   "detail": "In Good Company: KKR co-founder Henry Kravis on building KKR and lessons from failed deals.",
+   "time": "17:30",
+   "title": "Tech and AI",
+   "detail": "Hugging Face's CEO on an OpenAI hack, Nvidia and open source.",
+   "audio": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/FAUDIO_Clement_INT.mp3?dest-id=1928300",
+   "epTitle": "Hugging Face CEO: Inside the OpenAI Hack, Selling to Nvidia & Fighting for Open Source",
+   "show": "All-In with Chamath, Jason, Sacks & Friedberg",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts124/v4/c7/d2/92/c7d292ea-44b3-47ff-2f5e-74fa5b23db6c/mza_7005270671777648882.png/600x600bb.jpg"
+  },
+  {
+   "time": "20:00",
+   "title": "Think like an investor",
+   "detail": "KKR co-founder Henry Kravis on building a firm and learning from failed deals.",
    "audio": "https://sphinx.acast.com/p/open/s/622618c7057f3400120d15db/e/6b2c155b8a8d60a8b9c3145b/media.mp3",
    "epTitle": "Henry Kravis: Building KKR, Lessons from Failed Deals and What Keeps Him Humble",
    "show": "In Good Company with Nicolai Tangen",
    "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/af/15/3b/af153bc2-ac63-15c9-1c2c-eb3a18d3be41/mza_11202993549404231995.jpeg/600x600bb.jpg"
-  },
-  {
-   "time": "9:00 PM",
-   "title": "Wind down",
-   "detail": "Lex Fridman on AI agents, Claude Code and the future of programming.",
-   "audio": "https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3",
-   "epTitle": "#507 – Anthropic, Claude, Claude Code, AI Agents & the Future of Programming",
-   "show": "Lex Fridman Podcast",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ea/42/d7/ea42d7b1-8d4e-dd97-da5d-c508756550ca/mza_16782152345430036863.jpg/600x600bb.jpg"
   }
  ],
  "skill": {
-  "title": "Audit an ActiveMQ WebSocket setup",
-  "text": "In a lab VM, run Apache ActiveMQ Classic in Docker. Open conf/activemq.xml and find the transportConnectors: note whether a ws:// connector (often port 61614) is enabled. Scan it with nmap -sV -p 61614,61616,8161, then disable the WebSocket connector and confirm the port closes. Write two lines on how you would find this across a company network.",
-  "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html"
+  "title": "Check your IPv6 firewall",
+  "text": "The BunkerBuster Linux flaw shows IPv6 traffic can reach services your firewall meant to block. On a Linux VM, run ss -tlnp to list listening services, then compare iptables -L -n with ip6tables -L -n (or nft list ruleset). From another machine, scan the VM's IPv6 address with nmap -6 and write down any port that is open on IPv6 but closed on IPv4.",
+  "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html"
  },
  "quiz": [
   {
-   "q": "What did Trump say the US hit in Cuba?",
+   "q": "What did the US strike in Havana on Monday?",
    "options": [
-    "Havana's airport",
-    "Military sites and a naval shipyard at the port of Havana",
-    "A Cuban oil refinery"
+    "An oil refinery",
+    "A naval shipyard",
+    "The airport"
    ],
    "a": 1,
-   "why": "Trump and Hegseth said the strike targeted drone and missile assets at a Havana naval shipyard."
+   "why": "US airstrikes hit a naval shipyard in the Cuban capital."
   },
   {
-   "q": "When does the AI chip export bill become law?",
+   "q": "Which product's Halo2Shell flaw was exploited a day after disclosure?",
    "options": [
-    "Jan. 1",
-    "Feb. 1",
-    "Only if Trump signs it"
+    "HaloPSA",
+    "PaperCut",
+    "Citrix"
    ],
    "a": 0,
-   "why": "Trump said he won't sign it, and it becomes law Jan. 1 without his signature."
+   "why": "Halo told self-hosted HaloPSA customers to go offline until they patch."
   },
   {
-   "q": "What does PaperCut advise until patches are applied?",
+   "q": "How many straight games have the Celtics won?",
    "options": [
-    "Reboot daily",
-    "Disconnect servers from the internet",
-    "Turn off printing"
+    "7",
+    "10",
+    "12"
    ],
-   "a": 1,
-   "why": "PaperCut says to take servers offline from the internet until the Dec. 28 patches."
+   "a": 2,
+   "why": "Boston beat Cleveland 134-120 for its 12th straight win."
   }
  ]
 }
