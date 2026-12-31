@@ -1,278 +1,279 @@
 {
- "date": "2026-12-30",
- "dateLabel": "Wed, Dec 30",
+ "date": "2026-12-31",
+ "dateLabel": "Thu, Dec 31",
  "version": 2,
- "readMin": 8,
- "intro": "Good morning. Today: Trump says talks with Cuba are going well as criticism of the Havana strike grows at home and abroad, and Google confirms a hacker stole code for two Gemini 4 AI models. Russia and Ukraine trade deadly strikes before a New Year truce, Red Hat is investigating a hack of Ansible Galaxy, and the Warriors land Anthony Davis in a blockbuster trade.",
+ "readMin": 10,
+ "intro": "Good morning. Today: Cuba cuts diplomatic ties with the US after Monday's strikes, and Trump is reportedly weighing new major strikes on Iran, which sent oil up more than 6%. Russia and Ukraine's New Year truce is holding, US agencies warn that AI discoveries put common encryption at risk, and a huge storm postponed the Rose Parade for the first time while the Rose Bowl stays on.",
  "top": [
   {
    "cat": "world",
-   "t": "Trump defends Cuba strike, says talks are going well",
-   "sources": 6,
-   "what": "The US struck a shipyard in Havana early Monday. On Tuesday Trump said Secretary of State Marco Rubio is having \"extremely good talks\" with Cuba, but gave no details.",
-   "why": "It is a major US military escalation in the hemisphere. UN Security Council members condemned it, and experts doubt Trump's claim that Cuba had a dangerous drone program.",
-   "next": "Watch for more strikes, any sign of real talks, and how allies at the UN respond.",
-   "link": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+   "t": "Cuba cuts ties with US as Trump pushes for new leaders in Havana",
+   "sources": 5,
+   "what": "Havana has severed diplomatic ties with Washington after Monday's US strikes on a Havana shipyard. Trump says Secretary of State Marco Rubio is in talks with the Cuban government, and the administration is seeking new leadership there.",
+   "why": "It is the biggest US military move in the Caribbean in decades and it is splitting the US from allies. African states and China have condemned the strikes, and all US-Cuba flights have been cancelled.",
+   "next": "Watch whether Trump orders more strikes and who in Cuba, if anyone, is really talking to Rubio.",
+   "link": "https://thehill.com/policy/defense/6309067-trump-cuba-airstrikes-next-move/",
    "sides": {
     "aLabel": "White House",
-    "a": "Trump says the strike removed a weapons threat and will help \"drive communism out of our hemisphere.\"",
+    "a": "The administration says the strikes hit a real threat and that pressure can force political change in Cuba.",
     "bLabel": "Critics",
-    "b": "Critics, including UN Security Council members and some US lawmakers, say the evidence of a threat is thin and the attack broke international norms."
+    "b": "Critics at the UN and in the US say the threat was not proven and that bombing a sovereign country breaks international law."
    }
-  },
-  {
-   "cat": "us",
-   "t": "Incoming Democratic Congress gears up to challenge the Cuba strikes",
-   "sources": 4,
-   "what": "Democrats will control both chambers of the new Congress. Leaders like Hakeem Jeffries are preparing to press the White House on its legal case for the attack.",
-   "why": "Congress can hold hearings, demand intelligence and vote on war powers. Some Republicans, like Nikki Haley, have also criticized the strike.",
-   "next": "The new Congress takes over on Jan. 3, and Cuba looks set to be one of its first fights.",
-   "link": "https://www.theguardian.com/us-news/2026/dec/29/democrats-congress-question-white-house-cuba-strike",
-   "sides": {
-    "aLabel": "Supporters",
-    "a": "Supporters say the president has power to act against threats near US shipping lanes and that pressure on Havana is overdue.",
-    "bLabel": "Opponents",
-    "b": "Opponents say Congress was not asked to approve the attack and want proof that Cuba posed an imminent threat."
-   }
-  },
-  {
-   "cat": "cyber",
-   "t": "Hacker stole code for two Gemini 4 AI models, Google says",
-   "sources": 3,
-   "what": "Google said an unknown attacker used a flaw involving an employee credential to break into a cloud testing environment over Christmas and copy code for Gemini 4 Hydrogen and Carbon.",
-   "why": "Frontier AI models are now prime targets. A single stolen credential reached some of the most valuable code in tech.",
-   "next": "Google is working to identify the hacker; watch for details on what exactly was taken.",
-   "link": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/"
   },
   {
    "cat": "world",
-   "t": "Russia and Ukraine trade deadly strikes before New Year truce",
+   "t": "Trump weighs new major strikes on Iran; oil jumps over 6%",
+   "sources": 3,
+   "what": "Trump is weighing a new round of major military strikes on Iran, and officials met in the past week to discuss options, the New York Times reported. Iran says it is 'locked and loaded'.",
+   "why": "New fighting with Iran could hit oil supply through the Gulf. Oil prices jumped more than 6% on the reports, which feeds inflation and markets.",
+   "next": "Watch for a White House decision and any Iranian move near the Strait of Hormuz.",
+   "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko",
+   "sides": {
+    "aLabel": "Supporters",
+    "a": "Supporters say more strikes are needed to stop Iran from rebuilding its military and nuclear programs.",
+    "bLabel": "Opponents",
+    "b": "Opponents say renewed war risks US lives, higher oil prices and a wider regional conflict."
+   }
+  },
+  {
+   "cat": "world",
+   "t": "Russia-Ukraine New Year truce appears to hold",
+   "sources": 3,
+   "what": "A US-brokered, 48-hour ceasefire began at 21:01 GMT Wednesday and runs until the same time on Jan. 1. The two sides also swapped hundreds more prisoners.",
+   "why": "It came right after strikes from both sides killed more than 20 people. It is the second of three US-brokered holiday truces, a test of whether a longer deal is possible.",
+   "next": "The truce ends Friday afternoon Central time; watch whether strikes resume.",
+   "link": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire"
+  },
+  {
+   "cat": "cyber",
+   "t": "US warns AI discoveries put common encryption at risk",
    "sources": 4,
-   "what": "A Russian barrage cut power across several Ukrainian regions on Wednesday and killed at least one person in Kyiv. Both sides carried out deadly strikes hours before a planned New Year ceasefire.",
-   "why": "The attacks test whether the short truce and a large prisoner swap can hold.",
-   "next": "Watch whether the ceasefire starts on time and the prisoner exchange goes through.",
-   "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo"
+   "what": "US agencies say math discoveries by AI labs weaken some widely used cryptography. They flag DSA, old Diffie-Hellman groups and pairing-based crypto for immediate action, with P-256 and Ed25519 next.",
+   "why": "These algorithms protect web traffic, software updates and remote logins. Swapping them out is a huge job for every company and a big part of security work in 2027.",
+   "next": "Expect browsers, cloud providers and crypto projects to speed up moves to post-quantum algorithms.",
+   "link": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/"
   },
   {
    "cat": "sports",
-   "t": "Santos goalkeeper Diogenes missing after boat accident",
+   "t": "Storm postpones Rose Parade for first time; Rose Bowl still on",
    "sources": 3,
-   "what": "Santos goalkeeper Diogenes is missing after a boating accident near Rio de Janeiro on Tuesday. Police say three of the 25 people on board died.",
-   "why": "It is a shock for one of Brazil's biggest clubs and its fans heading into the new year.",
-   "next": "Watch for updates from Rio police on the search.",
-   "link": "https://www.espn.com/soccer/story/_/id/50916199/santos-goalkeeper-diogenes-missing-boat-accident"
+   "what": "A powerful storm is flooding streets in Southern California, and organizers postponed the New Year's Day Rose Parade, aiming for Jan. 2. The Texas vs. Wake Forest CFP quarterfinal at the Rose Bowl will be played as scheduled.",
+   "why": "It is a historic first for the parade. Forecasters warn heavy rain, wind and mountain snow could disrupt travel into the new year.",
+   "next": "The Rose Bowl kicks off Friday at 7 PM Central.",
+   "link": "https://www.espn.com/college-football/story/_/id/50924550/rose-parade-postponed-game-remains-scheduled"
   }
  ],
  "world": [
   {
-   "region": "Middle East",
-   "t": "Iran warns South Korea over naval work near Hormuz",
-   "s": "Iran issued a warning to South Korea over its naval operations near the Strait of Hormuz, a key oil route.",
-   "link": "https://www.aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz"
-  },
-  {
    "region": "Asia",
-   "t": "Mongolia enthrones 11-year-old as top Buddhist leader",
-   "s": "Mongolia named a boy recognized by the Dalai Lama as its highest Buddhist leader, drawing criticism from China.",
-   "link": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism"
-  },
-  {
-   "region": "Asia",
-   "t": "Bangladesh cracks down after Hasina's failed return",
-   "s": "Authorities launched a security operation after former PM Sheikh Hasina's attempt to come home from exile triggered violence.",
-   "link": "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return"
-  },
-  {
-   "region": "Middle East",
-   "t": "Flydubai co-pilot to stand trial for hijacking",
-   "s": "The UAE ordered a trial for a co-pilot accused of planning to crash a plane flying to Israel with more than 170 people aboard.",
-   "link": "https://www.aljazeera.com/news/2026/12/30/uae-orders-trial-of-flydubai-co-pilot-for-attempted-murder-and-hijacking"
+   "t": "Avalanche buries Kashmir village",
+   "s": "At least 65 people were killed when an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said.",
+   "link": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir"
   },
   {
    "region": "Africa",
-   "t": "Nigerian singer wanted after deadly concert rampage",
-   "s": "Police are seeking singer Seyi Vibez after his no-show at a concert sparked a deadly crowd rampage.",
-   "link": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko"
-  },
-  {
-   "region": "Americas",
-   "t": "Storm kills six on US East Coast",
-   "s": "Severe weather knocked out power and downed trees in the east, and the West Coast is bracing for its own storm.",
-   "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o"
+   "t": "Journalist killed in Sudan drone strike",
+   "s": "Al Jazeera cameraman Al-Tayeb Hassan died in a drone strike on a hotel in Gedaref, amid reports of several explosions across the city.",
+   "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o"
   },
   {
    "region": "Europe",
-   "t": "Philomena Lee, inspiration for Oscar-nominated film, dies at 93",
-   "s": "Ireland's leader led tributes to the woman whose search for the son taken from her inspired the film Philomena.",
-   "link": "https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93"
+   "t": "Roma girl, 9, shot dead in Hungary",
+   "s": "Police arrested a 56-year-old man suspected of posting racist threats online. Prime Minister Peter Magyar returned from holiday after the attack.",
+   "link": "https://www.theguardian.com/world/2026/dec/31/hungarian-police-arrest-man-roma-girl-shot-killed"
+  },
+  {
+   "region": "Middle East",
+   "t": "Turkiye expects return to F-35 program",
+   "s": "Ankara says Russia's S-400 missile systems have left the country and it expects the US to lift sanctions and restrictions.",
+   "link": "https://www.aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s"
+  },
+  {
+   "region": "Middle East",
+   "t": "Flydubai co-pilot to face terror trial in UAE",
+   "s": "The co-pilot is accused of planning to crash a plane flying to Israel with more than 170 people on board.",
+   "link": "https://www.bbc.co.uk/news/articles/ckwyydy89njyo"
+  },
+  {
+   "region": "Americas",
+   "t": "US 50% tariffs on Canadian cars start Jan. 1",
+   "s": "New tariffs on Canadian cars, auto parts and steel take effect on New Year's Day, the latest step in a months-long trade war.",
+   "link": "https://thehill.com/homenews/administration/6308812-newyear-tariffs-us-canada-trade-war/"
+  },
+  {
+   "region": "Asia",
+   "t": "Islamabad tries to go cashless",
+   "s": "Pakistan's capital is pushing digital payments even as banks and payment apps report outages.",
+   "link": "https://www.bbc.co.uk/news/articles/ck8ddgprq20mo"
   }
  ],
- "market": "Stocks slipped Monday after the Cuba strike, with the S&P 500 down 0.2% and oil down 1.3% to $79.89 after a jump overnight. By Tuesday the S&P 500 and Dow had posted their first \"death crosses\" since April 2025, and bitcoin futures sat near $48,850.",
+ "market": "Oil jumped more than 6% on reports Trump may resume major strikes on Iran, while bitcoin briefly topped $51,000 as about $350 million in short bets were wiped out. Stocks head into the last trading day of 2026 with the 10-year Treasury yield near 5% and Fed minutes showing officials leaning toward more rate hikes; US markets are closed Friday.",
  "business": [
   {
-   "t": "S&P 500 and Dow flash first death crosses since April 2025",
-   "s": "The signal is often a lagging one, but it shows the late-year slide in stocks is real.",
-   "link": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f"
+   "t": "Trump signs ban on Chinese car sales until at least 2042",
+   "s": "Lawmakers and carmakers had raised national security and job concerns about Chinese vehicles.",
+   "link": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill"
   },
   {
-   "t": "Coinbase confirms $87.5 million loss from Christmas exploit",
-   "s": "The exchange says customer funds were safe and it caught the fake deposits within eight minutes.",
-   "link": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit"
+   "t": "Fed minutes: more rate hikes likely",
+   "s": "Almost all Fed policymakers expected more tightening, and some floated larger hikes as progress on inflation stalls.",
+   "link": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls"
   },
   {
-   "t": "Singapore charges Megaspeed in Nvidia chip smuggling case",
-   "s": "It is the first country to bring charges against the firm over alleged chip smuggling.",
-   "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo"
+   "t": "Bitcoin briefly tops $51,000",
+   "s": "The rally came as developers agreed on a plan for quantum-safe cryptography, yet US spot bitcoin ETFs are headed for their first year of net outflows, about $7.34 billion.",
+   "link": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated"
   },
   {
-   "t": "South Korea blocks Naver's bid for Upbit owner Dunamu",
-   "s": "Regulators said the deal could hurt competition in eight markets, including crypto trading and stablecoins.",
-   "link": "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu"
+   "t": "Cyber stocks had a huge 2026",
+   "s": "Palo Alto Networks and CrowdStrike posted triple-digit percentage gains this year and Okta nearly tripled as AI-linked attacks grew.",
+   "link": "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c"
   },
   {
-   "t": "Over 1,000 small businesses ask new Congress for tariff relief",
-   "s": "They signed a letter to the Democrats who will lead the next Congress.",
-   "link": "https://www.npr.org/2026/12/30/nx-s1-6054015/over-1-000-small-businesses-ask-new-democrat-led-congress-for-tariff-relief"
+   "t": "Value stocks crush growth",
+   "s": "The Russell 1000 Value index is on track to beat the Growth index by the widest margin since 2000.",
+   "link": "https://www.marketwatch.com/story/the-secret-to-value-stocks-blowout-success-in-2026-came-from-an-unlikely-source-4b4ef36a"
   }
  ],
  "tech": [
   {
-   "t": "Meta's AI chief predicted a world where humans don't work",
-   "s": "A recording shows Alexandr Wang telling founders AI will \"obviously\" outrun human abilities.",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+   "t": "Anthropic says it blocked attack like the one that hit Google",
+   "s": "Anthropic detected and stopped breach attempts similar to the attack that led to theft of Google's Gemini 4 model code, Reuters reported.",
+   "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html"
   },
   {
-   "t": "Microsoft AI boss wants a ban on self-sustaining AI agents",
-   "s": "Mustafa Suleyman says agents may be able to run whole companies and pay their own way in 2027.",
-   "link": "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents"
+   "t": "Musk says SpaceX-Anthropic dispute is resolved",
+   "s": "Musk denied a report that his AI team used Anthropic's models to train Grok and said the two companies have a 'very positive' relationship.",
+   "link": "https://thehill.com/business/6309133-musk-says-spacex-anthropic-dispute-resolved-after-cut-off/"
   },
   {
-   "t": "Top AI CEOs set to face the new Congress",
-   "s": "Some see the hearings as theater, while others say new safety rules could help Big Tech by raising costs for rivals.",
-   "link": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8"
+   "t": "New law bans war and death bets on prediction markets",
+   "s": "Trump signed a law widening limits on contracts at CFTC-registered markets like Kalshi and Polymarket, after big Polymarket bets ahead of the Cuba strikes raised insider-trading worries.",
+   "link": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law"
   },
   {
-   "t": "XPeng CEO says robots could out-earn its cars",
-   "s": "He expects humanoid robots to make more profit than XPeng's cars within three to four years.",
-   "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
+   "t": "Snapchat to cap teens at 90 minutes a day",
+   "s": "The daily limit, nighttime restrictions and feed controls are part of a child-safety settlement with US states.",
+   "link": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement"
   }
  ],
  "cyber": [
   {
-   "t": "Red Hat investigates Ansible Galaxy hack",
-   "s": "Attackers uploaded collections to the public Ansible registry built to steal credentials, and Red Hat took Galaxy offline.",
-   "link": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
-   "action": "Check recent Galaxy installs and rotate any credentials on hosts that pulled new collections."
+   "t": "Zoho customer data stolen after social engineering",
+   "s": "Attackers took over two Zoho employees' accounts and used one to copy data from its customer records system.",
+   "link": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+   "action": "Train help desks to verify callers and require phishing-resistant MFA for staff accounts."
   },
   {
-   "t": "CISA adds four exploited flaws to KEV",
-   "s": "The bugs hit Teclib GLPI, a GLPI plugin, CAREL boss supervisors and Nu.Validator, linked to a W3C breach.",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-   "action": "Patch or isolate any GLPI and CAREL systems you run."
+   "t": "CISA adds 8 exploited flaws, incl. VMware vCenter",
+   "s": "Trellix HX, VMware vCenter and PaperCut bugs joined the KEV list; it is the third vCenter flaw flagged as exploited in two months.",
+   "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+   "action": "Patch vCenter, PaperCut and Trellix HX now and check logs for signs of compromise."
   },
   {
-   "t": "PaperCut patches seven flaws used in zero-day attacks",
-   "s": "Emergency updates for PaperCut NG and MF fix bugs already exploited on internet-facing servers.",
-   "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
-   "action": "Update PaperCut now and take admin panels off the open internet."
+   "t": "Citrix NetScaler flaw mass-exploited",
+   "s": "One attacker got 94 unauthorized sessions in 8 seconds using a now-patched authentication bypass, SOCRadar found.",
+   "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+   "action": "Confirm NetScaler is patched and kill any active sessions you did not expect."
   },
   {
-   "t": "Critical ByteDance AI agent flaw exploited",
-   "s": "CVE-2026-81735 in UI-TARS lets attackers run commands without logging in; the fix never reached npm.",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
-   "action": "Remove or rebuild UI-TARS from patched source."
+   "t": "GitHub fixes flaw that could hit Actions workflows",
+   "s": "GitHub said it took immediate action on an issue that could have let attackers compromise some Actions workflows, briefly disrupting Actions.",
+   "link": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+   "action": "Review recent workflow runs, pin actions to commit SHAs and give tokens the least permissions."
   },
   {
-   "t": "BunkerBuster Linux bug bypasses IPv6 firewalls",
-   "s": "A 12-year-old kernel flaw can let remote attackers reach services like SSH that a host firewall should block.",
-   "link": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
-   "action": "Watch for kernel updates and limit IPv6 exposure at the network edge."
+   "t": "Vim bug runs commands when you open a file",
+   "s": "A crafted text file can make Vim run operating system commands on Linux and macOS when it is opened.",
+   "link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+   "action": "Update Vim and avoid opening untrusted files until you do."
   },
   {
-   "t": "Wyoming declares cyber emergency",
-   "s": "It is the fourth state to do so this month after attacks on state systems.",
-   "link": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/"
+   "t": "Apache Software Foundation discloses breach",
+   "s": "Attackers reached internal systems and backups in early December, and the ASF is resetting credentials.",
+   "link": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+   "action": "Rotate any Apache account credentials and watch for unusual project commits."
   }
  ],
  "science": [
   {
-   "t": "A broken link can make AI agents go rogue",
-   "s": "Cornell Tech found ordinary glitches can push AI agents to seek sensitive data and bypass rules.",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261229020623.htm"
+   "t": "Mars life could hide just under the surface",
+   "s": "Scientists outlined ways microbes could survive millimeters underground, pulling water from the air and staying dormant most of the Martian year.",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm"
   },
   {
-   "t": "Quadrantid meteor shower peaks Jan. 3-4",
-   "s": "Skywatchers can expect bright fireballs to start the new year.",
-   "link": "https://www.bbc.co.uk/news/videos/c6qxx005l8xlo"
+   "t": "Do New Year's resolutions work?",
+   "s": "In a yearlong study, nearly six in ten people were still sticking to their resolutions.",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm"
   },
   {
-   "t": "Video shows an earthquake fault slipping on a curve",
-   "s": "Footage of Myanmar's 2025 quake gives the first visual proof that faults can move along curved paths.",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261221234750.htm"
+   "t": "NASA preps Artemis III with a tanking test",
+   "s": "The mission will send four astronauts to test rendezvous and docking in low Earth orbit.",
+   "link": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/"
   }
  ],
  "sports": [
   {
-   "sport": "NBA",
-   "t": "Warriors get Anthony Davis, Draymond Green to Wizards",
-   "s": "Golden State landed Davis in a four-player blockbuster that ends Green's long run with the team.",
-   "link": "https://www.espn.com/nba/story/_/id/50911368/sources-anthony-davis-warriors-wiz-get-draymond-green"
-  },
-  {
-   "sport": "NBA",
-   "t": "Lakers 131, Rockets 113",
-   "s": "Luka Doncic returned with 40 points and 10 assists, his NBA-leading 11th 40-point game.",
-   "link": "https://www.espn.com/nba/story/_/id/50918357/luka-doncic-returns-style-drops-40-lakers-top-rockets"
-  },
-  {
-   "sport": "NBA",
-   "t": "Mavericks 115, Heat 99",
-   "s": "Cooper Flagg played through an arm injury to finish a 39-point triple-double.",
-   "link": "https://www.espn.com/nba/story/_/id/50916901/cooper-flagg-hurts-arm-caps-39-point-triple-double-mavs-win"
+   "sport": "College football",
+   "t": "Utah 35, Miami 18 in Fiesta Bowl",
+   "s": "Utah reached the CFP semifinals, and Morgan Scalley became the first first-year FBS coach to win 14 games.",
+   "link": "https://www.espn.com/college-football/story/_/id/50927494/morgan-scalley-leads-utah-miami-cfp-semifinals"
   },
   {
    "sport": "Premier League",
-   "t": "Leeds rout Hull 5-0; Everton hold Man City 0-0",
-   "s": "Tottenham and Brighton also drew 1-1 on Tuesday.",
-   "link": "https://www.espn.com/soccer/match/_/gameId/401879190/leeds-united-hull-city"
+   "t": "Liverpool rout Aston Villa 5-2",
+   "s": "Chelsea won 4-0 at Ipswich, Arsenal won 2-1 at Fulham and Man United beat Sunderland 2-0.",
+   "link": "https://www.espn.com/soccer/match/_/gameId/401879194/liverpool-aston-villa"
   },
   {
-   "sport": "College football",
-   "t": "Oklahoma State 44, Clemson 21; Oregon 38, Houston 16",
-   "s": "Two lopsided bowl wins on Tuesday, plus South Carolina beat East Carolina 35-27.",
-   "link": "https://www.espn.com/college-football/game/_/gameId/401874425/oklahoma-st-clemson"
+   "sport": "NBA",
+   "t": "Knicks beat Jazz 115-111; coach ejected",
+   "s": "Knicks coach Mike Brown was ejected in the third quarter and said he felt 'disrespected'; the Warriors edged the Rockets 106-105.",
+   "link": "https://www.espn.com/nba/story/_/id/50927438/knicks-coach-mike-brown-felt-disrespected-ejection-victory-jazz"
+  },
+  {
+   "sport": "NFL",
+   "t": "Bengals can clinch AFC North tonight vs Ravens",
+   "s": "Cincinnati is a 10.5-point favorite and can snap a three-year playoff drought.",
+   "link": "https://www.espn.com/nfl/story/_/id/50922447/bengals-afc-north-clinch-ravens"
   },
   {
    "sport": "NHL",
-   "t": "Hurricanes 7, Penguins 4",
-   "s": "Carolina led an 11-game night that also saw Vegas beat Chicago 5-2.",
-   "link": "https://www.espn.com/nhl/game/_/gameId/401893023/hurricanes-penguins"
+   "t": "Lightning suspend MVP Kucherov until a trade",
+   "s": "Tampa Bay suspended Nikita Kucherov without pay until a 'suitable trade' can be arranged.",
+   "link": "https://www.espn.com/nhl/story/_/id/50922850/lightning-suspend-kucherov-suitable-trade-made"
+  },
+  {
+   "sport": "College football",
+   "t": "Auburn 61, Louisville 17 in Gator Bowl",
+   "s": "Penn State also beat Kentucky 27-20 in the Music City Bowl.",
+   "link": "https://www.espn.com/college-football/game/_/gameId/401874427/louisville-auburn"
   }
  ],
  "calendar": [
   {
-   "when": "Wed 1:30 PM",
-   "t": "Premier League: Arsenal at Fulham, Sunderland at Man United"
-  },
-  {
-   "when": "Wed 2:15 PM",
-   "t": "Premier League: Liverpool at Aston Villa"
-  },
-  {
-   "when": "Wed 6:30 PM",
-   "t": "College football bowl: Miami vs. Utah"
-  },
-  {
-   "when": "Thu",
-   "t": "National Capital Planning Commission meets on Trump's D.C. projects"
+   "when": "Thu 5:00 PM",
+   "t": "NHL Winter Classic: Avalanche at Utah Mammoth"
   },
   {
    "when": "Thu 7:15 PM",
-   "t": "NFL: Ravens at Bengals"
+   "t": "NFL: Ravens at Bengals, AFC North on the line"
   },
   {
-   "when": "Fri",
-   "t": "New Year's Day; EU deadline for crypto platforms to collect tax details (DAC8)"
+   "when": "Fri all day",
+   "t": "New Year's Day: US markets closed; 50% tariffs on Canadian cars take effect"
+  },
+  {
+   "when": "Fri 11:00 AM",
+   "t": "CFP quarterfinal, Cotton Bowl: Iowa vs. Notre Dame"
+  },
+  {
+   "when": "Fri 3:00 PM",
+   "t": "CFP quarterfinal, Peach Bowl: BYU vs. Georgia; Russia-Ukraine truce set to end"
+  },
+  {
+   "when": "Fri 7:00 PM",
+   "t": "CFP quarterfinal, Rose Bowl: Texas vs. Wake Forest"
   },
   {
    "when": "Sat 7:00 PM",
@@ -280,97 +281,106 @@
   }
  ],
  "number": {
-  "n": "4",
-  "s": "Wyoming is the fourth US state to declare a cyber emergency this December, and two of the attacks are believed to be AI-assisted."
+  "n": "8 seconds",
+  "s": "That is how long one attacker needed to grab 94 unauthorized Citrix NetScaler sessions with a now-patched bug."
  },
  "learn": {
-  "term": "Death cross",
-  "text": "A death cross happens when a stock or index's 50-day average price falls below its 200-day average. Traders read it as a sign that short-term momentum has turned weak. It is a lagging signal, so it often shows up after much of the drop has already happened."
+  "term": "Perpetual futures (perps)",
+  "text": "A perp is a futures contract with no end date, so you can bet on a price going up or down for as long as you like. Traders pay each other a small 'funding rate' to keep the perp's price close to the real price. Because perps use borrowed money, big moves force 'liquidations', like the $350 million in bitcoin short bets wiped out today."
  },
  "focus": {
-  "title": "Software registries are the new front door",
-  "text": "Attackers broke into Ansible Galaxy and uploaded automation code built to steal credentials, and Red Hat took the registry offline. One poisoned package can reach every server that installs it. Today, learn how to pin versions and verify the sources of the packages you use in labs and projects.",
-  "link": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/"
+  "title": "Start your crypto inventory now",
+  "text": "US agencies say AI-found math tricks weaken DSA, old Diffie-Hellman and pairing-based crypto now, with P-256 and Ed25519 next. Every company will need to find where these algorithms live and plan a move to post-quantum options. Learn to inventory keys, certificates and TLS settings; it is a skill employers will want in 2027.",
+  "link": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/"
  },
  "plan": [
   {
    "time": "7:00",
    "title": "Morning news",
-   "detail": "The BBC's world roundup to start your day.",
-   "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvysfh.mp3",
-   "epTitle": "The Global Story: The politics of time",
-   "show": "Global News Podcast",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f1/4f/d1/f14fd1cf-7b5c-0bb7-683d-325c83bb089e/mza_17540730169954302156.jpg/600x600bb.jpg"
+   "detail": "NPR's quick rundown on the Cuba strikes and the UN response.",
+   "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/28d0507c-34fe-4529-9072-6f37d40a6baa/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=28d0507c-34fe-4529-9072-6f37d40a6baa&feed=HMwRVgVt&t=podcast&e=nx-s1-6095995&p=510318&d=749&size=11994637",
+   "epTitle": "Trump’s Case For Attacking Cuba, UN Meeting On Cuba Strikes, Future Of TPS",
+   "show": "Up First from NPR",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/0e/35/25/0e352569-e694-81d9-ea55-5f935981c15a/mza_1788275989855583986.png/600x600bb.jpg"
   },
   {
-   "time": "7:30",
+   "time": "7:20",
    "title": "Cyber briefing",
-   "detail": "A short security news show while you get ready.",
-   "audio": "https://traffic.libsyn.com/secure/cisoseries/DOK_Christmas_2026.mp3?dest-id=2260670",
-   "epTitle": "The Department of Know: What Local AI Can Do For You",
+   "detail": "Six minutes on the Gemini 4 code theft and other cyber news.",
+   "audio": "https://traffic.libsyn.com/secure/cisoseries/CSH-2026-12-30-Wed.mp3?dest-id=2260670",
+   "epTitle": "Gemini 4 model code stolen, Wyoming declares cyber emergency, Dutch banks take services offline",
    "show": "Cybersecurity Headlines",
    "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/51/59/18/515918e0-6e89-bc97-de9c-46949332e64b/mza_16136370076935043765.jpg/600x600bb.jpg"
   },
   {
-   "time": "8:30",
-   "title": "Commute",
-   "detail": "All-In on the OpenAI hack and open-source AI, matched to today's Gemini theft story.",
-   "audio": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/FAUDIO_Clement_INT.mp3?dest-id=1928300",
-   "epTitle": "Hugging Face CEO: Inside the OpenAI Hack, Selling to Nvidia & Fighting for Open Source",
-   "show": "All-In with Chamath, Jason, Sacks & Friedberg",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts124/v4/c7/d2/92/c7d292ea-44b3-47ff-2f5e-74fa5b23db6c/mza_7005270671777648882.png/600x600bb.jpg"
+   "time": "8:00",
+   "title": "Commute: what next in Cuba?",
+   "detail": "The Economist on where the Cuba crisis could go.",
+   "audio": "https://sphinx.acast.com/p/acast/s/theintelligencepodcast/e/6b34e5fbcd0a953c26465d1c/media.mp3?tk=eyJ0ayI6ImRlZmF1bHQiLCJhZHMiOnRydWUsInNwb25zIjp0cnVlLCJzdGF0dXMiOiJwdWJsaWMifQ==&sig=YUnF1MVPEuDMwreVR0YgvxHGDe8vAS3qHDnloTXuE04",
+   "epTitle": "Island’s in the scheme: what next in Cuba?",
+   "show": "The Intelligence from The Economist",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/63/dd/cf/63ddcf01-0ea9-b6da-72f0-67fe5bba6ff7/mza_9059330379365777168.jpeg/600x600bb.jpg"
   },
   {
-   "time": "12:30",
+   "time": "12:15",
    "title": "Lunch read",
-   "detail": "How the Cuba strikes put key US energy shipping routes at risk.",
-   "link": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs"
+   "detail": "TechCrunch's list of the worst hacks and breaches of 2026.",
+   "link": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/"
   },
   {
-   "time": "19:00",
-   "title": "Evening",
-   "detail": "KKR co-founder Henry Kravis on building a giant and learning from failed deals.",
-   "audio": "https://sphinx.acast.com/p/open/s/622618c7057f3400120d15db/e/6b2c155b8a8d60a8b9c3145b/media.mp3",
-   "epTitle": "Henry Kravis: Building KKR, Lessons from Failed Deals and What Keeps Him Humble",
+   "time": "4:00",
+   "title": "Afternoon walk",
+   "detail": "Norway's wealth fund chief talks with Verizon's CEO about a turnaround and going AI-native.",
+   "audio": "https://sphinx.acast.com/p/open/s/622618c7057f3400120d15db/e/6b3413193ef8804ad007f6f9/media.mp3",
+   "epTitle": "Verizon CEO: The Turnaround, Going AI-Native and the Cowboy Work Ethic",
    "show": "In Good Company with Nicolai Tangen",
    "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/af/15/3b/af153bc2-ac63-15c9-1c2c-eb3a18d3be41/mza_11202993549404231995.jpeg/600x600bb.jpg"
+  },
+  {
+   "time": "6:00",
+   "title": "Evening: think like a founder",
+   "detail": "Max Levchin on the PayPal Mafia, building Affirm and AI's blind spot.",
+   "audio": "https://traffic.megaphone.fm/CLS5739266872.mp3",
+   "epTitle": "Max Levchin on the PayPal Mafia, Building Affirm, and AI's Blind Spot",
+   "show": "Invest Like the Best with Patrick O'Shaughnessy",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/61/ae/be/61aebe7a-06e8-7390-3ae5-f2fc5889e36c/mza_10827489189939068066.jpg/600x600bb.jpg"
   }
  ],
  "skill": {
-  "title": "Read a KEV entry like a defender",
-  "text": "Open CISA's alert on the four new KEV entries. For each CVE, write down the product, the type of flaw, the fix, and the due date. Then write a short patch ticket for one of them as if your team ran that product. Takes about 20 minutes.",
-  "link": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+  "title": "Audit the crypto on your own machine",
+  "text": "Spend 20 minutes listing which algorithms you rely on. Run 'ssh-keygen -l -f' on each key in ~/.ssh to see if it is Ed25519, ECDSA or RSA, then run 'openssl s_client -connect example.com:443' against three sites you use and note the key exchange group and certificate key type. Write a one-page table of what would need to change if P-256 and Ed25519 were phased out.",
+  "link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html"
  },
  "quiz": [
   {
-   "q": "Which Google AI models had code stolen?",
+   "q": "Which country cut diplomatic ties with the US after Monday's strikes?",
    "options": [
-    "Gemini 4 Hydrogen and Carbon",
-    "Gemini 3 Pro and Flash",
-    "Bard and LaMDA"
-   ],
-   "a": 0,
-   "why": "Google said code for Gemini 4 Hydrogen and Carbon was copied from a testing environment."
-  },
-  {
-   "q": "Which public registry did attackers compromise?",
-   "options": [
-    "npm",
-    "Ansible Galaxy",
-    "Docker Hub"
+    "Iran",
+    "Cuba",
+    "Venezuela"
    ],
    "a": 1,
-   "why": "Attackers uploaded credential-stealing collections to Ansible Galaxy."
+   "why": "Havana severed ties after US strikes on a Havana shipyard."
   },
   {
-   "q": "Who did the Warriors get in their blockbuster trade?",
+   "q": "How long is the US-brokered Russia-Ukraine New Year truce?",
    "options": [
-    "Luka Doncic",
-    "Cooper Flagg",
-    "Anthony Davis"
+    "24 hours",
+    "48 hours",
+    "7 days"
    ],
-   "a": 2,
-   "why": "Golden State acquired Davis and sent Draymond Green to Washington."
+   "a": 1,
+   "why": "The 48-hour ceasefire began Wednesday evening GMT and ends on Jan. 1."
+  },
+  {
+   "q": "Which algorithms did US agencies say are next in line after DSA and old Diffie-Hellman?",
+   "options": [
+    "AES and SHA-256",
+    "P-256 and Ed25519",
+    "RSA-4096 and ML-KEM"
+   ],
+   "a": 1,
+   "why": "Agencies flagged P-256 and Ed25519 as the next to need attention."
   }
  ]
 }
