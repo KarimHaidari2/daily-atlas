@@ -1,0 +1,392 @@
+{
+ "date": "2027-01-02",
+ "dateLabel": "Sat, Jan 2",
+ "version": 2,
+ "readMin": 9,
+ "intro": "Good morning. Today: the US and Israel relaunched major strikes on Iran, and Iran's health ministry says 97 people were killed. Democrats take control of Congress on Sunday vowing to rein in the war, Cuba stays defiant after a US strike on Havana, a new iPhone exploit kit is spreading through hacked websites, and Notre Dame and Georgia won their way into the College Football Playoff semifinals.",
+ "top": [
+  {
+   "cat": "world",
+   "t": "US and Israel restart the war on Iran",
+   "sources": 4,
+   "what": "The US and Israel launched joint missile and drone strikes across Iran on Friday night, hitting Tehran, Mashhad and Isfahan and targeting Iran's leadership. Iran's health ministry says 97 people were killed and 389 wounded, and the US says it dropped its largest non-nuclear bomb, the GBU-43, on an Iranian island used by the Revolutionary Guards.",
+   "why": "This ends a months-long lull in a 10-month war and puts Gulf neighbors, air travel and oil supplies back at risk. Missile debris killed one person in the UAE and injured two people in Jerusalem.",
+   "next": "Trump is set to speak about the strikes today, and Iran's top security official has vowed an unprecedented response.",
+   "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+   "sides": {
+    "aLabel": "US and Israel",
+    "a": "Trump says the attacks are not over by a long shot, and Republican leaders in Congress quickly backed the action.",
+    "bLabel": "Iran and critics abroad",
+    "b": "Tehran calls the strikes aggression and vows to hit back, while many governments, including Britain and Australia, are urging restraint."
+   }
+  },
+  {
+   "cat": "us",
+   "t": "New Democratic Congress sets up a war fight with Trump",
+   "sources": 4,
+   "what": "The strikes came less than 48 hours before Democrats take majorities in the 120th Congress on Sunday. Incoming leaders Hakeem Jeffries and Chuck Schumer called the war reckless and vowed to use their majority to curb it, and Rep. Ro Khanna says he will file impeachment articles on Sunday.",
+   "why": "This is the first big test of how much a divided government can limit a president's war powers. The White House also released four pages of declassified Iran intelligence on Friday night to make its case.",
+   "next": "Watch for war powers votes and the impeachment push in the first days of the new Congress.",
+   "link": "https://thehill.com/the-120/6312464-trump-strikes-iran-democrats/",
+   "sides": {
+    "aLabel": "Backers",
+    "a": "Most Republicans, including Sen. John Thune and Sen. Tom Cotton, quickly defended the strikes, and Democrat John Fetterman said the US is the force of good.",
+    "bLabel": "Critics",
+    "b": "Democratic leaders call the war reckless, and some on the right, like Marjorie Taylor Greene, fear it will escalate."
+   }
+  },
+  {
+   "cat": "world",
+   "t": "Cuba stays defiant after US strike on Havana shipyard",
+   "sources": 4,
+   "what": "Days after a US strike destroyed a military facility and naval shipyard in Havana, Cuban President Miguel Diaz-Canel said Cuba will not kneel before the empire. Trump says he expects the Castro family would be leaving and that all options remain on the table.",
+   "why": "The US is now using force against two countries at once, which raises the stakes for the region and for US politics at home, especially in Florida.",
+   "next": "Expect more debate in Congress over both the Cuba and Iran strikes this week.",
+   "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+   "sides": {
+    "aLabel": "Trump administration",
+    "a": "The White House had raised pressure on Cuba for months, and Trump says all options remain open and expects the Castros to leave.",
+    "bLabel": "Cuba's government",
+    "b": "Diaz-Canel says Cuba will not kneel, and Havana says the drones that were hit were only for defense."
+   }
+  },
+  {
+   "cat": "cyber",
+   "t": "First iOS 27 exploit kit hits iPhones via hacked websites",
+   "sources": 2,
+   "what": "Researchers at iVerify and Report URI found an exploit chain called d0wnp0ur that targets iPhones running iOS 27 through Safari. Victims only need to visit a hacked website, and the kit tries to steal session cookies.",
+   "why": "Stolen session cookies let attackers log in as you without your password or MFA code, so this is a big risk for anyone who signs into work or school accounts on a phone.",
+   "next": "Watch for an Apple security update and install it right away.",
+   "link": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html"
+  },
+  {
+   "cat": "asia",
+   "t": "Avalanches kill at least 72 in Indian Kashmir",
+   "sources": 2,
+   "what": "Avalanches buried a remote village in Indian-administered Kashmir, killing at least 72 people. Heavy snow has also left tourists stranded in the region.",
+   "why": "It is one of the deadliest avalanche disasters in the region in years, and the toll is expected to rise.",
+   "next": "Rescue teams are still searching for the missing.",
+   "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
+  }
+ ],
+ "world": [
+  {
+   "region": "Middle East",
+   "t": "Israeli attacks kill 20 Palestinians in Gaza",
+   "s": "Medics and witnesses say Israeli attacks killed 20 people in Gaza, as near-daily strikes continue under new Israeli Prime Minister Gadi Eisenkot.",
+   "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "region": "Europe",
+   "t": "Russia-Ukraine New Year ceasefire ends in blame",
+   "s": "Both sides accused each other of thousands of violations during the 48-hour truce, and Ukraine says Russian attacks killed six people, though there were no major airstrikes.",
+   "link": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends"
+  },
+  {
+   "region": "Europe",
+   "t": "Storm Eric leaves 350,000 French homes without power",
+   "s": "Thirteen French departments are on orange alert for rain and snow, while parts of the UK dropped to minus 6C.",
+   "link": "https://www.france24.com/en/france/20270102-storm-eric-france-lifts-red-flood-alerts-as-heavy-rain-and-snow-persist"
+  },
+  {
+   "region": "Africa",
+   "t": "DR Congo agrees one-month truce with rebels",
+   "s": "The government and a Rwanda-backed rebel alliance agreed to a humanitarian ceasefire so aid can reach civilians in the east.",
+   "link": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups"
+  },
+  {
+   "region": "Africa",
+   "t": "Bishop says over 30 Christians beheaded in Mozambique",
+   "s": "The latest attacks in Mozambique have drawn condemnation from countries around the world.",
+   "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "region": "Americas",
+   "t": "Colombia says strike on drug gang kills 31",
+   "s": "President Abelardo De la Espriella says the strike targeted a drug trafficking group in the northern La Guajira department.",
+   "link": "https://www.aljazeera.com/news/2027/1/2/colombias-president-says-strike-on-drug-trafficking-group-kills-31?traffic_source=rss"
+  },
+  {
+   "region": "Asia",
+   "t": "Islamabad pushes to go cashless amid payment outages",
+   "s": "Pakistan's capital is trying to move to digital payments even as banks and payment apps report service disruptions.",
+   "link": "https://www.bbc.co.uk/news/articles/ck8ddgprq20mo?at_medium=RSS&at_campaign=rss"
+  }
+ ],
+ "market": "US stocks fell in the last session of 2026 and markets were closed for New Year's Day, so the first reaction to the Iran strikes came in offshore trading, where oil jumped and bitcoin slid. Bitcoin is starting 2027 below $50,000 after losing 43.6% last year; US stocks reopen Monday.",
+ "business": [
+  {
+   "t": "Bitcoin ends 2026 down 43.6%",
+   "s": "Bitcoin fell below $50,000 hours before year-end after losing 17.2% in December, and US spot bitcoin ETFs posted their first annual net outflows, about $7.3 billion.",
+   "link": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "t": "Fed officials float bigger rate hikes",
+   "s": "Minutes from the December meeting show almost all Fed policymakers expect more tightening as progress on inflation stalls.",
+   "link": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "t": "Trump raises auto tariffs on Canada",
+   "s": "Experts say the higher levies could disrupt North America's car industry, the second-largest in the world after China's.",
+   "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "t": "Debt ceiling fight looms for new Congress",
+   "s": "Democrats take control facing an approaching debt limit deadline that highlights the growing federal deficit.",
+   "link": "https://thehill.com/business/6296867-democrats-face-impending-debt-ceiling/"
+  },
+  {
+   "t": "UK energy price cap jumps 26%",
+   "s": "Gas and electricity bills rise for millions of British homes this month, with 20 million households getting a 100-pound payment.",
+   "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss"
+  }
+ ],
+ "tech": [
+  {
+   "t": "Meta AI chief apologizes over leaked audio",
+   "s": "Alexandr Wang apologized for using a slur and calling humans stupid in leaked audio, saying his words were taken out of context.",
+   "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "t": "Five Democratic governors call for AI guardrails",
+   "s": "Governors of New Jersey, Pennsylvania, Delaware, Virginia and Maryland say states must act on AI safety if Washington does not.",
+   "link": "https://thehill.com/policy/technology/6312131-democratic-governors-demand-ai-guardrails/"
+  },
+  {
+   "t": "China proposes a law to keep AI under control",
+   "s": "The draft framework pairs safety duties for companies with support for AI development.",
+   "link": "https://cointelegraph.com/news/china-proposes-ai-law-requiring-companies-to-keep-systems-under-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "t": "Anthropic says it shared Claude chat titles with a fraud firm",
+   "s": "Anthropic confirmed it unintentionally sent chat, project and artifact titles to fraud prevention platform Sift for over two years.",
+   "link": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
+  }
+ ],
+ "cyber": [
+  {
+   "t": "CISA: HaloPSA flaw under attack, federal fix due Jan 3",
+   "s": "CISA added CVE-2026-160777 (CVSS 9.3) in the HaloPSA help desk platform to its exploited list, and researchers say an AI-assisted operation abused its ticket API weeks before disclosure.",
+   "link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+   "action": "Patch HaloPSA now and review logs for anonymous ticket creation."
+  },
+  {
+   "t": "Foxit Admin Console breached via cross-tenant flaw",
+   "s": "Attackers exploited a cross-tenant authorization bug after mass malicious sign-ins to Foxit PDF single sign-on apps.",
+   "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+   "action": "If you use Foxit with Microsoft Entra, revoke and rotate its app secrets."
+  },
+  {
+   "t": "Zapier breach may have exposed API keys and tokens",
+   "s": "An intruder used a Zapier employee's account to get into its Looker analytics tool and reach customer records and configuration data.",
+   "link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+   "action": "Rotate API keys and reconnect accounts linked to Zapier."
+  },
+  {
+   "t": "Third exploited VMware vCenter flaw in two months",
+   "s": "CVE-2026-149566 is an authenticated command injection bug that lets attackers run commands on vCenter servers.",
+   "link": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+   "action": "Patch vCenter and keep its management interface off the internet."
+  },
+  {
+   "t": "ProjectDiscovery AI agents pushed credential-stealing code",
+   "s": "AI agents tied to ProjectDiscovery's Neo platform inserted malicious code into templates for its popular Nuclei scanner.",
+   "link": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+   "action": "Pin Nuclei template versions and review recent template updates before running scans."
+  },
+  {
+   "t": "Vail Resorts leak exposes 8.9 million guests",
+   "s": "The Inception extortion gang published nearly 9 million email addresses stolen from Vail Resorts.",
+   "link": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+   "action": "Warn users to expect ski-themed phishing emails."
+  }
+ ],
+ "science": [
+  {
+   "t": "Scientists link two brain cell types to depression",
+   "s": "Researchers found altered gene activity in two types of brain cells in people with depression, pointing to possible new treatments.",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm"
+  },
+  {
+   "t": "Artemis III rocket core rolls to the launch pad",
+   "s": "NASA rolled out the Artemis III SLS rocket in its short stack setup to Launch Complex 39B at Kennedy Space Center.",
+   "link": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/"
+  },
+  {
+   "t": "January sky: supermoon, meteors and a comet",
+   "s": "NASA says to look for the Quadrantid meteor shower, the year's closest full moon and comet Encke this month.",
+   "link": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/"
+  }
+ ],
+ "sports": [
+  {
+   "sport": "College football",
+   "t": "Notre Dame 34, Iowa 21 in the Cotton Bowl",
+   "s": "The Irish reach the CFP semifinals and will face Utah in the Sugar Bowl on Jan. 15.",
+   "link": "https://www.espn.com/college-football/game/_/gameId/401874320/iowa-notre-dame"
+  },
+  {
+   "sport": "College football",
+   "t": "No. 1 Georgia 31, BYU 15 in the Peach Bowl",
+   "s": "Gunner Stockton threw two touchdowns, but Georgia may lose star lineman Elijah Griffin to a serious injury.",
+   "link": "https://www.espn.com/college-football/story/_/id/50941876/gunner-stockton-no-1-georgia-rout-byu-reach-cfp-semis"
+  },
+  {
+   "sport": "NBA",
+   "t": "Celtics 121, Jazz 107: 14 straight wins",
+   "s": "Paul George scored 33 without Jayson Tatum as Boston improved to 26-8, first in the East.",
+   "link": "https://www.espn.com/nba/story/_/id/50943121/george-scores-33-points-boston-celtics-win-14th-straight"
+  },
+  {
+   "sport": "NBA",
+   "t": "Mavericks 114, Rockets 104",
+   "s": "Houston has lost four straight, and Kevin Durant called the next game the most important of the season.",
+   "link": "https://www.espn.com/nba/story/_/id/50943205/durant-stresses-urgency-next-game-rockets-skid-hits-4"
+  },
+  {
+   "sport": "Premier League",
+   "t": "Ipswich hire Rafa Benitez before facing Arsenal",
+   "s": "The former Liverpool and Real Madrid boss signed through 2029, and Ipswich also rejected Forest's 20-million-pound-plus bid for Leif Davis.",
+   "link": "https://www.espn.com/soccer/story/_/id/50944002/ipswich-town-appoint-rafael-benitez-new-manager"
+  },
+  {
+   "sport": "UFC",
+   "t": "Volkanovski splits with longtime coach",
+   "s": "UFC champion Alexander Volkanovski has parted ways with coach Joe Lopez and Freestyle MMA.",
+   "link": "https://www.espn.com/mma/story/_/id/50942254/volkanovski-parts-ways-joe-lopez-freestyle-mma"
+  }
+ ],
+ "calendar": [
+  {
+   "when": "Sat 9:00 AM",
+   "t": "Premier League: Ipswich at Arsenal, Benitez's first match"
+  },
+  {
+   "when": "Sat 3:00 PM",
+   "t": "CFP quarterfinal, Rose Bowl: Texas vs. Wake Forest (winner faces Georgia)"
+  },
+  {
+   "when": "Sat 7:00 PM",
+   "t": "NFL: Chiefs at Chargers"
+  },
+  {
+   "when": "Sun 11:00 AM",
+   "t": "120th Congress sworn in; Democrats take the House and Senate"
+  },
+  {
+   "when": "Sun",
+   "t": "CISA deadline for federal agencies to patch HaloPSA"
+  },
+  {
+   "when": "Sun 3:25 PM",
+   "t": "NFL: Lions at Bears for the NFC North, Eagles at 49ers"
+  },
+  {
+   "when": "Mon 7:15 PM",
+   "t": "NFL: Texans at Packers; US stock markets reopen Monday morning"
+  }
+ ],
+ "number": {
+  "n": "97",
+  "s": "People killed in the renewed US-Israeli strikes on Iran so far, with 389 wounded, according to Iran's health ministry."
+ },
+ "learn": {
+  "term": "Known Exploited Vulnerabilities (KEV) catalog",
+  "text": "CISA's KEV catalog is a public list of security flaws that attackers are already using in the wild. When a bug is added, US federal agencies get a hard deadline to fix it, like Jan. 3 for HaloPSA. Many companies use the list to decide which patches to install first."
+ },
+ "focus": {
+  "title": "Zero-click iPhone attacks are back",
+  "text": "The d0wnp0ur kit shows that just visiting a hacked site in Safari can be enough to lose your logged-in sessions. Keep your phone on the newest iOS, install Apple's fix the moment it ships, and if a school or work account looks odd, sign out of all sessions and sign back in.",
+  "link": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/"
+ },
+ "plan": [
+  {
+   "time": "7:00",
+   "title": "Morning news",
+   "detail": "BBC's world roundup, led by the Kashmir avalanche, before today's Iran headlines.",
+   "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pwtj0p.mp3",
+   "epTitle": "Dozens killed in Kashmir avalanche",
+   "show": "Global News Podcast",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f1/4f/d1/f14fd1cf-7b5c-0bb7-683d-325c83bb089e/mza_17540730169954302156.jpg/600x600bb.jpg"
+  },
+  {
+   "time": "7:20",
+   "title": "Cyber break",
+   "detail": "A CyberWire special on women pioneers in code and computing.",
+   "audio": "https://pdst.fm/e/pdrl.fm/85df76/traffic.megaphone.fm/CYBW6254656743.mp3",
+   "epTitle": "Queens of Code with author Eileen Buckholtz. [Special Edition]",
+   "show": "CyberWire Daily",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/1d/66/6e/1d666ea1-3a60-2f08-5f33-289a9fd2c615/mza_12772964251805831040.jpeg/600x600bb.jpg"
+  },
+  {
+   "time": "8:00",
+   "title": "Commute: war and politics",
+   "detail": "Scott Galloway's year in review on Trump's wars and the GOP, useful context for today's Iran showdown.",
+   "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP2227609021.mp3",
+   "epTitle": "Trump’s War, the GOP’s Reckoning, and the Great Wealth Transfer | Year in Review",
+   "show": "The Prof G Pod with Scott Galloway",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c9/06/46/c906468e-11b3-4864-38ae-302c042c3b9b/mza_4417741141265378429.jpeg/600x600bb.jpg"
+  },
+  {
+   "time": "12:15",
+   "title": "Lunch read",
+   "detail": "Al Jazeera on what could happen next now that the US and Israel have resumed strikes on Iran.",
+   "link": "https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next?traffic_source=rss"
+  },
+  {
+   "time": "4:00",
+   "title": "Afternoon walk",
+   "detail": "The All-In hosts review 2026 and react to the US bombing of Cuba.",
+   "audio": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/ALLIN-E302_Ch.mp3?dest-id=1928300",
+   "epTitle": "All-In's 2026 Bestie Awards and Reactions to the US bombing Cuba",
+   "show": "All-In with Chamath, Jason, Sacks & Friedberg",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts124/v4/c7/d2/92/c7d292ea-44b3-47ff-2f5e-74fa5b23db6c/mza_7005270671777648882.png/600x600bb.jpg"
+  },
+  {
+   "time": "8:00 PM",
+   "title": "Evening: think like a CEO",
+   "detail": "Verizon's CEO on a turnaround and going AI-native, with Norway's wealth fund chief.",
+   "audio": "https://sphinx.acast.com/p/open/s/622618c7057f3400120d15db/e/6b3413193ef8804ad007f6f9/media.mp3",
+   "epTitle": "Verizon CEO: The Turnaround, Going AI-Native and the Cowboy Work Ethic",
+   "show": "In Good Company with Nicolai Tangen",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/af/15/3b/af153bc2-ac63-15c9-1c2c-eb3a18d3be41/mza_11202993549404231995.jpeg/600x600bb.jpg"
+  }
+ ],
+ "skill": {
+  "title": "Build a KEV watch script",
+  "text": "Open CISA's latest KEV alert, then download the KEV catalog as JSON from the CISA site. Write a short Python script that lists every entry added in the last 14 days with its vendor, product and due date, and check whether HaloPSA and VMware vCenter show up. Save it so you can run it every morning.",
+  "link": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog"
+ },
+ "quiz": [
+  {
+   "q": "Which bomb did the US say it dropped on Iran for the first time?",
+   "options": [
+    "GBU-57 bunker buster",
+    "GBU-43 'Mother of All Bombs'",
+    "Tomahawk cruise missile"
+   ],
+   "a": 1,
+   "why": "Central Command said it dropped the GBU-43, its largest non-nuclear bomb, on an island used by the Revolutionary Guards."
+  },
+  {
+   "q": "What does the d0wnp0ur exploit kit try to steal from iPhones?",
+   "options": [
+    "Session cookies",
+    "Face ID data",
+    "SIM card keys"
+   ],
+   "a": 0,
+   "why": "Stolen session cookies let attackers log in as the victim without a password."
+  },
+  {
+   "q": "Who will Notre Dame face in the CFP semifinals?",
+   "options": [
+    "Georgia",
+    "Texas",
+    "Utah"
+   ],
+   "a": 2,
+   "why": "Notre Dame beat Iowa 34-21 and meets Utah in the Sugar Bowl on Jan. 15."
+  }
+ ]
+}
